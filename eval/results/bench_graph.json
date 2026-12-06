@@ -1,0 +1,15 @@
+{
+ "adapter": "sft_v4",
+ "prompt_tokens": 444,
+ "steps": 16,
+ "b1": {
+  "eager_ms": 53.5,
+  "graph_ms": 9.3,
+  "speedup": 5.73
+ },
+ "b8": {
+  "eager_ms": 49.5,
+  "graph_ms": 20.7,
+  "speedup": 2.39
+ }
+}

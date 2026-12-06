@@ -1,0 +1,49 @@
+{
+ "adapter": "sft_v4",
+ "max_tokens": 96,
+ "repeat": 3,
+ "prompt_tokens": [
+  504,
+  404,
+  554,
+  641,
+  404,
+  714,
+  413,
+  391
+ ],
+ "prompt_p50": 458.5,
+ "ctx_chars_p50": 524.0,
+ "eager": {
+  "walls": [
+   4030,
+   4023,
+   4028
+  ],
+  "tok_out_max": [
+   64,
+   64,
+   64
+  ],
+  "wall_med": 4028,
+  "tok_out_med": 64,
+  "ms_per_tok": 62.9
+ },
+ "graph": {
+  "walls": [
+   2822,
+   2832,
+   2824
+  ],
+  "tok_out_max": [
+   63,
+   63,
+   63
+  ],
+  "wall_med": 2824,
+  "tok_out_med": 63,
+  "ms_per_tok": 44.8
+ },
+ "speedup_wall": 1.43,
+ "speedup_step": 1.4
+}

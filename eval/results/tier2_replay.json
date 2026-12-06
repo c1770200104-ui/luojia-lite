@@ -1,0 +1,4274 @@
+{
+ "deepseek-flash": {
+  "n": 67,
+  "ok": 58,
+  "exact_same_as_recorded": 27,
+  "tok_in": 27052,
+  "tok_out": 5596,
+  "p50_ms": 1450,
+  "elapsed_s": 128.6,
+  "recs": [
+   {
+    "q": "学长，请教一下，那个缩写DB/MT在咱们图书馆分类里具体是指啥介质上的数据库呀？",
+    "answer": "结论：DB/MT 指磁带数据库（database on magnetic tape）。\n依据：资料[1]明确标注“［DB/MT］——磁带数据库(database on magnetic tape)”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 358,
+    "tok_out": 62,
+    "latency_ms": 1302,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "我想参加学科竞赛，具体该怎么操作？",
+    "answer": "结论：学生应登陆本科生院网站“学科竞赛”专栏关注年度学科竞赛立项情况、赛事通知、赛事成绩公示等，并按照各个竞赛的赛事报名通知进行报名、参加备赛培训、参赛等。\n依据：学生可登陆本科生院网站“学科竞赛”专栏，关注年度学科竞赛立项情况、赛事通知、赛事成绩公示等；学生按照各个竞赛的赛事报名通知，进行报名、参加备赛培训、参赛等。\n出处：学科竞赛，https://uc.whu.edu.cn/xs/cxsj/xkjs.htm",
+    "tok_in": 364,
+    "tok_out": 119,
+    "latency_ms": 3808,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "那个学术声明里的“郑重声明”这四个字，排版要求是什么字体和字号？",
+    "answer": "结论：学术声明中的“郑重声明”要求宋体粗体2号居中。\n依据：资料明确写明“郑重声明 (宋体粗体2号居中)”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 637,
+    "tok_out": 59,
+    "latency_ms": 1063,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 2
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "学长，写毕业论文时参考文献的著录格式得按哪个国家标准来？",
+    "answer": "结论：参考文献的著录应符合国家标准，按照GB/T7714—2005《文后参考文献著录规则》执行。\n依据：资料[2]明确说明参考文献的著录均应符合国家有关标准（按照GB/T7714—2005《文后参考文献著录规则》执行）。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 609,
+    "tok_out": 86,
+    "latency_ms": 1642,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 5
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "引言部分在写作风格上有什么特别要求？能不能直接抄摘要？",
+    "answer": "结论：引言要求言简意赅，注意不要与摘要雷同或成为摘要的注解，不能直接抄摘要。\n依据：引言应包括毕业论文选题的背景、目的和意义；对国内外研究现状和相关领域中已有的研究成果的简要评述；介绍本项研究工作研究设想、研究方法或实验设计、理论依据或实验基础；涉及范围和预期结果等。要求言简意赅，注意不要与摘要雷同或成为摘要的注解。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 345,
+    "tok_out": 118,
+    "latency_ms": 1878,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "我在写参考文献，如果引用的是学位论文，格式里那个文献类型标识符应该用哪个字母？",
+    "answer": "结论：资料中没有涉及学位论文的文献类型标识符，建议咨询本科生院（027-68756893）。\n依据：资料仅列出期刊[J]、图书[M]、会议论文集及电子文献标识（如［DB/OL］）等格式，未提及学位论文的标识符。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 469,
+    "tok_out": 83,
+    "latency_ms": 1077,
+    "j": {
+     "ok": false,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "请问成果目录里具体要列哪些东西？",
+    "answer": "结论：成果目录中应列出本科期间发表的与学位论文相关的已发表论文或被鉴定的技术成果、发明专利等成果；此项不是必需项，空缺时可以略掉。\n依据：资料[1]明确说明包括本科期间发表的与学位论文相关的已发表论文或被鉴定的技术成果、发明专利等成果，应在成果目录中列出，并说明此项不是必需项，空缺时可以略掉。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 380,
+    "tok_out": 107,
+    "latency_ms": 2244,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "我是大四学生，想问问我们学院在毕业论文这块具体要负责哪些事？",
+    "answer": "结论：学院（系）可根据不同学科特点制定更具体的毕业论文（设计）管理办法和实施细则，报本科生院教务处审定后执行；个别专业对毕业论文形式和内容有特殊要求、不能适用本条例的，应及时制定相关专业毕业论文管理细则，报本科生院教务处审定后执行；学院（系）或毕业论文课程组在课程开设前一个月应组织指导教师开始选题准备工作，可通过召开选题指导会等形式向学生概述毕业论文题目的内容、具体要求、难易程度等，列出主要参考资料，与学生充分沟通并指导学生选题；学生根据兴趣自己申报题目的，须经指导教师批准、学院（系）或毕业论文课程组审核通过后作为毕业论文题目。\n依据：第三十九条、第四十条、第十条。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 434,
+    "tok_out": 174,
+    "latency_ms": 3690,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "写中文摘要的时候，字数大概控制在多少比较合适？",
+    "answer": "结论：中文摘要以300-500字为宜。\n依据：资料要求中文摘要内容应概括反映论文主要内容，说明研究目的、内容、方法、成果和结论，语言力求精练、准确，以300-500字为宜。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 599,
+    "tok_out": 73,
+    "latency_ms": 1886,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 4
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "四六级多少分算优秀",
+    "answer": "结论：资料中没有涉及四六级多少分算优秀，建议咨询本科生院（027-68756893）。\n依据：资料仅涉及四六级报名资格、报名方式及时间等，未提及成绩优秀标准。\n出处：四六级报考，https://uc.whu.edu.cn/xs/sljbk.htm",
+    "tok_in": 316,
+    "tok_out": 66,
+    "latency_ms": 4028,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "老师，咱们毕业论文题目除了自己定，还能跟外面的单位一起搞吗？",
+    "answer": "结论：可以，论文题目应尽可能结合生产实践、社会实践和科研实践，鼓励学院与外单位科研院所、大型企事业研发和生产单位联合拟定论文题目，符合要求的可采取联合指导的方式。\n依据：资料[1]规定，论文题目应尽可能结合生产实践、社会实践和科研实践，体现一定的综合性；鼓励学院与外单位科研院所、大型企事业研发和生产单位联合拟定论文题目，符合要求的可采取联合指导的方式。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 506,
+    "tok_out": 117,
+    "latency_ms": 2709,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "学长，写论文的时候，本科期间发的跟学位论文相关的论文或者专利，是必须列在成果目录里吗？",
+    "answer": "结论：不是必须项，本科期间发表的与学位论文相关的已发表论文或被鉴定的技术成果、发明专利等成果应在成果目录中列出，但此项不是必需项，空缺时可以略掉。\n依据：资料[1]明确说明该项不是必需项，空缺时可以略掉。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 514,
+    "tok_out": 83,
+    "latency_ms": 1438,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "老师，我在附录里列公式的时候，序号格式跟正文不一样吗？具体是啥格式？",
+    "answer": "结论：附录中的公式序号与正文不同，附录中的第n个公式用序号“（An）”表示。\n依据：资料明确说明公式序号按章编排，如第3章第2个公式序号为“（3.2）”，附录中的第n个公式用序号“（An）”表示；附录内图、表、公式均依此类推为“图A1、表A1、式（A1）”等。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 473,
+    "tok_out": 117,
+    "latency_ms": 1901,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 6
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "请问一下，如果答辩委员会要分成几个小组，每个小最少得几个人？还要设几个组长？",
+    "answer": "结论：答辩小组每组成员不少于3人，设组长1人。\n依据：答辩委员会可根据需要分成若干答辩小组，每组成员不少于3人，设组长1人。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 459,
+    "tok_out": 60,
+    "latency_ms": 817,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 4
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "校外做毕设的同学，默认情况下答辩地点是在学校还是校外？",
+    "answer": "结论：默认情况下答辩地点是在学校。\n依据：第三十四条规定，在校外教学科研单位做毕业论文的学生一般应回校参加毕业论文答辩，有特殊情况需在校外答辩者，应经学院（系）同意后报本科生院教务处批准。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 320,
+    "tok_out": 76,
+    "latency_ms": 1312,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "老师，我在理文献格式，那个磁盘软件对应的文献类型标识符是啥来着？",
+    "answer": "结论：磁盘软件对应的文献类型标识符是［CP/DK］。\n依据：资料中明确列出“［CP/DK］——磁盘软件(computer program on disk)”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 409,
+    "tok_out": 61,
+    "latency_ms": 1424,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "如果公式太长了需要换行，等号或者加减乘除这些符号应该放在新行的什么位置？",
+    "answer": "结论：公式较长需要转行时，等号或运算符号应放在转行后的行首。\n依据：公式较长时应在“＝”前转行或在“＋、－、×、÷”运算符号处转行，等号或运算符号应在转行后的行首。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 387,
+    "tok_out": 85,
+    "latency_ms": 1043,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "确定要参加某个竞赛后，我具体需要做哪几件事？",
+    "answer": "结论：学生需按竞赛报名通知进行报名、参加备赛培训、参赛等。\n依据：学生按照各个竞赛的赛事报名通知，进行报名、参加备赛培训、参赛等。\n出处：学科竞赛，https://uc.whu.edu.cn/xs/cxsj/xkjs.htm",
+    "tok_in": 402,
+    "tok_out": 64,
+    "latency_ms": 966,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "学院在毕业论文经费这块具体要负责啥？",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）。\n依据：资料未提及学院在毕业论文经费方面的具体职责。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 373,
+    "tok_out": 53,
+    "latency_ms": 694,
+    "j": {
+     "ok": false,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "学长，我在写论文，附录里的公式编号该怎么标？正文里引用它的时候又该怎么写？",
+    "answer": "结论：附录中的第n个公式用序号“（An）”表示；正文引用公式时采用“见公式（3.2）”这类表述。\n依据：资料[1]规定公式序号按章编排，附录中的第n个公式用序号“（An）”表示，文中引用公式时采用“见公式（3.2）”表述；资料[2]也明确附录内公式依此类推为“式（A1）”等。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 398,
+    "tok_out": 118,
+    "latency_ms": 3529,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 5
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "学长，我参加学校认可的立项赛事拿了奖，想申请创新学分和推免加分，具体该找哪个部门办手续？",
+    "answer": "结论：参加学校认可的立项赛事获奖后，可申请创新学分并在推免中申请学术加分，具体办理部门为教务处，电话027-68756866。\n依据：学生参加学校认可的学科竞赛（如立项赛事）获得的成绩，可以申请创新学分，可以在推免中申请学术加分；对应办理办公室及电话为教务处，027-68756866。\n出处：学科竞赛，https://uc.whu.edu.cn/xs/cxsj/xkjs.htm",
+    "tok_in": 396,
+    "tok_out": 101,
+    "latency_ms": 1450,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 4
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "请问一下，确定要参加某个竞赛后，我具体需要哪几件事？",
+    "answer": "结论：确定参加某个竞赛后，需按该竞赛的赛事报名通知进行报名、参加备赛培训、参赛等。\n依据：学生按照各个竞赛的赛事报名通知，进行报名、参加备赛培训、参赛等；学生可登陆本科生院网站“学科竞赛”专栏，关注年度学科竞赛立项情况、赛事通知、赛事成绩公示等。\n出处：学科竞赛，https://uc.whu.edu.cn/xs/cxsj/xkjs.htm",
+    "tok_in": 404,
+    "tok_out": 99,
+    "latency_ms": 2045,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "学长，我本科期间发过一篇跟毕业论文相关的论文，写致谢部分的时候需要把它列出来吗？",
+    "answer": "结论：不是必需项，可以在成果目录中列出，空缺时可以略掉。\n依据：本科期间发表的与学位论文相关的已发表论文或被鉴定的技术成果、发明专利等成果，应在成果目录中列出；此项不是必需项，空缺时可以略掉。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 386,
+    "tok_out": 78,
+    "latency_ms": 935,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "学长，我写毕业论文摘要的时候，字数大概控制在多少合适？另外关键词要写几个，跟摘要放一起吗？",
+    "answer": "结论：中文摘要以300-500字为宜，关键词写3—5个，摘要与关键词应在同一页。\n依据：中文摘要内容应概括反映论文主要内容，语言力求精练、准确，以300-500字为宜；在摘要下方另起一行注明本文的关键词（3—5个），摘要与关键词应在同一页。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 605,
+    "tok_out": 96,
+    "latency_ms": 2035,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 8
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "我想查一下M/CD这个代码，它对应的是哪种载体上的图书？",
+    "answer": "结论：M/CD对应的是光盘图书（monograph on CD-ROM）。\n依据：资料[2]明确列出［M/CD］——光盘图书(monograph on CD-ROM)。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 442,
+    "tok_out": 60,
+    "latency_ms": 1256,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "如果答辩委员会要分成几个小组，每个小组最少得几个人？还要设几个组长？",
+    "answer": "结论：答辩小组每组成员不少于3人，设组长1人。\n依据：答辩委员会可根据需要分成若干答辩小组，每组成员不少于3人，设组长1人。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 456,
+    "tok_out": 60,
+    "latency_ms": 833,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 4
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "老师，我提交参考文献格式时，如果是存在磁盘里的软件，还有那种网上发布的期刊，文献类型标识代码分别该填啥？",
+    "answer": "[ERROR]",
+    "tok_in": 0,
+    "tok_out": 0,
+    "latency_ms": 0,
+    "j": {
+     "ok": false,
+     "recall": 0.0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "我是2021级的本科生，想查一下咱们学校关于毕业论文工作的最新管理规定，应该看哪个文件？",
+    "answer": "结论：应查看《武汉大学本科生毕业论文（设计）管理办法》。\n依据：资料显示该办法是为进一步加强学校本科生毕业论文管理工作、提高毕业论文质量而制订的管理规定，其中包含毕业论文工作的目的、论文题目可行性要求及学院（系）检查与报送要求等内容。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 333,
+    "tok_out": 79,
+    "latency_ms": 1586,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "我是大四的，论文在外地实验室做，想直接在那边答辩，需要走什么流程？",
+    "answer": "结论：在校外教学科研单位做毕业论文的学生一般应回校参加毕业论文答辩；有特殊情况需在校外答辩者，应经学院（系）同意后报本科生院教务处批准。\n依据：第三十四条规定，在校外教学科研单位做毕业论文的学生一般应回校参加毕业论文答辩，有特殊情况需在校外答辩者，应经学院（系）同意后报本科生院教务处批准；第三十三条规定，在校外完成毕业论文的学生，经指导教师评阅合格并同意答辩后，应提前一周向学院（系）答辩委员会提交论文和答辩申请，答辩资格审定和答辩程序、答辩要求按照第二十四条、第二十五条、第二十六条、第二十七条执行。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 355,
+    "tok_out": 166,
+    "latency_ms": 2672,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "怎么注销学信网账号",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：资料仅涉及在校生学籍信息修改和四六级报考相关内容，未涉及学信网账号注销\n出处：在校生学籍信息修改（https://uc.whu.edu.cn/xs/xjxl/zxsxjxgxxxg.htm）、四六级报考（https://uc.whu.edu.cn/xs/sljbk.htm）",
+    "tok_in": 359,
+    "tok_out": 92,
+    "latency_ms": 1154,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "学校为啥要专门搞毕业论文书写格式规范？",
+    "answer": "结论：学校制定毕业论文书写格式规范，是为了统一我校本科生毕业论文的书写格式，同时毕业论文写作是反映学生毕业论文工作成效的重要途经，是考核学生掌握和运用所学基础理论、基本知识、基本技能从事科学研究和解决实际问题能力的有效手段，掌握撰写毕业论文的基本能力是本科人才培养中的一个十分重要的环节。\n依据：资料[1]明确说明“为了统一我校本科生毕业论文的书写格式，特制定本规范”，并阐述了毕业论文写作在考核学生能力和本科人才培养中的重要作用。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 289,
+    "tok_out": 126,
+    "latency_ms": 2271,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "老师，我想自己定毕业论文题目，需要满足什么条件吗？",
+    "answer": "结论：学生可根据兴趣自己申报毕业论文题目，但须经指导教师批准、学院（系）或毕业论文课程组审核通过后，方可作为毕业论文题目；同时题目应具有可行性，符合本科生知识、能力、水平和工作条件的实际，满足本科毕业论文工作量要求，避免过多和过少两个极端，保证在规定时间内通过努力能够完成任务或取得阶段性成果。\n依据：学生可根据兴趣自己申报题目，经过指导教师批准，学院（系）或毕业论文课程组审核通过后，作为毕业论文题目；论文题目要具有可行性，符合本科生知识、能力、水平和工作条件的实际，切实满足本科毕业论文工作量的要求，避免过多和过少两个极端。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 361,
+    "tok_out": 161,
+    "latency_ms": 2129,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "怎么在校园里养猫",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）。\n依据：资料内容仅涉及学生证办理、毕业论文答辩及学籍信息修改等教务事项，未涉及校园养猫相关规定。\n出处：学生证相关业务、毕业论文设计、在校生学籍信息修改",
+    "tok_in": 382,
+    "tok_out": 62,
+    "latency_ms": 1492,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "学长，我论文里有个附录，里面的图和公式编号该怎么写？另外这个事找哪个办公室办？",
+    "answer": "结论：附录中的图编号为“图A1”等，公式编号为“（A1）”等；该事找教务处，电话027-68756866。\n依据：资料[1]规定附录内图、表、公式依此类推为“图A1、表A1、式（A1）”等，并注明对应办理办公室为教务处、电话027-68756866；资料[3]规定附录中的第n个公式用序号“（An）”表示。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 399,
+    "tok_out": 127,
+    "latency_ms": 2269,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 11
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "我是大三学生，马上要参加毕业论文答辩了，想确认一下具体的流程和时间要求是怎样的？",
+    "answer": "结论：答辩流程包括论文陈述和答辩提问两个环节，学生陈述不少于10分钟，老师提问和学生回答不少于5分钟；答辩前需完成毕业论文并向学院（系）提出答辩申请，学院（系）审核后提前公布具有答辩资格的学生名单及具体答辩时间安排。\n依据：第二十四条、第二十六条。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 384,
+    "tok_out": 91,
+    "latency_ms": 1658,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 2
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "老师，毕业论文附录里一般放哪些不宜放在正文的支撑材料呀？",
+    "answer": "结论：毕业论文附录可编入不宜放在正文中的重要支撑材料，包括某些重要的原始数据、详细数学推导、程序全文及其说明、复杂的图表、设计图纸等一系列需要补充提供的说明材料。\n依据：资料[1]明确列出了附录可收录的材料类型。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 316,
+    "tok_out": 78,
+    "latency_ms": 1078,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "我想确认下，除了抄袭，还有哪些具体的学术不端行为在第二十条里被明确列出来了？",
+    "answer": "结论：第二十条明确列出的学术不端行为除抄袭外，还包括雷同、伪造数据、请人代写。\n依据：第二十条规定毕业论文出现抄袭、雷同、伪造数据、请人代写等现象，一经查实视情节轻重按考试违纪处理，并追究指导教师的相关责任。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 417,
+    "tok_out": 88,
+    "latency_ms": 1136,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "老师，毕业论文课程组在成绩评定之后，还要做哪些后续工作？",
+    "answer": "结论：毕业论文课程组在成绩评定后，还要做质量分析、推荐优秀论文等后续工作。\n依据：毕业论文课程组主要负责毕业论文指导、评阅、答辩、成绩评定、质量分析、推荐优秀论文等具体工作。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 387,
+    "tok_out": 72,
+    "latency_ms": 1146,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "我想问下，像那种复杂的图表或者设计图纸，应该放在论文的哪个部分？",
+    "answer": "结论：复杂的图表或设计图纸可编入毕业论文的附录中。\n依据：对于一些不宜放在正文中的重要支撑材料，可编入毕业论文的附录中，包括复杂的图表、设计图纸等需要补充提供的说明材料。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 394,
+    "tok_out": 69,
+    "latency_ms": 1533,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "学长，我想问下论文里图的标题和序号应该用什么字体和字号呀？",
+    "answer": "结论：图序号和图标题居中置于图下方，用小4号宋体。\n依据：每幅插图应有图标题和图序号，图序号按章编排，图序号之后空一格写图标题，图序号和图标题居中置于图下方，用小4号宋体。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 674,
+    "tok_out": 81,
+    "latency_ms": 1595,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 2
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "学长，我想问下论文里表格的序号和题之间要空几格？还有那个标题和序号放在表格的哪个位置？",
+    "answer": "结论：表标题和表序号之间应空一格；表标题和表序号居中置于表上方。\n依据：资料[1]规定“表标题和表序号之间应空一格，表标题和表序号居中置于表上方”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 449,
+    "tok_out": 73,
+    "latency_ms": 1108,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "学长，我想问下毕业论文搞完之后，学院那边具体要把哪些材料整理存档啊？",
+    "answer": "结论：毕业论文工作结束后，学院应将学生毕业论文、任务书、开题报告、成绩评定表、指导教师评分表、论文评阅表、答辩评分表、答辩表决票、毕业论文信息汇总表等归类整理存档。\n依据：第三十七条明确规定了学院需整理存档的毕业论文相关材料清单。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 412,
+    "tok_out": 87,
+    "latency_ms": 1400,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "学长，那个新的毕业论文条例是从哪天开始生效的呀？",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）。\n依据：资料未提及该条例的生效日期。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 354,
+    "tok_out": 51,
+    "latency_ms": 1285,
+    "j": {
+     "ok": false,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "我是大三学生，我们系想根据学科特点搞个更细的毕业论文管理办法，这得走啥流程才能生效？",
+    "answer": "结论：学院（系）可根据不同学科特点制定更加具体的毕业论文（设计）管理办法和实施细则，报本科生院教务处审定后执行。\n依据：第三十九条规定，学院（系）可根据不同学科特点制定更加具体的毕业论文（设计）管理办法和实施细则，报本科生院教务处审定后执行；个别专业对毕业论文形式和内容有特殊要求、不能适用本条例者，应及时制定相关专业毕业论文管理细则，报本科生院教务处审定后执行。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 368,
+    "tok_out": 116,
+    "latency_ms": 1694,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "老师，选题的时候工作量怎么把握？是不是越多越好？",
+    "answer": "结论：资料中没有涉及选题工作量“多少为宜”或“是否越多越好”的具体标准，建议咨询本科生院（027-68756893）。\n依据：资料仅说明毕业论文选题是确保课程效果、提高论文质量的关键，各学院（系）及毕业论文课程组要加强选题工作并做好选题指导，但未涉及工作量把握标准。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 306,
+    "tok_out": 95,
+    "latency_ms": 1575,
+    "j": {
+     "ok": false,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "学长，我想问下论文封面和学术声明的排版具体该咋弄？有没有什么硬性规定？",
+    "answer": "结论：论文封面须按封面示例排版，字体、字号、间距、武汉大学图标等不得改变，封面用120g白色铜版纸装订；学术声明须按学术声明示例排版，其中“郑重声明”为宋体粗体2号居中，声明内容为宋体4号。\n依据：资料[1]规定具体排版规范见封面示例，字体、字号、间距、武汉大学图标等不得改变，封面为120g白色铜版纸装订；学术声明中“郑重声明”为宋体粗体2号居中，声明内容为宋体4号，具体排版规范见学术声明示例。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 648,
+    "tok_out": 158,
+    "latency_ms": 4808,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 7
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "学长，我想问下论文里公式的编号应该放在哪里，用什么符号括起来呀？",
+    "answer": "结论：公式的编号用圆括号括起来，放在公式右边行末。\n依据：资料[1]规定，公式的编号用圆括号括起来放在公式右边行末；公式与编号之间不加虚线。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 468,
+    "tok_out": 69,
+    "latency_ms": 1556,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "老师，我在整理文献格式，那个磁盘软件对应的文献类型标识符是啥来着？",
+    "answer": "结论：磁盘软件对应的文献类型标识符是［CP/DK］。\n依据：资料中明确列出“［CP/DK］——磁盘软件(computer program on disk)”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 409,
+    "tok_out": 61,
+    "latency_ms": 960,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "学长，我在外面做毕设，多久跟学院汇报一次进度啊？",
+    "answer": "结论：资料未规定具体汇报间隔，只要求定期向学院（系）或本专业毕业论文课程组汇报毕业论文进展情况。\n依据：第三十二条规定在校外进行毕业论文的学生须定期向学院（系）或本专业毕业论文课程组汇报毕业论文进展情况，但未明确“多久一次”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 332,
+    "tok_out": 84,
+    "latency_ms": 1486,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "怎么申请出国交换到欧洲",
+    "answer": "结论：资料中没有涉及“申请出国交换到欧洲”的具体流程，仅涉及因自己联系出国（境）学习等原因中断学习时可申请保留学籍。\n依据：学生因自己联系出国（境）学习、参加学校组织的跨校联合培养项目等原因中断学校学习的，经本人申请、学院（系）审核同意，本科生院批准后可以保留学籍，累计保留学籍时间不得超过两年。\n出处：本科生学籍异动办理，https://uc.whu.edu.cn/xs/xjxl/bksxjydbl.htm",
+    "tok_in": 486,
+    "tok_out": 116,
+    "latency_ms": 1780,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "学长，我论文写完了，是不是直接就能去答辩了？还是得先找老师？",
+    "answer": "结论：不能直接去答辩，论文撰写完成后须先交指导教师评阅，由指导教师填写评分表并给出是否同意答辩的意见；之后还需向学院（系）提出答辩申请，经学院（系）审核并公布具有答辩资格的学生名单后方可参加答辩。\n依据：第二十一条规定学生毕业论文撰写完成后首先交指导教师评阅，指导教师填写《武汉大学本科生毕业论文（设计）指导教师评分表》并给出是否同意答辩的意见；第二十四条规定学生完成毕业论文后向学院（系）提出答辩申请，学院（系）审核后提前公布具有答辩资格的学生名单及具体答辩时间安排。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 390,
+    "tok_out": 152,
+    "latency_ms": 2269,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "老师，咱毕业论文题目除了自己定，还能跟外面的单位一起搞吗？",
+    "answer": "结论：可以，论文题目可结合生产实践、社会实践和科研实践，鼓励学院与外单位科研院所、大型企事业研发和生产单位联合拟定论文题目，符合要求的可采取联合指导的方式。\n依据：资料[1]明确论文题目应尽可能结合生产实践、社会实践和科研实践，体现综合性，并鼓励学院与外单位科研院所、大型企事业研发和生产单位联合拟定论文题目，符合要求的可采取联合指导方式。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 506,
+    "tok_out": 115,
+    "latency_ms": 2038,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "计算机学院院长的邮箱是多少",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）。\n依据：资料中未包含任何关于计算机学院院长邮箱的信息。\n出处：毕业论文设计、辅修报名及要求相关资料均未涉及该内容。",
+    "tok_in": 343,
+    "tok_out": 49,
+    "latency_ms": 847,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "我是大四学生，论文评阅没通过，接下来该怎么处理才能参加答辩？",
+    "answer": "结论：资料中没有涉及论文评阅未通过后如何补救或重新申请答辩的具体处理办法，建议咨询本科生院（027-68756893）。\n依据：第二十四条规定论文评阅不合格者不能获得答辩资格，但未说明后续补救或重新申请答辩的程序。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 423,
+    "tok_out": 81,
+    "latency_ms": 2393,
+    "j": {
+     "ok": false,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "网上期刊的文献类型标识符是不是J/OL？",
+    "answer": "结论：是，网上期刊的文献类型标识符为［J/OL］。\n依据：资料中明确列出“［J/OL］ ——网上期刊(serial online)”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 402,
+    "tok_out": 61,
+    "latency_ms": 1161,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "学长，我想问下论文里表格的序号和标题之间要空几格？还有那个标题和序号放在表格的哪个位置？",
+    "answer": "结论：表标题和表序号之间应空一格；表标题和表序号居中置于表上方。\n依据：资料[1]规定，表标题和表序号之间应空一格，表标题和表序号居中置于表上方。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 449,
+    "tok_out": 73,
+    "latency_ms": 2753,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "硕士推免和博士申请哪个难",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：资料仅涉及推免工作安排、大创项目成果加分、学科竞赛加分等内容，未涉及博士申请难度比较\n出处：推免工作，https://uc.whu.edu.cn/xs/xjxl/tmgz.htm；创新创业训练项目，https://uc.whu.edu.cn/xs/cxsj/cxcyxlxm.htm；学科竞赛，https://uc.whu.edu.cn/xs/cxsj/xkjs.htm",
+    "tok_in": 348,
+    "tok_out": 114,
+    "latency_ms": 1622,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "学长，我写毕业论文引言的时候，具体得包含哪些内容板块呀？",
+    "answer": "[ERROR]",
+    "tok_in": 0,
+    "tok_out": 0,
+    "latency_ms": 0,
+    "j": {
+     "ok": false,
+     "recall": 0.0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "我是大四学生，论文在校外写的，老师同意答辩了，我最早得提前多久把论文和申请交给学院答辩委员会？",
+    "answer": "结论：应提前一周向学院（系）答辩委员会提交论文和答辩申请。\n依据：在校外完成毕业论文的学生，经指导教师评阅合格并同意答辩后，应提前一周向学院（系）答辩委员会提交论文和答辩申请。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 385,
+    "tok_out": 75,
+    "latency_ms": 1205,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "国家奖学金一年多少钱",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：资料中未提及国家奖学金金额相关信息\n出处：资料[1][2][3]均未涉及该内容",
+    "tok_in": 405,
+    "tok_out": 44,
+    "latency_ms": 611,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 3
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "助学金申请需要准备哪些材料",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：资料内容涉及毕业论文附录、选题准备及学籍异动办理材料，未提及助学金申请所需材料\n出处：毕业论文设计、本科生学籍异动办理",
+    "tok_in": 374,
+    "tok_out": 55,
+    "latency_ms": 1250,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "宿舍能不能自己装空调",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）。\n依据：资料内容涉及毕业论文总结、学籍异动及毕业论文选题，未涉及宿舍安装空调事项。\n出处：毕业论文设计、本科生学籍异动办理",
+    "tok_in": 345,
+    "tok_out": 52,
+    "latency_ms": 846,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "申请交换生需要雅思多少分",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）。\n依据：资料未提及交换生申请的语言成绩要求。\n出处：资料[1][2][3]均未涉及该内容。",
+    "tok_in": 457,
+    "tok_out": 46,
+    "latency_ms": 678,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 3
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "体育课选课能不能换项目",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：资料仅涉及通识课程建设和大创项目管理，未提及体育课选课或换项目相关规定\n出处：通识教育（https://uc.whu.edu.cn/xs/tsjy.htm）；创新创业训练项目（https://uc.whu.edu.cn/xs/cxsj/cxcyxlxm.htm）",
+    "tok_in": 412,
+    "tok_out": 87,
+    "latency_ms": 1676,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "怎么申请校园地助学贷款",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：资料未包含校园地助学贷款申请相关信息\n出处：资料中无相关条目",
+    "tok_in": 407,
+    "tok_out": 37,
+    "latency_ms": 638,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "学校有没有游泳馆",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）。\n依据：资料中没有涉及学校游泳馆的相关信息。\n出处：资料未涉及。",
+    "tok_in": 288,
+    "tok_out": 35,
+    "latency_ms": 737,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "deepseek-flash"
+   },
+   {
+    "q": "怎么加入学生会",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）。\n依据：资料未包含学生会加入相关信息。\n出处：资料[1][2][3]均未涉及学生会事宜。",
+    "tok_in": 395,
+    "tok_out": 43,
+    "latency_ms": 641,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 3
+    },
+    "model": "deepseek-flash"
+   }
+  ]
+ },
+ "qwen-flash": {
+  "n": 67,
+  "ok": 47,
+  "exact_same_as_recorded": 0,
+  "tok_in": 23855,
+  "tok_out": 4567,
+  "p50_ms": 956,
+  "elapsed_s": 132.3,
+  "recs": [
+   {
+    "q": "学长，请教一下，那个缩写DB/MT在咱们图书馆分类里具体是指啥介质上的数据库呀？",
+    "answer": "结论：DB/MT是指磁带数据库。\n依据：资料中明确标注［DB/MT］——磁带数据库(database on magnetic tape)。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 365,
+    "tok_out": 51,
+    "latency_ms": 588,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "我想参加学科竞赛，具体该怎么操作？",
+    "answer": "结论：学生可登陆本科生院网站“学科竞赛”专栏关注立项情况、赛事通知及成绩公示，并按照各个竞赛的赛事报名通知，进行报名、参加备赛培训、参赛等。\n依据：资料指出学生可登陆本科生院网站“学科竞赛”专栏，关注年度学科竞赛立项情况、赛事通知、赛事成绩公示等；学生按照各个竞赛的赛事报名通知，进行报名、参加备赛培训、参赛等。\n出处：学科竞赛，https://uc.whu.edu.cn/xs/cxsj/xkjs.htm",
+    "tok_in": 392,
+    "tok_out": 117,
+    "latency_ms": 1176,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "那个学术声明里的“郑重声明”这四个字，排版要求是什么字体和字号？",
+    "answer": "结论：宋体粗体2号居中\n依据：资料[1]中关于学术声明的排版规范明确指出“郑重声明 (宋体粗体2号居中)”\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 647,
+    "tok_out": 57,
+    "latency_ms": 756,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 3
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "学长，写毕业论文时参考文献的著录格式得按哪个国家标准来？",
+    "answer": "结论：参考文献的著录应符合国家标准GB/T7714—2005《文后参考文献著录规则》。\n依据：资料明确指出参考文献的著录均应符合国家有关标准，按照GB/T7714—2005《文后参考文献著录规则》执行。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 624,
+    "tok_out": 87,
+    "latency_ms": 1016,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 4
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "引言部分在写作风格上有什么特别要求？能不能直接抄摘要？",
+    "answer": "结论：引言要求言简意赅，注意不要与摘要雷同或成为摘要的注解，因此不能直接抄摘要。\n依据：引言应包括毕业论文选题的背景、目的和意义等，要求言简意赅，注意不要与摘要雷同或成为摘要的注解。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 362,
+    "tok_out": 80,
+    "latency_ms": 1104,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "我在写参考文献，如果引用的是学位论文，格式里那个文献类型标识符应该用哪个字母？",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅列举了期刊[J]、图书[M]、会议论文集及电子文献[DB/OL]的格式，未提及学位论文的文献类型标识符。\n出处：资料中没有涉及，建议咨询本科生院（027-68756893）",
+    "tok_in": 485,
+    "tok_out": 88,
+    "latency_ms": 1176,
+    "j": {
+     "ok": false,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "请问成果目录里具体要列哪些东西？",
+    "answer": "结论：成果目录里具体要列本科期间发表的与学位论文相关的已发表论文或被鉴定的技术成果、发明专利等成果。\n依据：包括本科期间发表的与学位论文相关的已发表论文或被鉴定的技术成果、发明专利等成果，应在成果目录中列出。此项不是必需项，空缺时可以略掉。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 394,
+    "tok_out": 84,
+    "latency_ms": 975,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "我是大四学生，想问问我们学院在毕业论文这块具体要负责哪些事？",
+    "answer": "结论：学院（系）需制定具体的毕业论文管理办法和实施细则并报教务处审定；在课程开设前一个月组织指导教师进行选题准备，包括召开指导会、概述题目要求、列出参考资料、与学生沟通及审核学生自拟题目。\n依据：第三十九条规定学院可根据学科特点制定具体管理办法和实施细则；第十条规定学院或课程组应组织选题准备工作，指导学生选题并审核学生申报的题目。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 442,
+    "tok_out": 106,
+    "latency_ms": 1156,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "写中文摘要的时候，字数大概控制在多少比较合适？",
+    "answer": "结论：中文摘要字数以300-500字为宜。\n依据：中文摘要内容应概括反映本论文的主要内容，语言力求精练、准确，以300-500字为宜。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 622,
+    "tok_out": 69,
+    "latency_ms": 935,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 4
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "四六级多少分算优秀",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅包含四六级考试的举办频率、报名资格、报名流程及注意事项，未提及具体的分数标准或“优秀”的界定。\n出处：资料中没有涉及，建议咨询本科生院（027-68756893）",
+    "tok_in": 327,
+    "tok_out": 82,
+    "latency_ms": 968,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "老师，咱们毕业论文题目除了自己定，还能跟外面的单位一起搞吗？",
+    "answer": "结论：可以，鼓励学院与外单位科研院所、大型企事业研发和生产单位联合拟定论文题目。\n依据：资料指出论文题目应尽可能结合生产实践、社会实践和科研实践，鼓励学院与外单位科研院所、大型企事业研发和生产单位联合拟定论文题目，符合要求的可采取联合指导的方式。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 517,
+    "tok_out": 88,
+    "latency_ms": 1044,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "学长，写论文的时候，本科期间发的跟学位论文相关的论文或者专利，是必须列在成果目录里吗？",
+    "answer": "结论：不是必需项，空缺时可以略掉。\n依据：包括本科期间发表的与学位论文相关的已发表论文或被鉴定的技术成果、发明专利等成果，应在成果目录中列出。此项不是必需项，空缺时可以略掉。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 525,
+    "tok_out": 70,
+    "latency_ms": 917,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "老师，我在附录里列公式的时候，序号格式跟正文不一样吗？具体是啥格式？",
+    "answer": "结论：附录中的公式序号格式与正文不同，第n个公式用序号“（An）”表示。\n依据：资料指出附录中的第n个公式用序号“（An）”表示，且附录内的公式依此类推为“式（A1）”等。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 504,
+    "tok_out": 83,
+    "latency_ms": 994,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "请问一下，如果答辩委员会要分成几个小组，每个小最少得几个人？还要设几个组长？",
+    "answer": "结论：每个答辩小组不少于3人，设组长1人。\n依据：答辩委员会可根据需要分成若干答辩小组，每组成员不少于3人，设组长1人。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 477,
+    "tok_out": 59,
+    "latency_ms": 974,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 4
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "校外做毕设的同学，默认情况下答辩地点是在学校还是校外？",
+    "answer": "结论：默认情况下答辩地点是在学校。\n依据：在校外教学科研单位做毕业论文的学生一般应回校参加毕业论文答辩，有特殊情况需在校外答辩者，应经学院（系）同意后报本科生院教务处批准。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 341,
+    "tok_out": 71,
+    "latency_ms": 1045,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "老师，我在理文献格式，那个磁盘软件对应的文献类型标识符是啥来着？",
+    "answer": "结论：磁盘软件对应的文献类型标识符是［CP/DK］。\n依据：资料中明确列出了电子参考文献建议标识，其中［CP/DK］代表磁盘软件(computer program on disk)。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 424,
+    "tok_out": 66,
+    "latency_ms": 778,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "如果公式太长了需要换行，等号或者加减乘除这些符号应该放在新行的什么位置？",
+    "answer": "结论：等号或运算符号应在转行后的行首。\n依据：公式较长时应在“＝”前转行或在“＋、－、×、÷”运算符号处转行，等号或运算符号应在转行后的行首。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 409,
+    "tok_out": 77,
+    "latency_ms": 858,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "确定要参加某个竞赛后，我具体需要做哪几件事？",
+    "answer": "结论：按照各个竞赛的赛事报名通知，进行报名、参加备赛培训、参赛。\n依据：学生按照各个竞赛的赛事报名通知，进行报名、参加备赛培训、参赛等。\n出处：学科竞赛，https://uc.whu.edu.cn/xs/cxsj/xkjs.htm",
+    "tok_in": 414,
+    "tok_out": 66,
+    "latency_ms": 1539,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "学院在毕业论文经费这块具体要负责啥？",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅涉及毕业论文管理办法制定、选题准备、课程组职责及条例解释等内容，未提及经费管理相关条款。\n出处：资料中没有涉及",
+    "tok_in": 388,
+    "tok_out": 60,
+    "latency_ms": 775,
+    "j": {
+     "ok": false,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "学长，我在写论文，附录里的公式编号该怎么标？正文里引用它的时候又该怎么写？",
+    "answer": "结论：附录中的公式序号用“（An）”表示（n为附录内公式顺序），正文中引用时采用“见公式（An）”的表述。\n依据：资料指出附录中的第n个公式用序号“（An）”表示，文中引用公式时，采用“见公式（3.2）”这类表述（即“见公式+序号”）。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 432,
+    "tok_out": 104,
+    "latency_ms": 1195,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "学长，我参加学校认可的立项赛事拿了奖，想申请创新学分和推免加分，具体该找哪个部门办手续？",
+    "answer": "结论：请前往教务处办理手续，联系电话为027-68756866。\n依据：学生参加学校认可的学科竞赛（如：立项赛事）获得的成绩，可以申请创新学分，可以在推免中申请学术加分，对应办理办公室及电话为教务处，027-68756866。\n出处：学科竞赛，https://uc.whu.edu.cn/xs/cxsj/xkjs.htm",
+    "tok_in": 429,
+    "tok_out": 97,
+    "latency_ms": 1001,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 4
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "请问一下，确定要参加某个竞赛后，我具体需要哪几件事？",
+    "answer": "[ERROR]",
+    "tok_in": 0,
+    "tok_out": 0,
+    "latency_ms": 0,
+    "j": {
+     "ok": false,
+     "recall": 0.0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "学长，我本科期间发过一篇跟毕业论文相关的论文，写致谢部分的时候需要把它列出来吗？",
+    "answer": "[ERROR]",
+    "tok_in": 0,
+    "tok_out": 0,
+    "latency_ms": 0,
+    "j": {
+     "ok": false,
+     "recall": 0.0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "学长，我写毕业论文摘要的时候，字数大概控制在多少合适？另外关键词要写几个，跟摘要放一起吗？",
+    "answer": "[ERROR]",
+    "tok_in": 0,
+    "tok_out": 0,
+    "latency_ms": 0,
+    "j": {
+     "ok": false,
+     "recall": 0.0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "我想查一下M/CD这个代码，它对应的是哪种载体上的图书？",
+    "answer": "[ERROR]",
+    "tok_in": 0,
+    "tok_out": 0,
+    "latency_ms": 0,
+    "j": {
+     "ok": false,
+     "recall": 0.0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "如果答辩委员会要分成几个小组，每个小组最少得几个人？还要设几个组长？",
+    "answer": "[ERROR]",
+    "tok_in": 0,
+    "tok_out": 0,
+    "latency_ms": 0,
+    "j": {
+     "ok": false,
+     "recall": 0.0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "老师，我提交参考文献格式时，如果是存在磁盘里的软件，还有那种网上发布的期刊，文献类型标识代码分别该填啥？",
+    "answer": "结论：磁盘软件填［CP/DK］，网上期刊填［J/OL］。\n依据：资料中明确列出了电子参考文献建议标识，其中［CP/DK］代表磁盘软件(computer program on disk)，［J/OL］代表网上期刊(serial online)。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 433,
+    "tok_out": 81,
+    "latency_ms": 987,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "我是2021级的本科生，想查一下咱们学校关于毕业论文工作的最新管理规定，应该看哪个文件？",
+    "answer": "结论：资料中未明确提及“最新”管理规定的具体文件名称或版本年份，仅提供了《本科生毕业论文管理办法》的部分条款内容。\n依据：资料[1]提到“为进一步加强我校本科生毕业论文管理工作，提高毕业论文质量，特制订本办法”，资料[2]和[3]分别引用了该办法中关于选题可行性和检查工作的具体条款，但未说明该办法的发布或修订时间。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 348,
+    "tok_out": 108,
+    "latency_ms": 1110,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 3
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "我是大四的，论文在外地实验室做，想直接在那边答辩，需要走什么流程？",
+    "answer": "结论：一般应回校参加答辩；如有特殊情况需在校外答辩，需经学院（系）同意并报本科生院教务处批准。\n依据：在校外教学科研单位做毕业论文的学生一般应回校参加毕业论文答辩，有特殊情况需在校外答辩者，应经学院（系）同意后报本科生院教务处批准。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 372,
+    "tok_out": 91,
+    "latency_ms": 1402,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "怎么注销学信网账号",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅涉及在校生学籍姓名变更流程及四六级考试报名注意事项，未包含学信网账号注销的相关信息。\n出处：资料中没有涉及，建议咨询本科生院（027-68756893）",
+    "tok_in": 369,
+    "tok_out": 76,
+    "latency_ms": 975,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "学校为啥要专门搞毕业论文书写格式规范？",
+    "answer": "结论：为了统一我校本科生毕业论文的书写格式。\n依据：资料指出，毕业论文写作是反映学生毕业论文工作成效的重要途经，是考核学生掌握和运用所学基础理论、基本知识、基本技能从事科学研究和解决实际问题能力的有效手段，掌握撰写毕业论文的基本能力是本科人才培养中的一个十分重要的环节，因此特制定本规范以统一书写格式。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 307,
+    "tok_out": 93,
+    "latency_ms": 1122,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "老师，我想自己定毕业论文题目，需要满足什么条件吗？",
+    "answer": "结论：学生可根据兴趣自己申报题目，但需经过指导教师批准，并经学院（系）或毕业论文课程组审核通过；同时题目需具备可行性，符合本科生实际水平和工作量要求，且鼓励结合前期科研项目成果。\n依据：学生可根据兴趣自己申报题目，经过指导教师批准，学院（系）或毕业论文课程组审核通过后，作为毕业论文题目；论文题目要具有可行性，符合本科生知识、能力、水平和工作条件的实际，切实满足本科毕业论文工作量的要求；鼓励学生根据兴趣在教师指导下自拟题目，并创造性地开展工作，鼓励结合“大学生业余科研”和“大学生创新性实验”等前期项目成果拟定毕业论文题目。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 371,
+    "tok_out": 160,
+    "latency_ms": 1688,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "怎么在校园里养猫",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅包含学生证办理、毕业论文答辩及学籍信息修改相关内容，未提及校园养猫相关规定。\n出处：资料中没有涉及",
+    "tok_in": 400,
+    "tok_out": 57,
+    "latency_ms": 722,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "学长，我论文里有个附录，里面的图和公式编号该怎么写？另外这个事找哪个办公室办？",
+    "answer": "结论：附录内的图、表、公式编号依次用“图A1、表A1、式（A1）”等表示，附录分级序号可用“附A1、附A1.1”等；该事项对应办理办公室为教务处，电话027-68756866。\n依据：论文附录依次用大写字母“附录A、附录B……”表示，附录内的分级序号可采用“附A1、附A1.1……”等表示，图、表、公式均依此类推为“图A1、表A1、式（A1）”等；对应办理办公室及电话为教务处，027-68756866。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 433,
+    "tok_out": 179,
+    "latency_ms": 1838,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 14
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "我是大三学生，马上要参加毕业论文答辩了，想确认一下具体的流程和时间要求是怎样的？",
+    "answer": "结论：答辩包括论文陈述和答辩提问两个环节，学生陈述不少于10分钟，老师提问和学生回答不少于5分钟；具体答辩时间由学院（系）审核后提前公布。\n依据：第二十六条规定答辩应包括论文陈述和答辩提问两个环节，学生陈述应不少于10分钟，老师提问和学生回答不少于5分钟；第二十四条规定学院（系）审核后应提前公布具有答辩资格的学生名单及具体的答辩时间安排。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 402,
+    "tok_out": 114,
+    "latency_ms": 1244,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 4
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "老师，毕业论文附录里一般放哪些不宜放在正文的支撑材料呀？",
+    "answer": "结论：毕业论文附录中可编入某些重要的原始数据、详细数学推导、程序全文及其说明、复杂的图表、设计图纸等一系列需要补充提供的说明材料。\n依据：资料指出，对于一些不宜放在正文中的重要支撑材料，可编入毕业论文的附录中，包括某些重要的原始数据、详细数学推导、程序全文及其说明、复杂的图表、设计图纸等。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 334,
+    "tok_out": 100,
+    "latency_ms": 1215,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "我想确认下，除了抄袭，还有哪些具体的学术不端行为在第二十条里被明确列出来了？",
+    "answer": "结论：除了抄袭，第二十条明确列出的学术不端行为还包括雷同、伪造数据、请人代写。\n依据：资料[2]第二十条规定：“毕业论文出现抄袭、雷同、伪造数据、请人代写等现象，一经查实视情节轻重按考试违纪处理……”\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 430,
+    "tok_out": 84,
+    "latency_ms": 961,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "老师，毕业论文课程组在成绩评定之后，还要做哪些后续工作？",
+    "answer": "结论：资料中未明确列出成绩评定之后的具体后续工作步骤，仅提及毕业论文课程组负责质量分析和推荐优秀论文等具体工作。\n依据：资料[1]指出毕业论文课程组负责“毕业论文指导、评阅、答辩、成绩评定、质量分析，推荐优秀论文等具体工作”，但未说明这些工作是在成绩评定之后按顺序进行的，也未提及成绩评定后的其他特定流程。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 398,
+    "tok_out": 107,
+    "latency_ms": 1724,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "我想问下，像那种复杂的图表或者设计图纸，应该放在论文的哪个部分？",
+    "answer": "结论：应编入毕业论文的附录中。\n依据：对于一些不宜放在正文中的重要支撑材料，可编入毕业论文的附录中，包括复杂的图表、设计图纸等需要补充提供的说明材料。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 405,
+    "tok_out": 64,
+    "latency_ms": 783,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "学长，我想问下论文里图的标题和序号应该用什么字体和字号呀？",
+    "answer": "结论：图序号和图标题居中置于图下方，使用小4号宋体。\n依据：每幅插图应有图标题和图序号，图序号和图标题居中置于图下方，用小4号宋体。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 694,
+    "tok_out": 70,
+    "latency_ms": 1284,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 2
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "学长，我想问下论文里表格的序号和题之间要空几格？还有那个标题和序号放在表格的哪个位置？",
+    "answer": "结论：表标题和表序号之间应空一格，表标题和表序号居中置于表上方。\n依据：表标题和表序号之间应空一格，表标题中不能使用标点符号，表标题和表序号居中置于表上方。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 468,
+    "tok_out": 74,
+    "latency_ms": 863,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "学长，我想问下毕业论文搞完之后，学院那边具体要把哪些材料整理存档啊？",
+    "answer": "结论：各学院应将学生毕业论文、任务书、开题报告、成绩评定表、指导教师评分表、论文评阅表、答辩评分表、答辩表决票、毕业论文信息汇总表等归类整理存档。\n依据：第三十七条 毕业论文工作结束后，各学院应将学生毕业论文、任务书、开题报告、成绩评定表、指导教师评分表、论文评阅表、答辩评分表、答辩表决票、毕业论文信息汇总表等归类整理存档。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 425,
+    "tok_out": 116,
+    "latency_ms": 1276,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "学长，那个新的毕业论文条例是从哪天开始生效的呀？",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅包含毕业论文管理的具体执行条款（如资格审核、时间安排、细则制定及解释权归属），未提及该条例的生效日期。\n出处：资料中没有涉及，建议咨询本科生院（027-68756893）",
+    "tok_in": 372,
+    "tok_out": 82,
+    "latency_ms": 919,
+    "j": {
+     "ok": false,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "我是大三学生，我们系想根据学科特点搞个更细的毕业论文管理办法，这得走啥流程才能生效？",
+    "answer": "结论：需制定更加具体的毕业论文（设计）管理办法和实施细则，报本科生院教务处审定后执行。\n依据：第三十九条规定，在本条例指导下，学院（系）可根据不同学科特点制定更加具体的毕业论文（设计）管理办法和实施细则，报本科生院教务处审定后执行。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 383,
+    "tok_out": 82,
+    "latency_ms": 1070,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "老师，选题的时候工作量怎么把握？是不是越多越好？",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅提及毕业论文选题的原则、学院对工作的重视及指导教师的安排，未涉及选题工作量的具体把握标准或是否越多越好的规定。\n出处：资料中没有涉及",
+    "tok_in": 328,
+    "tok_out": 66,
+    "latency_ms": 789,
+    "j": {
+     "ok": false,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "学长，我想问下论文封面和学术声明的排版具体该咋弄？有没有什么硬性规定？",
+    "answer": "结论：封面和学术声明有严格的硬性规定，具体排版规范需参照官方提供的示例，且字体、字号、间距及图标等不得改变。\n依据：封面需使用120g白色铜版纸装订，具体排版见封面示例；学术声明标题为宋体粗体2号居中，内容为宋体4号，具体排版见学术声明示例。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 663,
+    "tok_out": 101,
+    "latency_ms": 1162,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 0.667,
+     "nums_outside": 0,
+     "nums_total": 3
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "学长，我想问下论文里公式的编号应该放在哪里，用什么符号括起来呀？",
+    "answer": "结论：公式的编号用圆括号括起来放在公式右边行末。\n依据：公式的编号用圆括号括起来放在公式右边行末。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 489,
+    "tok_out": 55,
+    "latency_ms": 628,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "老师，我在整理文献格式，那个磁盘软件对应的文献类型标识符是啥来着？",
+    "answer": "结论：磁盘软件对应的文献类型标识符是［CP/DK］。\n依据：资料中明确列出了电子参考文献建议标识，其中［CP/DK］代表磁盘软件(computer program on disk)。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 424,
+    "tok_out": 66,
+    "latency_ms": 795,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "学长，我在外面做毕设，多久跟学院汇报一次进度啊？",
+    "answer": "结论：资料中未规定具体的汇报频率，仅要求定期汇报。\n依据：在校外进行毕业论文的学生须定期向学院（系）或本专业毕业论文课程组汇报毕业论文进展情况。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 348,
+    "tok_out": 61,
+    "latency_ms": 681,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "怎么申请出国交换到欧洲",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅涉及因出国（境）学习中断学校学习后的“保留学籍”办理流程，以及逾期不归导致的“退学”情形，未包含申请出国交换项目的具体渠道、选拔标准或欧洲地区的具体申请指南。\n出处：资料中没有涉及",
+    "tok_in": 498,
+    "tok_out": 82,
+    "latency_ms": 872,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "学长，我论文写完了，是不是直接就能去答辩了？还是得先找老师？",
+    "answer": "结论：不能直接去答辩，需先交指导教师评阅，再向学院（系）提出答辩申请并经审核获得资格。\n依据：学生毕业论文撰写完成后，首先交指导教师评阅；学生完成毕业论文后向学院（系）提出答辩申请，学院（系）审核后公布具有答辩资格的学生名单。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 407,
+    "tok_out": 89,
+    "latency_ms": 920,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 0.5,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "老师，咱毕业论文题目除了自己定，还能跟外面的单位一起搞吗？",
+    "answer": "结论：可以，鼓励学院与外单位科研院所、大型企事业研发和生产单位联合拟定论文题目。\n依据：资料指出论文题目应尽可能结合生产实践、社会实践和科研实践，鼓励学院与外单位科研院所、大型企事业研发和生产单位联合拟定论文题目，符合要求的可采取联合指导的方式。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 517,
+    "tok_out": 88,
+    "latency_ms": 1139,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "计算机学院院长的邮箱是多少",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅涉及答辩委员会组成、辅修课程认定及毕业论文资料保管规定，未包含计算机学院院长邮箱信息。\n出处：资料中没有涉及，建议咨询本科生院（027-68756893）",
+    "tok_in": 360,
+    "tok_out": 78,
+    "latency_ms": 859,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "我是大四学生，论文评阅没通过，接下来该怎么处理才能参加答辩？",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：资料仅规定论文评阅不合格者不能获得答辩资格，但未说明评阅不合格后的具体处理流程或补救措施。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 436,
+    "tok_out": 75,
+    "latency_ms": 815,
+    "j": {
+     "ok": false,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "网上期刊的文献类型标识符是不是J/OL？",
+    "answer": "结论：是\n依据：资料中明确列出［J/OL］ ——网上期刊(serial online)\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 416,
+    "tok_out": 43,
+    "latency_ms": 995,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "学长，我想问下论文里表格的序号和标题之间要空几格？还有那个标题和序号放在表格的哪个位置？",
+    "answer": "结论：表格的表标题和表序号之间应空一格，表标题和表序号居中置于表上方。\n依据：资料指出“表标题和表序号之间应空一格……表标题和表序号居中置于表上方”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 468,
+    "tok_out": 72,
+    "latency_ms": 817,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "硕士推免和博士申请哪个难",
+    "answer": "[ERROR]",
+    "tok_in": 0,
+    "tok_out": 0,
+    "latency_ms": 0,
+    "j": {
+     "ok": false,
+     "recall": 0.0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "学长，我写毕业论文引言的时候，具体得包含哪些内容板块呀？",
+    "answer": "[ERROR]",
+    "tok_in": 0,
+    "tok_out": 0,
+    "latency_ms": 0,
+    "j": {
+     "ok": false,
+     "recall": 0.0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "我是大四学生，论文在校外写的，老师同意答辩了，我最早得提前多久把论文和申请交给学院答辩委员会？",
+    "answer": "[ERROR]",
+    "tok_in": 0,
+    "tok_out": 0,
+    "latency_ms": 0,
+    "j": {
+     "ok": false,
+     "recall": 0.0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "国家奖学金一年多少钱",
+    "answer": "[ERROR]",
+    "tok_in": 0,
+    "tok_out": 0,
+    "latency_ms": 0,
+    "j": {
+     "ok": false,
+     "recall": 0.0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "助学金申请需要准备哪些材料",
+    "answer": "[ERROR]",
+    "tok_in": 0,
+    "tok_out": 0,
+    "latency_ms": 0,
+    "j": {
+     "ok": false,
+     "recall": 0.0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "宿舍能不能自己装空调",
+    "answer": "[ERROR]",
+    "tok_in": 0,
+    "tok_out": 0,
+    "latency_ms": 0,
+    "j": {
+     "ok": false,
+     "recall": 0.0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "申请交换生需要雅思多少分",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅涉及分散实习、学生证办理及毕业论文相关规定，未包含交换生申请及语言成绩要求。\n出处：资料中没有涉及，建议咨询本科生院（027-68756893）",
+    "tok_in": 475,
+    "tok_out": 77,
+    "latency_ms": 1008,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "体育课选课能不能换项目",
+    "answer": "[ERROR]",
+    "tok_in": 0,
+    "tok_out": 0,
+    "latency_ms": 0,
+    "j": {
+     "ok": false,
+     "recall": 0.0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "怎么申请校园地助学贷款",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅包含学生证办理、创新创业训练项目资助及结题、休学申请流程，未提及校园地助学贷款相关内容。\n出处：资料中没有涉及，建议咨询本科生院（027-68756893）",
+    "tok_in": 427,
+    "tok_out": 81,
+    "latency_ms": 1175,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "学校有没有游泳馆",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅涉及实习纪律、毕业要求及学科竞赛奖励，未包含学校体育设施或游泳馆的相关信息。\n出处：资料中没有涉及，建议咨询本科生院（027-68756893）",
+    "tok_in": 313,
+    "tok_out": 77,
+    "latency_ms": 956,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   },
+   {
+    "q": "怎么加入学生会",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅包含学生证办理、创新创业训练项目及学籍信息修改相关内容，未提及学生会加入流程。\n出处：资料中没有涉及",
+    "tok_in": 422,
+    "tok_out": 56,
+    "latency_ms": 769,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-flash"
+   }
+  ]
+ },
+ "qwen-27b": {
+  "n": 67,
+  "ok": 54,
+  "exact_same_as_recorded": 2,
+  "tok_in": 28658,
+  "tok_out": 5260,
+  "p50_ms": 2472,
+  "elapsed_s": 184.7,
+  "recs": [
+   {
+    "q": "学长，请教一下，那个缩写DB/MT在咱们图书馆分类里具体是指啥介质上的数据库呀？",
+    "answer": "结论：DB/MT指磁带上的数据库（database on magnetic tape）。\n依据：资料中明确标注“［DB/MT］——磁带数据库(database on magnetic tape)”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 365,
+    "tok_out": 59,
+    "latency_ms": 2118,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "我想参加学科竞赛，具体该怎么操作？",
+    "answer": "结论：学生可登陆本科生院网站“学科竞赛”专栏关注立项及通知，并按赛事报名通知进行报名、参加备赛培训及参赛。\n依据：资料[3]指出学生可登陆本科生院网站“学科竞赛”专栏，关注年度学科竞赛立项情况、赛事通知、赛事成绩公示等；学生按照各个竞赛的赛事报名通知，进行报名、参加备赛培训、参赛等。\n出处：学科竞赛，https://uc.whu.edu.cn/xs/cxsj/xkjs.htm",
+    "tok_in": 392,
+    "tok_out": 110,
+    "latency_ms": 3301,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "那个学术声明里的“郑重声明”这四个字，排版要求是什么字体和字号？",
+    "answer": "结论：宋体粗体2号居中\n依据：资料[1]中明确标注“郑重声明 (宋体粗体2号居中)”\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 647,
+    "tok_out": 52,
+    "latency_ms": 2272,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 3
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "学长，写毕业论文时参考文献的著录格式得按哪个国家标准来？",
+    "answer": "结论：参考文献的著录应符合国家标准，按照GB/T7714—2005《文后参考文献著录规则》执行。\n依据：资料[2]明确指出“参考文献的著录均应符合国家有关标准（按照GB/T7714—2005《文后参考文献著录规则》执行）”。\n出处：https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 624,
+    "tok_out": 92,
+    "latency_ms": 3224,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 5
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "引言部分在写作风格上有什么特别要求？能不能直接抄摘要？",
+    "answer": "[ERROR]",
+    "tok_in": 0,
+    "tok_out": 0,
+    "latency_ms": 0,
+    "j": {
+     "ok": false,
+     "recall": 0.0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "我在写参考文献，如果引用的是学位论文，格式里那个文献类型标识符应该用哪个字母？",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料中仅列出了期刊（[J]）、图书（[M]）、会议论文集（未给出具体标识符，仅提及类别）以及电子文献（[DB/OL]等）的格式，未提及学位论文的文献类型标识符。\n出处：https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 485,
+    "tok_out": 100,
+    "latency_ms": 3067,
+    "j": {
+     "ok": false,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "请问成果目录里具体要列哪些东西？",
+    "answer": "结论：成果目录中应列出本科期间发表的与学位论文相关的已发表论文、被鉴定的技术成果、发明专利等成果。\n依据：资料[1]明确指出“包括本科期间发表的与学位论文相关的已发表论文或被鉴定的技术成果、发明专利等成果，应在成果目录中列出”。\n出处：https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 394,
+    "tok_out": 77,
+    "latency_ms": 2540,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "我是大四学生，想问问我们学院在毕业论文这块具体要负责哪些事？",
+    "answer": "结论：学院（系）或毕业论文课程组需在课程开设前一个月组织指导教师开始选题准备工作，包括召开选题指导会、概述题目内容与要求、列出参考资料、指导学生选题，并负责审核学生自行申报的题目。\n依据：第十条 学院（系）或毕业论文课程组在课程开设前一个月应组织指导教师开始选题准备工作，可以通过召开选题指导会等形式，向学生简要概述毕业论文题目的内容，具体要求，难易程度等，列出主要参考资料，与学生充分沟通，指导学生选题。学生也可根据兴趣自己申报题目，经过指导教师批准，学院（系）或毕业论文课程组审核通过后，作为毕业论文题目。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 442,
+    "tok_out": 151,
+    "latency_ms": 4376,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "写中文摘要的时候，字数大概控制在多少比较合适？",
+    "answer": "结论：中文摘要字数以300-500字为宜。\n依据：资料[2]中明确规定“以300-500字为宜”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 622,
+    "tok_out": 59,
+    "latency_ms": 2283,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 5
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "四六级多少分算优秀",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅包含四六级考试的举办时间、报名资格、报名流程及注意事项，未提及成绩等级划分或“优秀”的具体分数标准。\n出处：四六级报考，https://uc.whu.edu.cn/xs/sljbk.htm",
+    "tok_in": 327,
+    "tok_out": 77,
+    "latency_ms": 2491,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "老师，咱们毕业论文题目除了自己定，还能跟外面的单位一起搞吗？",
+    "answer": "结论：可以，鼓励学院与外单位科研院所、大型企事业研发和生产单位联合拟定论文题目，符合要求的可采取联合指导的方式。\n依据：资料[1]指出“鼓励学院与外单位科研院所、大型企事业研发和生产单位联合拟定论文题目，符合要求的可采取联合指导的方式”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 517,
+    "tok_out": 87,
+    "latency_ms": 3094,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "学长，写论文的时候，本科期间发的跟学位论文相关的论文或者专利，是必须列在成果目录里吗？",
+    "answer": "结论：不是必须项，空缺时可以略掉。\n依据：资料指出，本科期间发表的与学位论文相关的已发表论文或被鉴定的技术成果、发明专利等成果，应在成果目录中列出，但此项不是必需项，空缺时可以略掉。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 525,
+    "tok_out": 73,
+    "latency_ms": 2714,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "老师，我在附录里列公式的时候，序号格式跟正文不一样吗？具体是啥格式？",
+    "answer": "结论：不一样，附录中的公式序号采用“（An）”格式（n为数字），而正文公式序号按章编排（如“（3.2）”）。\n依据：资料[1]明确指出“附录中的第n个公式用序号‘（An）’表示”，且正文公式序号按章编排（如第3章第2个公式为“（3.2）”）。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 504,
+    "tok_out": 108,
+    "latency_ms": 3307,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 5
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "请问一下，如果答辩委员会要分成几个小组，每个小最少得几个人？还要设几个组长？",
+    "answer": "结论：每个小组最少3人，设组长1人。\n依据：答辩委员会可根据需要分成若干答辩小组，每组成员不少于3人，设组长1人。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 477,
+    "tok_out": 58,
+    "latency_ms": 1975,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 4
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "校外做毕设的同学，默认情况下答辩地点是在学校还是校外？",
+    "answer": "结论：默认情况下答辩地点是在学校。\n依据：在校外教学科研单位做毕业论文的学生一般应回校参加毕业论文答辩，有特殊情况需在校外答辩者，应经学院（系）同意后报本科生院教务处批准。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 341,
+    "tok_out": 71,
+    "latency_ms": 2649,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "老师，我在理文献格式，那个磁盘软件对应的文献类型标识符是啥来着？",
+    "answer": "结论：磁盘软件对应的文献类型标识符是［CP/DK］。\n依据：资料中明确标注“［CP/DK］——磁盘软件(computer program on disk)”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 424,
+    "tok_out": 61,
+    "latency_ms": 2052,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "如果公式太长了需要换行，等号或者加减乘除这些符号应该放在新行的什么位置？",
+    "answer": "结论：等号或运算符号应放在转行后的行首。\n依据：公式较长时应在“＝”前转行或在“＋、－、×、÷”运算符号处转行，等号或运算符号应在转行后的行首。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 409,
+    "tok_out": 78,
+    "latency_ms": 2472,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "确定要参加某个竞赛后，我具体需要做哪几件事？",
+    "answer": "结论：需要按照赛事报名通知进行报名、参加备赛培训、参赛。\n依据：学生按照各个竞赛的赛事报名通知，进行报名、参加备赛培训、参赛等。\n出处：学科竞赛，https://uc.whu.edu.cn/xs/cxsj/xkjs.htm",
+    "tok_in": 414,
+    "tok_out": 63,
+    "latency_ms": 2277,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "学院在毕业论文经费这块具体要负责啥？",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅涉及毕业论文管理办法的制定、选题准备、课程组职责及条例解释权，未提及经费相关内容。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 388,
+    "tok_out": 73,
+    "latency_ms": 2394,
+    "j": {
+     "ok": false,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "学长，我在写论文，附录里的公式编号该怎么标？正文里引用它的时候又该怎么写？",
+    "answer": "结论：附录中的公式用序号“（An）”表示（n为序号），文中引用时采用“见公式（An）”的表述。\n依据：资料[1]明确指出“附录中的第n个公式用序号‘（An）’表示。文中引用公式时，采用‘见公式（3.2）’表述”（此处3.2为正文示例，附录同理应引用为见公式（An））；资料[2]也佐证附录公式编号为“式（A1）”等格式。\n出处：[1] 毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm；[2] 毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 432,
+    "tok_out": 163,
+    "latency_ms": 4690,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 7
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "学长，我参加学校认可的立项赛事拿了奖，想申请创新学分和推免加分，具体该找哪个部门办手续？",
+    "answer": "结论：应联系教务处办理手续，电话为027-68756866。\n依据：学生参加学校认可的学科竞赛（如：立项赛事）获得的成绩，可以申请创新学分，可以在推免中申请学术加分，对应办理办公室为教务处，电话027-68756866。\n出处：学科竞赛，https://uc.whu.edu.cn/xs/cxsj/xkjs.htm",
+    "tok_in": 429,
+    "tok_out": 96,
+    "latency_ms": 3003,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 4
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "请问一下，确定要参加某个竞赛后，我具体需要哪几件事？",
+    "answer": "结论：需要关注赛事通知，并按照通知进行报名、参加备赛培训、参赛。\n依据：学生按照各个竞赛的赛事报名通知，进行报名、参加备赛培训、参赛等。\n出处：学科竞赛，https://uc.whu.edu.cn/xs/cxsj/xkjs.htm",
+    "tok_in": 417,
+    "tok_out": 65,
+    "latency_ms": 2147,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "学长，我本科期间发过一篇跟毕业论文相关的论文，写致谢部分的时候需要把它列出来吗？",
+    "answer": "结论：不需要在致谢部分列出，应在成果目录中列出。\n依据：资料指出本科期间发表的与学位论文相关的已发表论文等成果，应在成果目录中列出；致谢是毕业论文的另一个独立部分，资料未规定需在致谢中列出成果。\n出处：https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 393,
+    "tok_out": 72,
+    "latency_ms": 2337,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 0.5,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "学长，我写毕业论文摘要的时候，字数大概控制在多少合适？另外关键词要写几个，跟摘要放一起吗？",
+    "answer": "结论：摘要字数以300-500字为宜，关键词需写3-5个，且摘要与关键词应在同一页。\n依据：资料[1]规定中文摘要“以300-500字为宜”，并注明“在摘要的下方另起一行，注明本文的关键词（3—5个）”，同时要求“摘要与关键词应在同一页”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 625,
+    "tok_out": 106,
+    "latency_ms": 3584,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 9
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "我想查一下M/CD这个代码，它对应的是哪种载体上的图书？",
+    "answer": "结论：M/CD对应的是光盘图书。\n依据：资料中明确标注“［M/CD］ ——光盘图书(monograph on CD-ROM)”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 453,
+    "tok_out": 55,
+    "latency_ms": 1914,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "如果答辩委员会要分成几个小组，每个小组最少得几个人？还要设几个组长？",
+    "answer": "结论：每个小组最少3人，设组长1人。\n依据：资料[1]规定“每组成员不少于3人，设组长1人”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 474,
+    "tok_out": 55,
+    "latency_ms": 1926,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 5
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "老师，我提交参考文献格式时，如果是存在磁盘里的软件，还有那种网上发布的期刊，文献类型标识代码分别该填啥？",
+    "answer": "结论：磁盘软件的文献类型标识代码为［CP/DK］，网上期刊的文献类型标识代码为［J/OL］。\n依据：资料中明确列出电子参考文献建议标识，其中［CP/DK］对应磁盘软件(computer program on disk)，［J/OL］对应网上期刊(serial online)。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 433,
+    "tok_out": 89,
+    "latency_ms": 2803,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "我是2021级的本科生，想查一下咱们学校关于毕业论文工作的最新管理规定，应该看哪个文件？",
+    "answer": "结论：应查阅《武汉大学本科生毕业论文（设计）管理办法》。\n依据：资料[1]指出该办法是为加强本科生毕业论文管理工作、提高毕业论文质量而特制订的，且资料[3]明确提到学院需根据“本科生毕业论文管理办法”进行检查，表明这是管理毕业论文工作的核心文件。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 348,
+    "tok_out": 85,
+    "latency_ms": 2742,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 2
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "我是大四的，论文在外地实验室做，想直接在那边答辩，需要走什么流程？",
+    "answer": "结论：需经学院（系）同意后报本科生院教务处批准。\n依据：在校外教学科研单位做毕业论文的学生一般应回校参加毕业论文答辩，有特殊情况需在校外答辩者，应经学院（系）同意后报本科生院教务处批准。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 372,
+    "tok_out": 77,
+    "latency_ms": 2525,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "怎么注销学信网账号",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅包含在校生学籍信息修改（姓名变更）及四六级报考流程，未提及学信网账号注销的相关内容。\n出处：无",
+    "tok_in": 369,
+    "tok_out": 58,
+    "latency_ms": 2508,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "学校为啥要专门搞毕业论文书写格式规范？",
+    "answer": "结论：为了统一我校本科生毕业论文的书写格式，并作为考核学生掌握和运用所学基础理论、基本知识、基本技能从事科学研究和解决实际问题能力的有效手段。\n依据：资料指出毕业论文写作是反映学生毕业论文工作成效的重要途经，是考核学生能力的有效手段，掌握撰写毕业论文的基本能力是本科人才培养中的重要环节，因此特制定本规范以统一书写格式。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 307,
+    "tok_out": 99,
+    "latency_ms": 3067,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "老师，我想自己定毕业论文题目，需要满足什么条件吗？",
+    "answer": "结论：学生可以根据兴趣自己申报题目，但需经过指导教师批准，并由学院（系）或毕业论文课程组审核通过后，方可作为毕业论文题目。\n依据：学生也可根据兴趣自己申报题目，经过指导教师批准，学院（系）或毕业论文课程组审核通过后，作为毕业论文题目。\n出处：https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 371,
+    "tok_out": 81,
+    "latency_ms": 2702,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "怎么在校园里养猫",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅包含学生证办理、毕业论文答辩及学籍信息修改的相关规定，未提及校园内饲养宠物的政策或流程。\n出处：无",
+    "tok_in": 400,
+    "tok_out": 59,
+    "latency_ms": 2016,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "学长，我论文里有个附录，里面的图和公式编号该怎么写？另外这个事找哪个办公室办？",
+    "answer": "结论：附录内的图、表、公式编号应分别采用“图A1、表A1、式（A1）”等格式（其中A代表附录大写字母，1代表序号）；该事项对应办理办公室为教务处，电话027-68756866。\n依据：资料[1]规定“论文附录依次用大写字母‘附录A、附录B、附录C……’表示……图、表、公式均依此类推为‘图A1、表A1、式（A1）’等”，并明确“对应办理办公室及电话 教务处，027-68756866”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 433,
+    "tok_out": 168,
+    "latency_ms": 4892,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 12
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "我是大三学生，马上要参加毕业论文答辩了，想确认一下具体的流程和时间要求是怎样的？",
+    "answer": "结论：资料中未涉及大三学生参加毕业论文答辩的流程，仅规定了答辩需包含论文陈述（不少于10分钟）和答辩提问（不少于5分钟）两个环节，且需提前公布具有答辩资格的学生名单及具体时间安排。\n依据：第二十四条规定学院（系）审核后应提前公布具有答辩资格的学生名单及具体的答辩时间安排；第二十六条规定答辩应包括论文陈述和答辩提问两个环节，学生陈述应不少于10分钟，老师提问和学生回答不少于5分钟。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 402,
+    "tok_out": 125,
+    "latency_ms": 3711,
+    "j": {
+     "ok": false,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 4
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "老师，毕业论文附录里一般放哪些不宜放在正文的支撑材料呀？",
+    "answer": "结论：毕业论文附录中可编入重要的原始数据、详细数学推导、程序全文及其说明、复杂的图表、设计图纸等一系列需要补充提供的说明材料。\n依据：资料[1]指出，对于一些不宜放在正文中的重要支撑材料，可编入毕业论文的附录中，包括某些重要的原始数据、详细数学推导、程序全文及其说明、复杂的图表、设计图纸等一系列需要补充提供的说明材料。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 334,
+    "tok_out": 107,
+    "latency_ms": 3648,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "我想确认下，除了抄袭，还有哪些具体的学术不端行为在第二十条里被明确列出来了？",
+    "answer": "结论：除了抄袭，第二十条还明确列出了雷同、伪造数据、请人代写。\n依据：第二十条规定“毕业论文出现抄袭、雷同、伪造数据、请人代写等现象，一经查实视情节轻重按考试违纪处理”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 430,
+    "tok_out": 75,
+    "latency_ms": 2469,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "老师，毕业论文课程组在成绩评定之后，还要做哪些后续工作？",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：资料[1]仅列举了毕业论文课程组负责的具体工作包括“成绩评定、质量分析，推荐优秀论文等”，但未明确说明这些工作是在“成绩评定之后”进行的后续工作，也未提供成绩评定完成后的具体后续流程。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 398,
+    "tok_out": 100,
+    "latency_ms": 3134,
+    "j": {
+     "ok": false,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "我想问下，像那种复杂的图表或者设计图纸，应该放在论文的哪个部分？",
+    "answer": "结论：复杂的图表或者设计图纸应编入毕业论文的附录中。\n依据：资料指出，对于一些不宜放在正文中的重要支撑材料，可编入毕业论文的附录中，其中包括复杂的图表、设计图纸等一系列需要补充提供的说明材料。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 405,
+    "tok_out": 72,
+    "latency_ms": 2450,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "学长，我想问下论文里图的标题和序号应该用什么字体和字号呀？",
+    "answer": "结论：图序号和图标题应使用小4号宋体。\n依据：资料[3]规定“图序号和图标题居中置于图下方，用小4号宋体”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 694,
+    "tok_out": 62,
+    "latency_ms": 2431,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 3
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "学长，我想问下论文里表格的序号和题之间要空几格？还有那个标题和序号放在表格的哪个位置？",
+    "answer": "结论：表格序号和标题之间应空一格，表标题和表序号应居中置于表上方。\n依据：资料[1]规定“表标题和表序号之间应空一格……表标题和表序号居中置于表上方”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 468,
+    "tok_out": 73,
+    "latency_ms": 2716,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "学长，我想问下毕业论文搞完之后，学院那边具体要把哪些材料整理存档啊？",
+    "answer": "结论：学院应将学生毕业论文、任务书、开题报告、成绩评定表、指导教师评分表、论文评阅表、答辩评分表、答辩表决票、毕业论文信息汇总表等归类整理存档。\n依据：第三十七条规定，毕业论文工作结束后，各学院应将上述材料归类整理存档。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 425,
+    "tok_out": 84,
+    "latency_ms": 2683,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "学长，那个新的毕业论文条例是从哪天开始生效的呀？",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料中仅包含毕业论文管理的部分条款（如资格审核、执行时间、解释权等），未提及条例的具体生效日期。\n出处：资料中没有涉及",
+    "tok_in": 372,
+    "tok_out": 60,
+    "latency_ms": 2092,
+    "j": {
+     "ok": false,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "我是大三学生，我们系想根据学科特点搞个更细的毕业论文管理办法，这得走啥流程才能生效？",
+    "answer": "结论：学院（系）需制定具体的毕业论文（设计）管理办法和实施细则，并报本科生院教务处审定后执行。\n依据：第三十九条规定，学院（系）可根据不同学科特点制定更加具体的毕业论文（设计）管理办法和实施细则，报本科生院教务处审定后执行。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 383,
+    "tok_out": 81,
+    "latency_ms": 2582,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "老师，选题的时候工作量怎么把握？是不是越多越好？",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：资料中仅提及毕业论文选题应遵循原则及学院需审核论文要求，未具体说明选题工作量的把握标准或是否越多越好。\n出处：",
+    "tok_in": 328,
+    "tok_out": 60,
+    "latency_ms": 2015,
+    "j": {
+     "ok": false,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "学长，我想问下论文封面和学术声明的排版具体该咋弄？有没有什么硬性规定？",
+    "answer": "结论：封面需使用120g白色铜版纸装订，字体、字号、间距及武汉大学图标等不得改变，具体排版规范需参照封面示例；学术声明中“郑重声明”需使用宋体粗体2号居中，“声明内容”需使用宋体4号，具体排版规范需参照学术声明示例。\n依据：资料[1]明确规定“具体排版规范见封面示例，字体、字号、间距、武汉大学图标等不得改变。封面为120g白色铜版纸装订”以及“郑重声明 (宋体粗体2号居中) 声明内容 （宋体4号） 具体排版规范见学术声明示例”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 663,
+    "tok_out": 162,
+    "latency_ms": 4955,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 7
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "学长，我想问下论文里公式的编号应该放在哪里，用什么符号括起来呀？",
+    "answer": "结论：公式的编号用圆括号括起来放在公式右边行末。\n依据：公式的编号用圆括号括起来放在公式右边行末。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 489,
+    "tok_out": 55,
+    "latency_ms": 2649,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "老师，我在整理文献格式，那个磁盘软件对应的文献类型标识符是啥来着？",
+    "answer": "结论：磁盘软件对应的文献类型标识符是［CP/DK］。\n依据：资料中明确列出“［CP/DK］——磁盘软件(computer program on disk)”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 424,
+    "tok_out": 61,
+    "latency_ms": 2094,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "学长，我在外面做毕设，多久跟学院汇报一次进度啊？",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：资料[2]仅规定在校外进行毕业论文的学生须“定期”向学院（系）或本专业毕业论文课程组汇报进展情况，但未明确具体的汇报频率或时间间隔。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 348,
+    "tok_out": 86,
+    "latency_ms": 3365,
+    "j": {
+     "ok": false,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "怎么申请出国交换到欧洲",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：资料中仅提及“学生因自己联系出国（境）学习、参加学校组织的跨校联合培养项目等原因中断学校学习的，经本人申请、学院（系）审核同意，本科生院批准后可以保留学籍”，未提供具体的出国交换申请流程或针对欧洲的特定政策。\n出处：本科生学籍异动办理，https://uc.whu.edu.cn/xs/xjxl/bksxjydbl.htm",
+    "tok_in": 498,
+    "tok_out": 114,
+    "latency_ms": 4219,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "学长，我论文写完了，是不是直接就能去答辩了？还是得先找老师？",
+    "answer": "结论：不是直接去答辩，需先交指导教师评阅，且需通过学院（系）审核获得答辩资格后方可答辩。\n依据：学生毕业论文撰写完成后，首先交指导教师评阅，指导教师需填写评分表并给出是否同意答辩的意见；学生完成毕业论文后向学院（系）提出答辩申请，学院（系）审核后公布具有答辩资格的学生名单及答辩时间安排。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 407,
+    "tok_out": 104,
+    "latency_ms": 3246,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "老师，咱毕业论文题目除了自己定，还能跟外面的单位一起搞吗？",
+    "answer": "结论：可以，鼓励学院与外单位科研院所、大型企事业研发和生产单位联合拟定论文题目，符合要求的可采取联合指导的方式。\n依据：资料[1]指出“鼓励学院与外单位科研院所、大型企事业研发和生产单位联合拟定论文题目，符合要求的可采取联合指导的方式”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 517,
+    "tok_out": 87,
+    "latency_ms": 3101,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "计算机学院院长的邮箱是多少",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅包含毕业论文答辩委员会组成、辅修课程转换规则及毕业论文资料保管规定，未包含任何教职工的联系方式或邮箱信息。\n出处：无",
+    "tok_in": 360,
+    "tok_out": 62,
+    "latency_ms": 1924,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "我是大四学生，论文评阅没通过，接下来该怎么处理才能参加答辩？",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：资料[2]仅规定“论文评阅不合格者”不能获得答辩资格，未说明后续补救措施或重新申请答辩的具体流程。\n出处：[2] 第二十四条",
+    "tok_in": 436,
+    "tok_out": 67,
+    "latency_ms": 2004,
+    "j": {
+     "ok": false,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 2
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "网上期刊的文献类型标识符是不是J/OL？",
+    "answer": "结论：是\n依据：资料中明确标注［J/OL］——网上期刊(serial online)\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 416,
+    "tok_out": 43,
+    "latency_ms": 1433,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "学长，我想问下论文里表格的序号和标题之间要空几格？还有那个标题和序号放在表格的哪个位置？",
+    "answer": "结论：表格序号和标题之间应空一格，表标题和表序号居中置于表上方。\n依据：资料[1]规定“表标题和表序号之间应空一格……表标题和表序号居中置于表上方”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 468,
+    "tok_out": 72,
+    "latency_ms": 2392,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "硕士推免和博士申请哪个难",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：资料中仅提及推免加分及工作管理办法，未包含硕士推免与博士申请难度对比的信息\n出处：无",
+    "tok_in": 379,
+    "tok_out": 54,
+    "latency_ms": 1699,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "学长，我写毕业论文引言的时候，具体得包含哪些内容板块呀？",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅涉及毕业论文总成绩评定比例、优秀率限制、格式排版要求（如封面、学术声明）及学院可制定具体格式要求，未提及论文引言部分的具体内容板块。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 412,
+    "tok_out": 89,
+    "latency_ms": 2799,
+    "j": {
+     "ok": false,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "我是大四学生，论文在校外写的，老师同意答辩了，我最早得提前多久把论文和申请交给学院答辩委员会？",
+    "answer": "结论：应提前一周向学院（系）答辩委员会提交论文和答辩申请。\n依据：在校外完成毕业论文的学生，经指导教师评阅合格并同意答辩后，应提前一周向学院（系）答辩委员会提交论文和答辩申请。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 405,
+    "tok_out": 75,
+    "latency_ms": 2442,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "国家奖学金一年多少钱",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅涉及大创项目的成果认定、推免加分、中期检查及结题验收流程，未包含国家奖学金的金额标准。\n出处：无",
+    "tok_in": 428,
+    "tok_out": 61,
+    "latency_ms": 1881,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "助学金申请需要准备哪些材料",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅包含毕业论文附录内容、选题准备流程以及学籍异动办理要求，未提及助学金申请的相关材料。\n出处：无",
+    "tok_in": 381,
+    "tok_out": 56,
+    "latency_ms": 1943,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "宿舍能不能自己装空调",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：资料中没有涉及\n出处：资料中没有涉及",
+    "tok_in": 357,
+    "tok_out": 37,
+    "latency_ms": 1463,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "申请交换生需要雅思多少分",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅包含分散实习申请、学生证办理及毕业论文提前开始的相关规定，未提及交换生申请及雅思分数要求。\n出处：无",
+    "tok_in": 475,
+    "tok_out": 59,
+    "latency_ms": 2117,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "体育课选课能不能换项目",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅包含“武大通识3.0”课程建设及“大学生创新创业训练计划项目”的管理流程，未提及体育课选课或换项的相关规定。\n出处：无",
+    "tok_in": 441,
+    "tok_out": 66,
+    "latency_ms": 2015,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "怎么申请校园地助学贷款",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅包含学生证办理、创新创业训练项目资助及休学申请流程，未提及校园地助学贷款的申请方式。\n出处：无",
+    "tok_in": 427,
+    "tok_out": 58,
+    "latency_ms": 2055,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "学校有没有游泳馆",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：资料中仅包含实习规定、毕业要求及学科竞赛奖励信息，未提及学校是否设有游泳馆。\n出处：无",
+    "tok_in": 313,
+    "tok_out": 55,
+    "latency_ms": 2041,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   },
+   {
+    "q": "怎么加入学生会",
+    "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：提供的资料仅包含学生证办理、创新创业训练项目成果认定及在校生学籍信息修改的相关内容，未提及学生会的加入方式或流程。\n出处：无",
+    "tok_in": 422,
+    "tok_out": 61,
+    "latency_ms": 1870,
+    "j": {
+     "ok": true,
+     "refusal_made": true,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "qwen-27b"
+   }
+  ]
+ },
+ "glm": {
+  "n": 67,
+  "ok": 42,
+  "exact_same_as_recorded": 0,
+  "tok_in": 29118,
+  "tok_out": 12832,
+  "p50_ms": 3270,
+  "elapsed_s": 224.9,
+  "recs": [
+   {
+    "q": "学长，请教一下，那个缩写DB/MT在咱们图书馆分类里具体是指啥介质上的数据库呀？",
+    "answer": "The user is asking about what DB/MT means in terms of media type for databases. Looking at the provided materials:\n\n[1] says: ［DB/MT］——磁带数据库\n\nSo DB/MT refers to a database on magnetic tape (磁带数据库).\n\nI need to answer in the fixed three-line format:\n结论：...\n依据：...\n出处：...结论：DB/MT指的是磁带数据库（database on magnetic tape），即存储在磁带介质上的数据库。\n依据：资料中明确列出文献载体类型标识：［DB/MT］——磁带数据库。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 373,
+    "tok_out": 144,
+    "latency_ms": 2452,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "glm"
+   },
+   {
+    "q": "我想参加学科竞赛，具体该怎么操作？",
+    "answer": "The user asks: \"我想参加学科竞赛，具体该怎么操作？\" (I want to participate in academic competitions, how do I do it specifically?)\n\nBased on the materials:\n[3] says: 1. Students can log into the undergraduate school website \"学科竞赛\" (Academic Competition) column, pay attention to annual competition project approval status, competition notices, competition results announcements, etc. 2. Students follow each competition's registration notice to register, participate in preparation training, and compete.\n\nSo the answer should be based on [3].\n\nFormat is fixed three lines:\n结论：……\n依据：……\n出处：……\n\nConclusion: Students should log into the undergraduate school website \"学科竞赛\" column to follow annual competition project approvals, competition notices, and results announcements; then follow each competition's registration notice to register, participate in preparation training, and compete.\n\nBasis: Material [3]\n\nSource: 学科竞赛，https://uc.whu.edu.cn/xs/cxsj",
+    "tok_in": 377,
+    "tok_out": 200,
+    "latency_ms": 3108,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 5
+    },
+    "model": "glm"
+   },
+   {
+    "q": "那个学术声明里的“郑重声明”这四个字，排版要求是什么字体和字号？",
+    "answer": "The user asks about the formatting requirements for \"郑重声明\" in the academic declaration section. According to [1]: \"郑重声明 (宋体粗体2号居中)\". So the answer: 宋体粗体2号居中.结论：「郑重声明」四个字要求使用宋体粗体2号，居中排版。\n依据：资料中学术声明部分规定，郑重声明为宋体粗体2号居中，声明内容为宋体4号，具体排版规范见学术声明示例。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 631,
+    "tok_out": 133,
+    "latency_ms": 2358,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 6
+    },
+    "model": "glm"
+   },
+   {
+    "q": "学长，写毕业论文时参考文献的著录格式得按哪个国家标准来？",
+    "answer": "The user is asking about which national standard should be followed for the citation format of references in graduation thesis.\n\nLooking at the materials:\n- [2] mentions: \"参考文献的著录均应符合国家有关标准（按照GB/T7714—2005《文后参考文献著录规则》执行）\"\n\nSo the answer is GB/T 7714—2005《文后参考文献著录规则》.\n\nThe format should be three lines:\n结论：……\n依据：……\n出处：……结论：毕业论文参考文献的著录应按照GB/T 7714—2005《文后参考文献著录规则》这一国家标准执行。\n\n依据：资料中明确规定，毕业论文凡有引用他人成果之处，均应按论文中所引用的顺序列于文末，并且所有参考文献必须在正文中有引用标注，参考文献的著录均应符合国家有关标准（按照GB/T7714—2005《文后参考文献著录规则》执行",
+    "tok_in": 645,
+    "tok_out": 200,
+    "latency_ms": 3260,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 9
+    },
+    "model": "glm"
+   },
+   {
+    "q": "引言部分在写作风格上有什么特别要求？能不能直接抄摘要？",
+    "answer": "The user is asking about the writing style requirements for the introduction (引言) section of a thesis, and whether it can directly copy the abstract (摘要).\n\nLooking at the materials:\n\n[3] says: 引言应包括毕业论文选题的背景、目的和意义；对国内外研究现状和相关领域中已有的研究成果的简要评述；介绍本项研究工作研究设想、研究方法或实验设计、理论依据或实验基础；涉及范围和预期结果等。要求言简意赅，注意不要与摘要雷同或成为摘要的注解。\n\nSo the answer is:\n- Writing style requirement: 言简意赅\n- Cannot be identical to the abstract or become an annotation/explanation of the abstract: 注意不要与摘要雷同或成为摘要的注解\n\nSo the answer to \"能不能直接抄摘要\" is no - it should not be identical to the abstract or become a footnote/annotation of the abstract.\n\nFormat must be three lines:",
+    "tok_in": 368,
+    "tok_out": 200,
+    "latency_ms": 3462,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "glm"
+   },
+   {
+    "q": "我在写参考文献，如果引用的是学位论文，格式里那个文献类型标识符应该用哪个字母？",
+    "answer": "The user is asking about the document type identifier for dissertations/theses in reference formatting. Let me check the provided materials.\n\nThe materials mention:\n[1] Journal articles use [J], books use [M], conference proceedings (format cut off)\n[2] Electronic documents use [DB/OL] for online databases\n[3] General rules about references\n\nThe materials do NOT mention the identifier for dissertations/theses (which would typically be [D] in GB/T 7714, but I'm not allowed to use knowledge outside the materials).\n\nSo the answer should be that the materials don't cover this, and suggest contacting the undergraduate school at 027-68756893.\n\nFormat:\n结论：……\n依据：……\n出处：……结论：资料中没有涉及学位论文的文献类型标识符，建议咨询本科生院（027-68756893）。\n依据：资料中仅列出了期刊文献标识为[J]、图书为",
+    "tok_in": 493,
+    "tok_out": 200,
+    "latency_ms": 3426,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 4
+    },
+    "model": "glm"
+   },
+   {
+    "q": "请问成果目录里具体要列哪些东西？",
+    "answer": "The user is asking what specifically should be listed in the achievements/results directory (成果目录) for a thesis.\n\nLooking at the reference materials:\n\n[1] says: 包括本科期间发表的与学位论文相关的已发表论文或被鉴定的技术成果、发明专利等成果，应在成果目录中列出。此项不是必需项，空缺时可以略掉。\n\nThis directly answers the question. The achievements directory should include:\n- Papers published during undergraduate studies related to the thesis\n- Appraised technical achievements\n- Invention patents and other achievements\n\nAlso notes it's not a required item and can be omitted if empty.\n\nThe format must be three lines:\n结论：……\n依据：……\n出处：……\n\nLet me write the answer:\n\n结论：成果目录应列出本科期间发表的与学位论文相关的已发表论文、被鉴定的技术成果、发明专利等成果；此项不是必需项，空缺时可以略掉。\n\n依据：资料[1]明确说明\"包括本科期间发表的与",
+    "tok_in": 405,
+    "tok_out": 200,
+    "latency_ms": 3235,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 2
+    },
+    "model": "glm"
+   },
+   {
+    "q": "我是大四学生，想问问我们学院在毕业论文这块具体要负责哪些事？",
+    "answer": "The user is asking about what their college/school (学院) is responsible for regarding graduation thesis. Let me look at the materials.\n\nMaterial [1] - Article 39: Under the guidance of this regulation, colleges (departments) can formulate more specific graduation thesis (design) management measures and implementation rules based on different discipline characteristics, and submit them to the Undergraduate Academic Affairs Office for review and approval before implementation. Individual majors with special requirements for the form and content of graduation theses that cannot apply this regulation should promptly formulate relevant professional graduation thesis management rules, and submit them to the Undergraduate Academic Affairs Office for review and approval before implementation. Article 40: This regulation is interpreted by the Wuhan University Undergraduate Academic Affairs Office.\n\nMaterial [3] - Article 10: Colleges (departments) or graduation thesis course groups should organize supervising teachers to start topic selection preparation work one month before the course starts. They can hold topic selection guidance meetings, briefly introduce the content, specific requirements",
+    "tok_in": 449,
+    "tok_out": 200,
+    "latency_ms": 3243,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 3,
+     "nums_total": 5
+    },
+    "model": "glm"
+   },
+   {
+    "q": "写中文摘要的时候，字数大概控制在多少比较合适？",
+    "answer": "The user is asking about the appropriate word count for the Chinese abstract. According to the reference material [2], the Chinese abstract should be 300-500 characters (字), and keywords should be 3-5, and the abstract and keywords should be on the same page.\n\nI need to answer in the fixed three-line format:\n结论：……\n依据：……\n出处：……结论：中文摘要以300—500字为宜，摘要下方另起一行注明3—5个关键词，且摘要与关键词应在同一页。\n依据：资料中规定，中文摘要内容应概括反映论文的主要内容，说明研究目的、内容、方法、成果和结论，突出创造性成果或新见解，语言力求精练、准确，以300-500字为宜。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 593,
+    "tok_out": 180,
+    "latency_ms": 3045,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 11
+    },
+    "model": "glm"
+   },
+   {
+    "q": "四六级多少分算优秀",
+    "answer": "The user asks: \"四六级多少分算优秀\" (What score counts as excellent for CET-4/6?)\n\nLooking at the provided materials:\n[1] About CET registration qualifications\n[2] About CET registration process\n[3] About graduation thesis selection\n\nNone of the materials mention what score counts as \"excellent\" for CET-4/6. So I should answer that the materials don't cover this, and suggest consulting the undergraduate school at 027-68756893.\n\nFormat must be three lines:\n结论：……\n依据：……\n出处：……结论：资料中没有涉及四六级多少分算优秀，建议咨询本科生院（027-68756893）。\n依据：资料中关于四六级的内容仅涉及考试举办时间、报名资格、报名流程（用户注册、资格查证、信息确认、选科、缴费）及注意事项，未提及分数等级或优秀标准。\n出处：四六级报考",
+    "tok_in": 325,
+    "tok_out": 200,
+    "latency_ms": 3190,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 4,
+     "nums_total": 7
+    },
+    "model": "glm"
+   },
+   {
+    "q": "老师，咱们毕业论文题目除了自己定，还能跟外面的单位一起搞吗？",
+    "answer": "The user is asking whether the thesis topic can be jointly developed with external units, besides self-determined topics.\n\nLooking at the materials:\n- [1] mentions that thesis topics should combine production practice, social practice, and research practice, and encourages colleges to jointly formulate thesis topics with external research institutes, large enterprise R&D and production units. Those meeting requirements can adopt joint supervision.\n- [3] mentions students can propose their own topics with teacher approval and college review.\n\nSo the answer is yes, the school encourages colleges to jointly formulate topics with external units (research institutes, large enterprise R&D and production units), and joint supervision is possible.\n\nFormat must be three lines:\n结论：……\n依据：……\n出处：……结论：可以。学校鼓励学院（系）与外单位科研院所、大型企事业研发和生产单位联合拟定毕业论文题目，符合要求的还可采取联合指导的方式。\n依据：论文题目应尽可能结合生产实践、社会实践和科研实践，体现一定的",
+    "tok_in": 536,
+    "tok_out": 200,
+    "latency_ms": 3686,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 2
+    },
+    "model": "glm"
+   },
+   {
+    "q": "学长，写论文的时候，本科期间发的跟学位论文相关的论文或者专利，是必须列在成果目录里吗？",
+    "answer": "The user is asking whether published papers or patents related to the thesis during undergraduate studies must be listed in the achievements directory.\n\nLooking at the reference [1]: \"包括本科期间发表的与学位论文相关的已发表论文或被鉴定的技术成果、发明专利等成果，应在成果目录中列出。此项不是必需项，空缺时可以略掉。\"\n\nThis clearly states that this is NOT a required item - \"此项不是必需项，空缺时可以略掉\" (This is not a required item, it can be omitted when vacant).\n\nSo the answer is: No, it's not mandatory. It's not a required item, and if there are no such achievements, it can be omitted.\n\nFormat:\n结论：...\n依据：...\n出处：...结论：不是必须的。本科期间发表的与学位论文相关的已发表论文、被鉴定的技术成果、发明专利等成果，应在成果目录中列出，但此项不是必需项，空缺时可以略掉。",
+    "tok_in": 542,
+    "tok_out": 200,
+    "latency_ms": 3223,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "glm"
+   },
+   {
+    "q": "老师，我在附录里列公式的时候，序号格式跟正文不一样吗？具体是啥格式？",
+    "answer": "The user is asking about formula numbering in the appendix of a thesis. Let me check the materials.\n\nMaterial [1] says: 公式序号按章编排，如第3章第2个公式序号为\"（3.2）\"，附录中的第n个公式用序号\"（An）\"表示。文中引用公式时，采用\"见公式（3.2）\"表述。\n\nMaterial [3] says: 论文附录依次用大写字母\"附录A、附录B、附录C……\"表示，附录内的分级序号可采用\"附A1、附A1.1、附A1.1.1\"等表示，图、表、公式均依此类推为\"图A1、表A1、式（A1）\"等。\n\nSo there's a slight discrepancy between [1] and [3]:\n- [1] says appendix formulas use \"（An）\" - the nth formula in the appendix",
+    "tok_in": 502,
+    "tok_out": 200,
+    "latency_ms": 3237,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 16
+    },
+    "model": "glm"
+   },
+   {
+    "q": "请问一下，如果答辩委员会要分成几个小组，每个小最少得几个人？还要设几个组长？",
+    "answer": "The user is asking about the defense committee being divided into groups - how many people minimum per group and how many group leaders.\n\nLooking at the reference material [1]: \"答辩委员会可根据需要分成若干答辩小组，每组成员不少于3人，设组长1人。每组须设秘书1人，负责答辩记录。\"\n\nSo each group must have no fewer than 3 members, and each group has 1 group leader (组长1人). Also each group must have 1 secretary.\n\nThe answer format should be three lines:\n结论：...\n依据：...\n出处：...结论：答辩委员会可根据需要分成若干答辩小组，每个小组成员不少于3人，每组设组长1人（此外每组还须设秘书1人，负责答辩记录）。\n依据：第二十五条规定，答辩委员会可根据需要分成若干答辩小组，每组成员不少于3人，设组长1人。每组须设秘书1人，负责答辩记录。\n出处：毕业论文设计，https",
+    "tok_in": 483,
+    "tok_out": 200,
+    "latency_ms": 3211,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 14
+    },
+    "model": "glm"
+   },
+   {
+    "q": "校外做毕设的同学，默认情况下答辩地点是在学校还是校外？",
+    "answer": "The user asks: For students doing their graduation thesis/design off-campus, by default, is the defense location at school or off-campus?\n\nAccording to [1]: 第三十四条 在校外教学科研单位做毕业论文的学生一般应回校参加毕业论文答辩 - Students doing graduation thesis at off-campus teaching/research units generally should return to school to participate in the thesis defense. Special circumstances requiring off-campus defense need approval.\n\nSo the answer: by default (一般情况), the defense is at school (回校答辩).\n\nFormat: three lines:\n结论：……\n依据：……\n出处：……结论：默认情况下应回学校参加毕业论文答辩。\n依据：第三十四条规定，在校外教学科研单位做毕业论文的学生一般应回校参加毕业论文答辩，只有特殊情况需在校外答辩的，才须经学院（系）同意后报本科生院教务处批准。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.",
+    "tok_in": 332,
+    "tok_out": 200,
+    "latency_ms": 3331,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "glm"
+   },
+   {
+    "q": "老师，我在理文献格式，那个磁盘软件对应的文献类型标识符是啥来着？",
+    "answer": "The user is asking about the literature type identifier for disk software (磁盘软件). Looking at the reference material [2], it says: ［CP/DK］——磁盘软件. So the answer is CP/DK.\n\nI need to follow the fixed three-line format:\n结论：...\n依据：...\n出处：...结论：磁盘软件对应的文献类型标识符是［CP/DK］。\n依据：资料中列出电子参考文献建议标识：［CP/DK］——磁盘软件。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 427,
+    "tok_out": 122,
+    "latency_ms": 2105,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "glm"
+   },
+   {
+    "q": "如果公式太长了需要换行，等号或者加减乘除这些符号应该放在新行的什么位置？",
+    "answer": "The user asks: if a formula is too long and needs to wrap, where should the equals sign or plus/minus/multiply/divide signs be placed in the new line?\n\nAccording to [1]: \"公式较长时应在\"＝\"前转行或在\"＋、－、×、÷\"运算符号处转行，等号或运算符号应在转行后的行首\" — the equals sign or operator should be at the beginning of the new line (行首).\n\nAnswer in the fixed three-line format:\n结论：等号或运算符号应放在转行后新行的行首。\n依据：公式较长时应在\"＝\"前转行或在\"＋、－、×、÷\"运算符号处转行，等号或运算符号应在转行后的行首。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm结论：等号或运算符号应放在转行后",
+    "tok_in": 409,
+    "tok_out": 200,
+    "latency_ms": 3481,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "glm"
+   },
+   {
+    "q": "确定要参加某个竞赛后，我具体需要做哪几件事？",
+    "answer": "The user asks: after deciding to participate in a competition, what specifically do they need to do?\n\nBased on the materials, [2] says: 学生可登陆本科生院网站\"学科竞赛\"专栏，关注年度学科竞赛立项情况、赛事通知、赛事成绩公示等。学生按照各个竞赛的赛事报名通知，进行报名、参加备赛培训、参赛等。\n\nSo the answer: follow the competition's registration notice, register, participate in pre-competition training, and participate in the competition.\n\nFormat: three lines: 结论, 依据, 出处.结论：确定参加某个竞赛后，你需要按照该竞赛的赛事报名通知，进行报名、参加备赛培训、参赛等。\n依据：资料中“参赛流程”明确：学生可登陆本科生院网站“学科竞赛”专栏，关注年度学科竞赛立项情况、赛事通知、赛事成绩公示等；学生按照各个竞赛的赛事报名通知，进行报名、参加备赛培训、参赛等",
+    "tok_in": 415,
+    "tok_out": 200,
+    "latency_ms": 3262,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "glm"
+   },
+   {
+    "q": "学院在毕业论文经费这块具体要负责啥？",
+    "answer": "The user is asking about what the college/school (学院) is specifically responsible for regarding graduation thesis funding (毕业论文经费).\n\nLet me check the provided materials:\n\n[1] Article 39: About colleges/departments being able to formulate more specific management measures and implementation rules for graduation thesis under the guidance of this regulation, subject to approval by the Undergraduate Academic Affairs Office. Article 40: This regulation is interpreted by the Wuhan University Undergraduate Academic Affairs Office.\n\n[2] Article 10: About topic selection preparation work - colleges or thesis course groups should organize instructors to start topic selection preparation one month before the course starts, etc.\n\n[3] About the responsibilities of the graduation thesis course group - proposing basic requirements, implementing course plans, instructor allocation, topic screening, guidance, review, defense, grade evaluation, quality analysis, recommending excellent papers, etc.\n\nNone of these materials mention anything about funding (经费) responsibilities for colleges. The question is about funding, which is not",
+    "tok_in": 401,
+    "tok_out": 200,
+    "latency_ms": 6693,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 3,
+     "nums_total": 6
+    },
+    "model": "glm"
+   },
+   {
+    "q": "学长，我在写论文，附录里的公式编号该怎么标？正文里引用它的时候又该怎么写？",
+    "answer": "The user is asking about how to number formulas in the appendix of their thesis, and how to cite them in the main text.\n\nLooking at the materials:\n\n[1] says: 公式序号按章编排，如第3章第2个公式序号为\"（3.2）\"，附录中的第n个公式用序号\"（An）\"表示。文中引用公式时，采用\"见公式（3.2）\"表述。\n\nSo for appendix formulas, the nth formula uses \"（An）\". For citing in text, use \"见公式（3.2）\" format - so presumably \"见公式（An）\" for appendix formulas.\n\n[2] says: 论文附录依次用大写字母\"附录A、附录B、附录C……\"表示，附录内的分级序号可采用\"附A1、附A1.1、附A1.1.1\"等表示，图、表、公式均依此类",
+    "tok_in": 423,
+    "tok_out": 200,
+    "latency_ms": 3227,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 11
+    },
+    "model": "glm"
+   },
+   {
+    "q": "学长，我参加学校认可的立项赛事拿了奖，想申请创新学分和推免加分，具体该找哪个部门办手续？",
+    "answer": "The user is asking about which department to contact for applying for innovation credits and recommendation (推免) bonus points after winning an award in a school-recognized competition (立项赛事).\n\nLooking at the materials:\n- [1] and [2] are about 学科竞赛, which mention that students who participate in school-recognized competitions (like 立项赛事) can apply for innovation credits and academic bonus points in 推免. The corresponding office is 教务处, phone 027-68756866.\n- [3] is about 大创项目, which is different - that's 教务处 027-68752857.\n\nThe question is specifically about 立项赛事, which matches materials [1] and [2]. So the answer should be 教务处, 027-68756866.\n\nThe format must be three lines:\n结论：……\n依据：……\n出处：……\n\nLet me write",
+    "tok_in": 413,
+    "tok_out": 200,
+    "latency_ms": 3565,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 11
+    },
+    "model": "glm"
+   },
+   {
+    "q": "请问一下，确定要参加某个竞赛后，我具体需要哪几件事？",
+    "answer": "The user is asking about what specific steps they need to take after deciding to participate in a competition. Let me look at the reference materials.\n\nReference [2] says: 学生可登陆本科生院网站\"学科竞赛\"专栏，关注年度学科竞赛立项情况、赛事通知、赛事成绩公示等。学生按照各个竞赛的赛事报名通知，进行报名、参加备赛培训、参赛等。\n\nSo the steps are:\n1. 登陆本科生院网站\"学科竞赛\"专栏，关注赛事通知等\n2. 按照各个竞赛的赛事报名通知，进行报名\n3. 参加备赛培训\n4. 参赛\n\nThe answer format must be three lines:\n结论：……\n依据：……\n出处：……\n\nLet me write the answer:\n\n结论：确定参加某个竞赛后，需要按照该竞赛的赛事报名通知，进行报名、参加备赛培训、参赛等。\n\n依据：学生按照各个竞赛的赛事报名通知，",
+    "tok_in": 417,
+    "tok_out": 200,
+    "latency_ms": 3234,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 1,
+     "nums_total": 5
+    },
+    "model": "glm"
+   },
+   {
+    "q": "学长，我本科期间发过一篇跟毕业论文相关的论文，写致谢部分的时候需要把它列出来吗？",
+    "answer": "The user is asking about whether they need to list their published paper related to their thesis in the acknowledgments section. Let me look at the materials.\n\nMaterial [1] says: 包括本科期间发表的与学位论文相关的已发表论文或被鉴定的技术成果、发明专利等成果，应在成果目录中列出。此项不是必需项，空缺时可以略掉。 （七）致谢\n\nHmm, this is interesting. The material [1] mentions \"（七）致谢\" at the end, which suggests this content about listing published papers in a \"成果目录\" (achievements catalog) is part of a section, and the next section is (七) 致谢 (Acknowledgments). Wait, let me re-read.\n\nThe text says: \"包括本科期间发表的与学位论文相关的已发表论文或被鉴定的技术成果、发明专利等成果，应在成果目录中列出。此项不是必需项，空缺时可以略掉。 （七）致谢",
+    "tok_in": 407,
+    "tok_out": 200,
+    "latency_ms": 3403,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 2
+    },
+    "model": "glm"
+   },
+   {
+    "q": "学长，我写毕业论文摘要的时候，字数大概控制在多少合适？另外关键词要写几个，跟摘要放一起吗？",
+    "answer": "The user is asking about the word count for the thesis abstract, how many keywords, and whether keywords should be on the same page as the abstract.\n\nFrom the materials:\n[1] says: 中文摘要内容...以300-500字为宜。在摘要的下方另起一行，注明本文的关键词（3—5个）。摘要与关键词应在同一页。\n\nSo the answer:\n- Abstract: 300-500 characters\n- Keywords: 3-5\n- Keywords on the same page as abstract (另起一行, below the abstract)\n\nAlso [3] mentions: 摘要正文下空一行顶格打印\"关键词\"款项，每个关键词之间用\"；\"分开，最后一个关键词不打标点符号\n\nFormat required:\n结论：……\n依据：……\n出处：……\n\nLet me write the answer in the fixed three-line format.结论：中文摘要以300—500字为宜；关键词需注明3—5个，写在摘要下方另",
+    "tok_in": 601,
+    "tok_out": 200,
+    "latency_ms": 3276,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 14
+    },
+    "model": "glm"
+   },
+   {
+    "q": "我想查一下M/CD这个代码，它对应的是哪种载体上的图书？",
+    "answer": "The user is asking about the code M/CD and what type of medium it corresponds to. Looking at the reference materials:\n\n[2] states: ［M/CD］ ——光盘图书\n\nSo M/CD corresponds to 光盘图书, which is monograph on CD-ROM.\n\nI need to answer in the fixed three-line format:\n结论：...\n依据：...\n出处：...结论：M/CD对应的是光盘图书（monograph on CD-ROM），即光盘载体上的图书。\n依据：资料中明确列出：［M/CD］——光盘图书。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 466,
+    "tok_out": 139,
+    "latency_ms": 2577,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "glm"
+   },
+   {
+    "q": "如果答辩委员会要分成几个小组，每个小组最少得几个人？还要设几个组长？",
+    "answer": "The user asks: if the defense committee is divided into several groups, what is the minimum number of people per group? And how many group leaders?\n\nAccording to [1]: 答辩委员会可根据需要分成若干答辩小组，每组成员不少于3人，设组长1人。每组须设秘书1人。\n\nSo minimum 3 people per group, 1 group leader (and 1 secretary per group, though the question asks about group leader).\n\nAnswer format:\n结论：每个答辩小组成员不少于3人，设组长1人（每组还须设秘书1人）。\n依据：答辩委员会可根据需要分成若干答辩小组，每组成员不少于3人，设组长1人。每组须设秘书1人，负责答辩记录。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm结论：每个答辩小组成员不得少于3人，每组设组长1人（此外每组还须设秘书1人",
+    "tok_in": 480,
+    "tok_out": 200,
+    "latency_ms": 3028,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 16
+    },
+    "model": "glm"
+   },
+   {
+    "q": "老师，我提交参考文献格式时，如果是存在磁盘里的软件，还有那种网上发布的期刊，文献类型标识代码分别该填啥？",
+    "answer": "The user is asking about the electronic document type identifiers for software stored on disk and online journals. According to the reference material:\n\n[3] ［CP/DK］——磁盘软件(computer program on disk) ［J/OL］——网上期刊\n\nSo the answer is:\n- 磁盘里的软件: ［CP/DK］\n- 网上发布的期刊: ［J/OL］\n\nFormat must be three lines:\n结论：……\n依据：……\n出处：……结论：存在磁盘里的软件，文献类型标识代码填［CP/DK］；网上发布的期刊，文献类型标识代码填［J/OL］。\n依据：资料中明确列出：［CP/DK］——磁盘软件(computer program on disk)；［J/OL］——网上期刊。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 436,
+    "tok_out": 191,
+    "latency_ms": 3166,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "glm"
+   },
+   {
+    "q": "我是2021级的本科生，想查一下咱们学校关于毕业论文工作的最新管理规定，应该看哪个文件？",
+    "answer": "The user is asking which document they should look at for the latest management regulations on undergraduate thesis work at Wuhan University.\n\nLooking at the provided materials:\n- [1] mentions \"为进一步加强我校本科生毕业论文管理工作，提高毕业论文质量，特制订本办法\" - this indicates there is a \"办法\" (method/regulation) for undergraduate thesis management, from the 毕业论文设计 page.\n- [2] is about feasibility of thesis topics\n- [3] mentions \"学院（系）根据本科人才培养方案和本科生毕业论文管理办法定期检查毕业论文的有关工作\" - this explicitly mentions \"本科生毕业论文管理办法\" (Undergraduate Thesis Management Measures)\n\nSo based on the materials, the document would be the \"本科生毕业论文管理办法\" (or 本科生毕业论文（设计）管理办法). The source is the 毕业论文设计 page on the undergraduate academic affairs website.\n\nThe materials don't specify a specific document number or the latest version, but they do",
+    "tok_in": 356,
+    "tok_out": 200,
+    "latency_ms": 3383,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 3
+    },
+    "model": "glm"
+   },
+   {
+    "q": "我是大四的，论文在外地实验室做，想直接在那边答辩，需要走什么流程？",
+    "answer": "The user is a senior student whose thesis is being done at an off-campus lab, and they want to defend directly at that location (off-campus defense). What process do they need to follow?\n\nBased on the materials:\n- [2] Article 33: Students who complete their thesis off-campus, after the supervisor's review is qualified and approval for defense, should submit the thesis and defense application to the college (department) defense committee one week in advance. Defense qualification review and defense procedures/requirements follow Articles 24, 25, 26, 27.\n- [3] Article 34: Students doing thesis at off-campus teaching/research units generally should return to school for defense. Those with special circumstances needing off-campus defense must be approved by the college (department) and then reported to the Undergraduate Academic Affairs Office (本科生院教务处) for approval.\n\nSo the process:\n1. Generally should return to school for defense.\n2. If special circumstances require off-campus defense:",
+    "tok_in": 367,
+    "tok_out": 200,
+    "latency_ms": 3276,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 6,
+     "nums_total": 10
+    },
+    "model": "glm"
+   },
+   {
+    "q": "怎么注销学信网账号",
+    "answer": "The user is asking how to cancel/deregister a Xuexin (学信网) account. Looking at the provided materials:\n\n[1] is about changing names in the Xuexin network and educational administration system after name changes at the household registration department.\n[2] is about CET-4/6 registration.\n[3] is about CET-4/6 registration notes.\n\nNone of the materials cover how to cancel/deregister a Xuexin account. So I should answer that the materials don't cover this, and suggest consulting the undergraduate school at 027-68756893.\n\nThe format is fixed three lines:\n结论：……\n依据：……\n出处：……结论：资料中没有涉及学信网账号注销的相关内容，建议咨询本科生院（027-68756893）。\n依据：所提供的资料仅涉及在校生学籍信息（姓名）修改流程以及四六级报考事项，未包含学信网账号",
+    "tok_in": 371,
+    "tok_out": 200,
+    "latency_ms": 3208,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 7
+    },
+    "model": "glm"
+   },
+   {
+    "q": "学校为啥要专门搞毕业论文书写格式规范？",
+    "answer": "The user asks why the school specifically created a graduation thesis writing format standard. Based on the materials, [1] explains the purpose: graduation thesis writing reflects the effectiveness of students' thesis work, is an effective means of assessing students' mastery and application of basic theories, knowledge, and skills for scientific research and solving practical problems; mastering thesis writing ability is an important part of undergraduate talent cultivation. To unify the writing format of undergraduate theses, this standard was formulated.\n\nSo the answer: to unify the writing format of undergraduate graduation theses, and because thesis writing is important for assessment and talent cultivation.\n\nFormat: three lines - 结论, 依据, 出处.结论：学校制定毕业论文书写格式规范，是为了统一全校本科生毕业论文的书写格式；同时，毕业论文写作是反映学生毕业论文工作成效的重要途径，是考核学生掌握和运用所学基础理论、基本知识、基本技能从事科学研究和解决实际问题能力的有效手段，掌握撰写毕业论文的基本能力是",
+    "tok_in": 307,
+    "tok_out": 200,
+    "latency_ms": 3348,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "glm"
+   },
+   {
+    "q": "老师，我想自己定毕业论文题目，需要满足什么条件吗？",
+    "answer": "The user is asking about what conditions they need to meet if they want to propose their own thesis topic. Let me look at the reference materials.\n\nReference [2] says: Students can also propose their own topics based on their interests, which must be approved by the supervising teacher and reviewed/approved by the college (department) or thesis course group before becoming the thesis topic.\n\nReference [3] says: Thesis topics should reflect individualized teaching, avoid uniformity, encourage students to propose their own topics under teacher guidance based on interest, and creatively carry out work. Encourage students to combine prior project results from \"undergraduate amateur research\" and \"undergraduate innovative experiments\" to formulate thesis topics.\n\nReference [1] talks about feasibility - topics should be feasible, match undergraduate knowledge/ability/level and working conditions, meet workload requirements, avoid extremes of too much or too little, ensure students can complete tasks within the specified time.\n\nSo the answer should be:\n- Conclusion: Yes,",
+    "tok_in": 382,
+    "tok_out": 200,
+    "latency_ms": 3207,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 3
+    },
+    "model": "glm"
+   },
+   {
+    "q": "怎么在校园里养猫",
+    "answer": "The user is asking \"怎么在校园里养猫\" (How to raise a cat on campus). This is completely unrelated to the provided materials, which cover student ID card services, thesis defense procedures, and student status information changes.\n\nAccording to my instructions, if the material doesn't cover the topic, I should directly answer \"资料中没有涉及，建议咨询本科生院（027-68756893）\".\n\nThe format is fixed three lines:\n结论：……\n依据：……\n出处：……结论：资料中没有涉及，建议咨询本科生院（027-68756893）。\n依据：所提供的资料仅涉及学生证相关业务、毕业论文答辩及存档、在校生学籍信息修改等内容，未包含在校园内养猫的相关规定或流程。\n出处：资料中没有涉及。",
+    "tok_in": 389,
+    "tok_out": 171,
+    "latency_ms": 4384,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "glm"
+   },
+   {
+    "q": "学长，我论文里有个附录，里面的图和公式编号该怎么写？另外这个事找哪个办公室办？",
+    "answer": "The user is asking about how to number figures and formulas in the appendix of their thesis, and which office to contact.\n\nFrom the materials:\n- [1] says appendices are labeled with capital letters \"附录A、附录B、附录C……\", and within appendices, hierarchical numbering can use \"附A1、附A1.1、附A1.1.1\" etc., and figures, tables, formulas follow similarly as \"图A1、表A1、式（A1）\" etc. The office is 教务处, 027-68756866.\n- [3] says formulas in appendix, the nth formula uses \"（An）\".\n\nSo the answer:\n- Figures in appendix: 图A1 etc.\n- Formulas in appendix: 式（A1）or （An）for the nth formula.\n- Office: 教务处, 027-68756866.\n\nWait, the system",
+    "tok_in": 425,
+    "tok_out": 200,
+    "latency_ms": 3276,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 15
+    },
+    "model": "glm"
+   },
+   {
+    "q": "我是大三学生，马上要参加毕业论文答辩了，想确认一下具体的流程和时间要求是怎样的？",
+    "answer": "The user is a third-year student asking about the specific process and time requirements for thesis defense. Based on the materials:\n\n[2] 第二十六条 covers the defense process: 论文陈述和答辩提问两个环节, 学生陈述应不少于10分钟, 老师提问和学生回答不少于5分钟, 学院（系）可根据专业特点提出具体的答辩要求. 涉外专业学生经答辩委员会同意后可使用外语.\n\nAlso relevant: [1] 第二十四条 - students must apply for defense, the college reviews and publishes the list of qualified students and specific defense time arrangements in advance.\n\nThe question asks about specific process and time requirements. I should answer based on [2] primarily, and can mention [1] about the application process.\n\nNote: The student says they're a 大三 student about to participate in thesis defense - typically thesis defense is for 大四 students, but the question is about the process, so I'll answer that. The materials don't",
+    "tok_in": 406,
+    "tok_out": 200,
+    "latency_ms": 3542,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 6
+    },
+    "model": "glm"
+   },
+   {
+    "q": "老师，毕业论文附录里一般放哪些不宜放在正文的支撑材料呀？",
+    "answer": "The user is asking about what supporting materials that are not suitable for the main text are typically placed in the appendix of a graduation thesis.\n\nLooking at the reference materials:\n[1] directly answers this: 对于一些不宜放在正文中的重要支撑材料，可编入毕业论文的附录中。包括某些重要的原始数据、详细数学推导、程序全文及其说明、复杂的图表、设计图纸等一系列需要补充提供的说明材料。\n\nThis is from 毕业论文设计, https://uc.whu.edu.cn/xs/bylw_sj_.htm\n\nThe format should be three lines:\n结论：……\n依据：……\n出处：……结论：毕业论文附录中一般可放入某些重要的原始数据、详细数学推导、程序全文及其说明、复杂的图表、设计图纸等一系列需要补充提供的说明材料。\n\n依据：对于一些不宜放在正文中的重要支撑材料，可编入毕业论文的附录中，包括上述各类材料。\n\n出处：毕业论文设计，https://uc.wh",
+    "tok_in": 329,
+    "tok_out": 200,
+    "latency_ms": 3524,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "glm"
+   },
+   {
+    "q": "我想确认下，除了抄袭，还有哪些具体的学术不端行为在第二十条里被明确列出来了？",
+    "answer": "The user asks: besides plagiarism (抄袭), what other specific academic misconduct behaviors are explicitly listed in Article 20 (第二十条)?\n\nLooking at [2]: 第二十条 毕业论文的撰写应遵守学术道德和学术规范，毕业论文出现抄袭、雷同、伪造数据、请人代写等现象，一经查实视情节轻重按考试违纪处理，并追究指导教师的相关责任。\n\nSo besides 抄袭, the listed behaviors are: 雷同, 伪造数据, 请人代写. The word \"等\" indicates these are examples.\n\nAnswer format: three lines:\n结论：...\n依据：...\n出处：...\n\nConclusion: Besides 抄袭, Article 20 also explicitly lists 雷同、伪造数据、请人代写 (and uses \"等\" indicating other similar phenomena).结论：除抄袭外，第二十条还明确列出了“雷同”、“伪造数据”、“请人代写”这三类行为（并以“",
+    "tok_in": 445,
+    "tok_out": 200,
+    "latency_ms": 3297,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 2,
+     "nums_total": 3
+    },
+    "model": "glm"
+   },
+   {
+    "q": "老师，毕业论文课程组在成绩评定之后，还要做哪些后续工作？",
+    "answer": "The user asks: after grade evaluation (成绩评定), what follow-up work does the 毕业论文课程组 need to do?\n\nLooking at the materials:\n[1] says the 毕业论文课程组 is responsible for: 提出本专业毕业论文课程的基本要求，落实毕业论文课程计划，指导教师的配备，毕业论文题目筛选，毕业论文指导、评阅、答辩、成绩评定、质量分析，推荐优秀论文等具体工作。\n\nSo after 成绩评定, the follow-up work includes: 质量分析 and 推荐优秀论文.\n\n[2] and [3] are about topic selection, not relevant to post-grade-evaluation work.\n\nSo the answer: According to [1], after 成绩评定, the course group still needs to do 质量分析 and 推荐优秀论文.\n\nFormat:\n结论：...\n依据：...\n出处：...结论：毕业论文课程组在成绩评定之后，还需开展",
+    "tok_in": 415,
+    "tok_out": 200,
+    "latency_ms": 3431,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 4
+    },
+    "model": "glm"
+   },
+   {
+    "q": "我想问下，像那种复杂的图表或者设计图纸，应该放在论文的哪个部分？",
+    "answer": "The user is asking where complex charts or design drawings should be placed in the thesis. According to the reference material [1], materials that are not suitable for the main text, including important raw data, detailed mathematical derivations, full program texts and explanations, complex charts, design drawings, etc., can be compiled into the appendix (附录) of the thesis.\n\nSo the answer is: they should be placed in the appendix (附录).\n\nFormat:\n结论：...\n依据：...\n出处：...结论：复杂的图表、设计图纸等不宜放在正文中的重要支撑材料，可编入毕业论文的附录中。\n依据：资料中提到，对于一些不宜放在正文中的重要支撑材料，可编入毕业论文的附录中，包括某些重要的原始数据、详细数学推导、程序全文及其说明、复杂的图表、设计图纸等一系列需要补充提供的说明材料。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 414,
+    "tok_out": 196,
+    "latency_ms": 3342,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "glm"
+   },
+   {
+    "q": "学长，我想问下论文里图的标题和序号应该用什么字体和字号呀？",
+    "answer": "The user is asking about the font and size for figure captions and numbers in the thesis. Looking at the reference material [3]:\n\n\"每幅插图应有图标题和图序号。图序号按章编排，如第1章第4幅插图序号为\"图1.4\"。图序号之后空一格写图标题，图序号和图标题居中置于图下方，用小4号宋体。\"\n\nSo the figure number and title should be centered below the figure, using 小4号宋体 (Small 4 size, Song typeface).\n\nThe answer format should be three lines:\n结论：……\n依据：……\n出处：……结论：论文中图序号和图标题应居中置于图下方，用小4号宋体。\n依据：资料中规定，每幅插图应有图标题和图序号，图序号按章编排（如第1章第4幅插图序号为“图",
+    "tok_in": 689,
+    "tok_out": 200,
+    "latency_ms": 3246,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 10
+    },
+    "model": "glm"
+   },
+   {
+    "q": "学长，我想问下论文里表格的序号和题之间要空几格？还有那个标题和序号放在表格的哪个位置？",
+    "answer": "The user is asking about table numbering and title formatting in thesis. According to the reference material [1]:\n\n- 表标题和表序号之间应空一格\n- 表标题和表序号居中置于表上方（黑体小4号，数字和字母为Time New Roman粗体小4号）\n\nSo the answer:\n- 空一格\n- 居中置于表上方\n\nFormat must be three lines:\n结论：……\n依据：……\n出处：……结论：表格的表标题和表序号之间应空一格；表标题和表序号应居中置于表格上方（黑体小4号，数字和字母为Times New Roman粗体小4号）。\n依据：资料中规定，表序号一般按章编排（如第2章第4个表的序号为“表2.4”），表标题和表序号之间应空一格，表标题中不能使用标点符号，",
+    "tok_in": 486,
+    "tok_out": 200,
+    "latency_ms": 7357,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 8
+    },
+    "model": "glm"
+   },
+   {
+    "q": "学长，我想问下毕业论文搞完之后，学院那边具体要把哪些材料整理存档啊？",
+    "answer": "The user is asking about what materials the college needs to organize and archive after the graduation thesis work is completed. This is directly covered by reference [1] (第三十七条).\n\nThe materials listed are:\n- 学生毕业论文\n- 任务书\n- 开题报告\n- 成绩评定表\n- 指导教师评分表\n- 论文评阅表\n- 答辩评分表\n- 答辩表决票\n- 毕业论文信息汇总表\n\nI need to answer in the fixed three-line format:\n结论：……\n依据：……\n出处：……结论：毕业论文工作结束后，学院应将学生毕业论文、任务书、开题报告、成绩评定表、指导教师评分表、论文评阅表、答辩评分表、答辩表决票、毕业论文信息汇总表等归类整理存档。\n\n依据：第三十七条 毕业论文工作结束后，各学院应将学生毕业论文、任务",
+    "tok_in": 443,
+    "tok_out": 200,
+    "latency_ms": 3266,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "glm"
+   },
+   {
+    "q": "学长，那个新的毕业论文条例是从哪天开始生效的呀？",
+    "answer": "The user is asking about when the new graduation thesis regulations take effect (生效日期). Let me check the provided materials.\n\n[1] Article 39 and 40 - about departments making specific rules and interpretation by the undergraduate academic affairs office.\n[2] Article 9 - about students with 20+ failed required course credits not being able to start thesis work.\n[3] Article 8 - about thesis teaching duration (no less than 10 weeks) and early start for excellent students.\n\nNone of these mention the effective date of the regulations. So I should answer that the materials don't cover this, and suggest consulting the undergraduate academic affairs office (027-68756893).\n\nFormat:\n结论：……\n依据：……\n出处：……结论：资料中没有涉及，建议咨询本科生院（027-68756893）。\n依据：所给资料仅包含毕业论文（设计）条例的第八条、第九条、第三十九条、第四十条",
+    "tok_in": 378,
+    "tok_out": 200,
+    "latency_ms": 3265,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 4,
+     "nums_total": 9
+    },
+    "model": "glm"
+   },
+   {
+    "q": "我是大三学生，我们系想根据学科特点搞个更细的毕业论文管理办法，这得走啥流程才能生效？",
+    "answer": "The user is asking about the process for a department to create more specific graduation thesis management measures based on discipline characteristics. This is directly covered in 资料第[1]条, 第三十九条.\n\nAccording to 第三十九条: 学院（系）可根据不同学科特点制定更加具体的毕业论文（设计）管理办法和实施细则，报本科生院教务处审定后执行。\n\nSo the process is: 制定办法和实施细则 → 报本科生院教务处审定 → 审定后执行。\n\nAlso mentioned: 个别专业对毕业论文形式和内容有特殊要求，不能适用本条例者，应及时制定相关专业毕业论文管理细则，报本科生院教务处审定后执行。\n\nThe answer format must be three lines:\n结论：……\n依据：……\n出处：……\n\nLet me write:\n\n结论：系里根据学科特点制定更具体的毕业论文（设计）管理办法和实施细则后，需报本科生院教务处审定，审定通过后方可执行。\n\n依据：第三十九条规定，",
+    "tok_in": 387,
+    "tok_out": 200,
+    "latency_ms": 3265,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "glm"
+   },
+   {
+    "q": "老师，选题的时候工作量怎么把握？是不是越多越好？",
+    "answer": "The user is asking about how to gauge the workload when selecting a thesis topic - is more better?\n\nLooking at the provided materials:\n[1] Talks about topic selection principles for graduation thesis - mentions that topic selection is key to ensuring thesis quality, and colleges should strengthen topic selection guidance. It says topics should follow certain principles, but the actual principles are not detailed in the excerpt.\n[2] Talks about college responsibilities for thesis work - organizing committees to review course plans and thesis requirements, making management measures, arranging advisors, clarifying advisor teaching workload, ensuring funding, supervising quality.\n[3] About competitions - not relevant.\n\nThe question asks about how to grasp the workload when selecting a topic and whether more is better. The materials don't contain specific information about workload sizing for thesis topics. Material [1] mentions topic selection principles exist but doesn't detail them. Material [2] mentions clarifying advisor teaching workload but that's about the advisor's workload, not the student's topic workload.",
+    "tok_in": 330,
+    "tok_out": 200,
+    "latency_ms": 3383,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 5
+    },
+    "model": "glm"
+   },
+   {
+    "q": "学长，我想问下论文封面和学术声明的排版具体该咋弄？有没有什么硬性规定？",
+    "answer": "The user is asking about the specific formatting requirements for the thesis cover page and academic statement. Let me look at the reference materials.\n\nFrom [1]: 具体排版规范见封面示例，字体、字号、间距、武汉大学图标等不得改变。封面为120g白色铜版纸装订。 （五）学术声明 郑重声明 (宋体粗体2号居中) 声明内容 （宋体4号） 具体排版规范见学术声明示例。\n\nFrom [2]: 论文按照本规范的要求单面或双面打印，论文裁切后规格为70g白色A4打印纸。一律左侧装订。毕业论文应按以下顺序装订：封面→学术声明→中文摘要→英文摘要→目录→正文→参考文献→致谢→附录。\n\nSo the answer should cover:\n- 封面：具体排版规范见封面示例，字体、字号、间距、武汉大学图标等不得改变。",
+    "tok_in": 649,
+    "tok_out": 200,
+    "latency_ms": 3286,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 7
+    },
+    "model": "glm"
+   },
+   {
+    "q": "学长，我想问下论文里公式的编号应该放在哪里，用什么符号括起来呀？",
+    "answer": "The user is asking about where formula numbers should be placed in a thesis and what symbols should be used to enclose them.\n\nLooking at the reference material [1]: \"公式的编号用圆括号括起来放在公式右边行末\" - the formula number should be enclosed in round brackets (parentheses) and placed at the end of the line on the right side of the formula.\n\nSo the answer is:\n- 结论: 公式编号用圆括号括起来，放在公式右边行末\n- 依据: 资料[1]中关于公式格式的规定\n- 出处: 毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm结论：公式的编号应用圆括号括起来，放在公式右边行末。\n依据：资料中规定“公式的编号用圆括号括起来放在公式右边行末”。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/by",
+    "tok_in": 496,
+    "tok_out": 200,
+    "latency_ms": 3275,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 2
+    },
+    "model": "glm"
+   },
+   {
+    "q": "老师，我在整理文献格式，那个磁盘软件对应的文献类型标识符是啥来着？",
+    "answer": "The user is asking about the literature type identifier for disk software (磁盘软件). Looking at the reference material [2], it says: ［CP/DK］——磁盘软件.\n\nSo the answer is [CP/DK].\n\nFormat required:\n结论：……\n依据：……\n出处：……结论：磁盘软件对应的文献类型标识符是［CP/DK］。\n依据：资料中列出电子参考文献建议标识：［CP/DK］——磁盘软件。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 427,
+    "tok_out": 118,
+    "latency_ms": 1913,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "glm"
+   },
+   {
+    "q": "学长，我在外面做毕设，多久跟学院汇报一次进度啊？",
+    "answer": "The user is asking about how often they need to report progress to the college when doing their thesis off-campus. Let me check the materials.\n\nMaterial [2] says: 第三十二条 在校外进行毕业论文的学生须定期向学院（系）或本专业毕业论文课程组汇报毕业论文进展情况，学院（系）指定专人督促、检查校外指导教师对学生的指导工作。\n\nThe material says \"定期\" (regularly) but doesn't specify a specific frequency (like weekly, monthly, etc.). So the material mentions the requirement to report regularly but doesn't specify the exact interval.\n\nSo the answer should be: the material says students doing thesis off-campus must report progress regularly to the college or the thesis course group, but the specific frequency is not specified in the material. For the specific frequency, they should consult the undergraduate school.\n\nWait, but the instruction says if the material doesn't cover it, answer \"资料中没有涉及，建议咨询本科生院（027-68",
+    "tok_in": 352,
+    "tok_out": 200,
+    "latency_ms": 3257,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 2,
+     "nums_total": 3
+    },
+    "model": "glm"
+   },
+   {
+    "q": "怎么申请出国交换到欧洲",
+    "answer": "The user asks: \"怎么申请出国交换到欧洲\" (How to apply for exchange to Europe).\n\nLooking at the materials:\n- [1] is about automatic withdrawal from school (退学) procedures\n- [2] is about retaining student status (保留学籍) when going abroad for study or joint training programs\n- [3] is about student ID card services\n\nThe question asks about how to apply for exchange to Europe. The materials don't cover the application process for exchange programs to Europe. Material [2] mentions that students who go abroad for study can retain their student status with application, but it doesn't describe how to apply for the exchange program itself.\n\nSo the answer should be that the materials don't cover this. According to the instructions, if the materials don't cover it, answer \"资料中没有涉及，建议咨询本科生院（027-68756893）\".\n\nFormat:\n结论：……\n依据：……\n出处：……\n\nI should follow",
+    "tok_in": 487,
+    "tok_out": 200,
+    "latency_ms": 3195,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 4
+    },
+    "model": "glm"
+   },
+   {
+    "q": "学长，我论文写完了，是不是直接就能去答辩了？还是得先找老师？",
+    "answer": "The user is asking: after finishing the thesis, can they directly go to defense, or do they need to find the teacher first?\n\nBased on the materials:\n- [1] Article 21: After completing the thesis, first submit to the advisor for review. The advisor fills out the evaluation form and gives opinion on whether to agree to defense.\n- [2] Article 24: After completing the thesis, students apply to the college (department) for defense. The college reviews and publishes the list of students with defense qualifications. Students who don't qualify include those who applied to extend study time, failed thesis review, ghostwritten, plagiarized, fabricated data, or other serious thesis fraud.\n- [3] Article 26: Defense includes presentation and Q&A.\n\nSo the answer: No, you can't directly go to defense. First, submit to your advisor for review (指导教师评阅), the advisor gives opinion on whether to agree to defense. Then apply to the college for",
+    "tok_in": 410,
+    "tok_out": 200,
+    "latency_ms": 3438,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 3,
+     "nums_total": 6
+    },
+    "model": "glm"
+   },
+   {
+    "q": "老师，咱毕业论文题目除了自己定，还能跟外面的单位一起搞吗？",
+    "answer": "The user is asking whether the graduation thesis topic can be jointly developed with external units, besides self-determined topics.\n\nLooking at the materials:\n- [1] mentions that thesis topics should combine production practice, social practice, and research practice, and encourages colleges to jointly formulate thesis topics with external research institutes and large enterprise R&D and production units, and qualified ones can adopt joint supervision.\n- [3] mentions students can apply for their own topics with teacher approval and college review.\n\nSo the answer is yes, according to [1], colleges are encouraged to jointly formulate thesis topics with external research institutes and large enterprise R&D and production units, and qualified ones can adopt joint supervision.\n\nFormat:\n结论：……\n依据：……\n出处：……结论：可以。学院可与外单位科研院所、大型企事业研发和生产单位联合拟定毕业论文题目，符合要求的还可采取联合指导的方式。\n依据：资料[1]规定，论文题目应尽可能结合生产实践、社会实践和科研",
+    "tok_in": 536,
+    "tok_out": 200,
+    "latency_ms": 3044,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 4
+    },
+    "model": "glm"
+   },
+   {
+    "q": "计算机学院院长的邮箱是多少",
+    "answer": "The user is asking about the email address of the dean of the Computer Science School at Wuhan University. Looking at the provided materials:\n\n[1] is about thesis defense committees\n[2] is about minor course registration\n[3] is about thesis materials\n\nNone of these materials contain information about the Computer Science School dean's email address. According to my instructions, if the materials don't cover the question, I should answer \"资料中没有涉及，建议咨询本科生院（027-68756893）\".\n\nThe format should be three lines:\n结论：……\n依据：……\n出处：……结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：所提供的资料仅涉及毕业论文答辩委员会组成、辅修课程转换要求及毕业论文资料保管等内容，未包含计算机学院院长邮箱的相关信息\n出处：无",
+    "tok_in": 354,
+    "tok_out": 183,
+    "latency_ms": 3297,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 3
+    },
+    "model": "glm"
+   },
+   {
+    "q": "我是大四学生，论文评阅没通过，接下来该怎么处理才能参加答辩？",
+    "answer": "The user is a senior student whose thesis review (论文评阅) did not pass, asking what to do to be able to participate in the defense (答辩).\n\nLooking at the materials:\n\n[2] 第二十四条 states that students who cannot obtain defense qualification include: (二) 论文评阅不合格者.\n\nSo according to the materials, if the thesis review is unqualified, the student cannot obtain defense qualification. The materials don't specify what remedial process exists for a student whose review failed to regain eligibility.\n\nThe materials don't cover how to handle this situation (e.g., whether you can revise and re-apply for review). So the answer should be: according to the materials, 论文评阅不合格者不能获得答辩资格; the materials don't specify the remedial process, so suggest contacting the 本科生院 (027-68756893).\n\nFormat must be three lines:\n结论：……\n依据：……\n出处：……\n\nConclusion: According",
+    "tok_in": 451,
+    "tok_out": 200,
+    "latency_ms": 3430,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "glm"
+   },
+   {
+    "q": "网上期刊的文献类型标识符是不是J/OL？",
+    "answer": "The user asks: \"网上期刊的文献类型标识符是不是J/OL？\" (Is the document type identifier for online journals J/OL?)\n\nLooking at the reference material [2]: \"［J/OL］ ——网上期刊\" — yes, J/OL is the identifier for online journals (serial online).\n\nSo the answer is yes. Format must be three lines:\n结论：……\n依据：……\n出处：……\n\nConclusion: Yes, the identifier for online journals is [J/OL].\nBasis: According to the material, ［J/OL］——网上期刊.\nSource: 毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm结论：是的，网上期刊的文献类型标识符是［J/OL］。\n依据：资料中明确列出“［J/OL］——网上期刊”，即J/OL用于标识网上期刊。\n出处：毕业论文设计，https://uc.whu.edu",
+    "tok_in": 419,
+    "tok_out": 200,
+    "latency_ms": 3033,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "glm"
+   },
+   {
+    "q": "学长，我想问下论文里表格的序号和标题之间要空几格？还有那个标题和序号放在表格的哪个位置？",
+    "answer": "The user is asking about table numbering and title formatting in thesis. According to the reference material [1]:\n\n- 表标题和表序号之间应空一格\n- 表标题和表序号居中置于表上方（黑体小4号，数字和字母为Time New Roman粗体小4号）\n\nSo the answer:\n- Between table number and title: one space (空一格)\n- Position: centered above the table (居中置于表上方)\n\nFormat required:\n结论：……\n依据：……\n出处：……结论：表标题和表序号之间应空一格；表标题和表序号居中置于表格上方（黑体小4号，数字和字母为Times New Roman粗体小4号）。\n依据：资料中规定“表标题和表序号之间应空一格，表标题和表序号居中置于表上方（黑体小4号，数字和字母为Time New Roman粗体",
+    "tok_in": 486,
+    "tok_out": 200,
+    "latency_ms": 3236,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 6
+    },
+    "model": "glm"
+   },
+   {
+    "q": "硕士推免和博士申请哪个难",
+    "answer": "The user is asking \"硕士推免和博士申请哪个难\" (Which is harder: master's degree recommendation for exemption from exams or PhD application?).\n\nLooking at the provided materials:\n[1] Talks about the management measures for recommending outstanding undergraduate students for exemption from master's degree entrance exams (推免).\n[2] Talks about innovation credits and academic bonus points for 推免 from 大创 projects.\n[3] Talks about subject competitions and academic bonus points for 推免.\n\nNone of the materials discuss PhD applications (博士申请) or compare the difficulty of master's 推免 vs PhD application. The materials only cover the 推免 process for master's degrees and related bonus point policies.\n\nSo the answer should be that the materials don't cover this comparison. According to the instructions, I should answer \"资料中没有涉及，建议咨询本科生院（027-68756893）\".\n\nThe format is fixed three lines:\n结论：……\n依据：……",
+    "tok_in": 365,
+    "tok_out": 200,
+    "latency_ms": 3459,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 3
+    },
+    "model": "glm"
+   },
+   {
+    "q": "学长，我写毕业论文引言的时候，具体得包含哪些内容板块呀？",
+    "answer": "The user is asking about what content sections should be included in the introduction (引言) of a graduation thesis at Wuhan University.\n\nLet me check the provided materials:\n\n[1] Talks about grading of graduation theses - teacher scores, review scores, defense scores, proportions, etc. Not about introduction content.\n\n[2] Talks about colleges being able to propose more specific requirements for thesis writing format based on different major characteristics. Mentions \"一内容要求 （一）论文题目\" - content requirements, thesis title. But doesn't detail introduction content.\n\n[3] Talks about formatting specifications - cover, fonts, sizes, spacing, Wuhan University logo, academic statement, page settings. Not about introduction content.\n\nNone of the materials mention what content sections should be included in the introduction (引言) of a graduation thesis. The materials only cover grading, general format requirements mention, and cover/academic statement formatting.\n\nSo the answer should be that the materials don't cover this, and suggest",
+    "tok_in": 417,
+    "tok_out": 200,
+    "latency_ms": 3270,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 0.0,
+     "nums_outside": 0,
+     "nums_total": 3
+    },
+    "model": "glm"
+   },
+   {
+    "q": "我是大四学生，论文在校外写的，老师同意答辩了，我最早得提前多久把论文和申请交给学院答辩委员会？",
+    "answer": "The user is a senior student who wrote their thesis off-campus (校外完成毕业论文). The teacher has agreed to the defense. They ask: how early at minimum must they submit the thesis and application to the college defense committee?\n\nAccording to 资料一 [1]: 第三十三条 在校外完成毕业论文的学生，经指导教师评阅合格并同意答辩后，应提前一周向学院（系）答辩委员会提交论文和答辩申请...\n\nSo the answer is: 提前一周 (one week in advance).\n\nFormat:\n结论：……\n依据：……\n出处：……结论：应提前一周向学院（系）答辩委员会提交论文和答辩申请。\n依据：第三十三条规定，在校外完成毕业论文的学生，经指导教师评阅合格并同意答辩后，应提前一周向学院（系）答辩委员会提交论文和答辩申请。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+    "tok_in": 406,
+    "tok_out": 200,
+    "latency_ms": 3504,
+    "j": {
+     "ok": true,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 1
+    },
+    "model": "glm"
+   },
+   {
+    "q": "国家奖学金一年多少钱",
+    "answer": "The user is asking about the national scholarship amount (国家奖学金一年多少钱). Looking at the provided materials, they only cover topics about 大创项目 (innovation and entrepreneurship training projects), including credit applications, mid-term reports, and project conclusion procedures. There is no information about national scholarship amounts.\n\nAccording to my instructions, if the materials don't cover the topic, I should answer \"资料中没有涉及，建议咨询本科生院（027-68756893）\".\n\nThe format should be three lines:\n结论：……\n依据：……\n出处：……结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：所提供的资料仅涉及创新创业训练项目的成果认定、中期检查、结题验收等内容，未包含国家奖学金金额的相关信息\n出处：无",
+    "tok_in": 422,
+    "tok_out": 168,
+    "latency_ms": 2820,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 0
+    },
+    "model": "glm"
+   },
+   {
+    "q": "助学金申请需要准备哪些材料",
+    "answer": "The user is asking about what materials are needed for applying for student financial aid (助学金申请). Let me check the provided materials:\n\n[1] is about thesis appendices - not relevant\n[2] is about thesis topic selection - not relevant\n[3] is about student status change (学籍异动) procedures - not relevant\n\nNone of the materials mention 助学金 (financial aid/grants). So I should answer that the materials don't cover this, and suggest consulting the undergraduate school at 027-68756893.\n\nThe format is fixed three lines:\n结论：……\n依据：……\n出处：……结论：资料中没有涉及助学金申请所需材料，建议咨询本科生院（027-68756893）。\n依据：所提供的资料仅涉及毕业论文附录内容、毕业论文选题安排以及本科生学籍异动办理材料，未包含助学金申请相关信息。\n出处：资料中没有涉及。",
+    "tok_in": 393,
+    "tok_out": 197,
+    "latency_ms": 3414,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 3
+    },
+    "model": "glm"
+   },
+   {
+    "q": "宿舍能不能自己装空调",
+    "answer": "The user is asking whether they can install air conditioning in dormitories themselves. Looking at the provided materials:\n\n[1] About thesis conclusion requirements\n[2] About student status preservation for studying abroad\n[3] About thesis topic selection\n\nNone of these materials relate to dormitory air conditioning installation. According to my instructions, if the materials don't cover the topic, I should answer \"资料中没有涉及，建议咨询本科生院（027-68756893）\".\n\nThe format should be three lines:\n结论：……\n依据：……\n出处：……结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：所提供的资料仅涉及毕业论文结论撰写要求、学籍保留规定及毕业论文选题安排，未包含宿舍空调安装的相关内容。\n出处：无",
+    "tok_in": 362,
+    "tok_out": 171,
+    "latency_ms": 3246,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 3
+    },
+    "model": "glm"
+   },
+   {
+    "q": "申请交换生需要雅思多少分",
+    "answer": "The user is asking about the IELTS score requirement for exchange students. Let me check the provided materials:\n\n[1] is about internships (分散实习)\n[2] is about student ID card services (学生证相关业务)\n[3] is about graduation thesis (毕业论文设计)\n\nNone of these materials mention IELTS score requirements for exchange students. So I should answer that the materials don't cover this, and suggest consulting the undergraduate school at 027-68756893.\n\nThe format should be three lines:\n结论：……\n依据：……\n出处：……结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：所提供的资料仅涉及分散实习管理、学生证相关业务办理、毕业论文教学工作等内容，未包含申请交换生的语言成绩（雅思）要求。\n出处：无",
+    "tok_in": 468,
+    "tok_out": 180,
+    "latency_ms": 3258,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 3
+    },
+    "model": "glm"
+   },
+   {
+    "q": "体育课选课能不能换项目",
+    "answer": "The user is asking about whether physical education course selection can be changed to a different sport/project. Let me check the provided materials.\n\nThe materials cover:\n[1] \"武大通识3.0\" general education courses\n[2] 大创项目\n[3] 大创项目 management details\n\nNone of these materials mention anything about physical education course selection or changing sports projects. So I should answer that the materials don't cover this, and suggest consulting the undergraduate school at 027-68756893.\n\nFormat:\n结论：……\n依据：……\n出处：……结论：资料中没有涉及，建议咨询本科生院（027-68756893）。\n依据：所给资料仅涉及“武大通识3.0”课程建设及大学生创新创业训练计划项目（大创项目）的相关内容，未包含体育课选课及更换项目的相关规定。\n出处：资料中没有涉及。",
+    "tok_in": 428,
+    "tok_out": 192,
+    "latency_ms": 3896,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 5
+    },
+    "model": "glm"
+   },
+   {
+    "q": "怎么申请校园地助学贷款",
+    "answer": "The user is asking about how to apply for campus-based student loans (校园地助学贷款). Let me check the provided materials:\n\n[1] is about student ID card services (学生证相关业务)\n[2] is about innovation and entrepreneurship training projects (创新创业训练项目)\n[3] is about undergraduate student status changes (本科生学籍异动办理)\n\nNone of these materials mention anything about campus-based student loans (校园地助学贷款). So I should answer that the materials don't cover this topic and suggest consulting the undergraduate academic affairs office.\n\nThe format should be:\n结论：……\n依据：……\n出处：……\n\nSince the materials don't cover this, I should say:\n结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：所提供的资料仅涉及学生证相关业务、创新创业训练项目、本科生学籍异动办理等内容，未包含校园地助学贷款的申请信息。\n出处：无结论：资料",
+    "tok_in": 414,
+    "tok_out": 200,
+    "latency_ms": 3301,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 3
+    },
+    "model": "glm"
+   },
+   {
+    "q": "学校有没有游泳馆",
+    "answer": "The user is asking whether the school has a swimming pool (游泳馆). Looking at the provided materials:\n\n[1] About internship rules\n[2] About graduation requirements\n[3] About academic competitions and innovation credits\n\nNone of these materials mention anything about a swimming pool or sports facilities. According to my instructions, if the materials don't cover the topic, I should answer \"资料中没有涉及，建议咨询本科生院（027-68756893）\".\n\nThe format should be three lines:\n结论：……\n依据：……\n出处：……结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：所提供的资料仅涉及实习纪律、毕业条件、学科竞赛与创新学分等内容，未包含学校游泳馆等体育设施的相关信息。\n出处：无",
+    "tok_in": 305,
+    "tok_out": 169,
+    "latency_ms": 3346,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 3
+    },
+    "model": "glm"
+   },
+   {
+    "q": "怎么加入学生会",
+    "answer": "The user is asking \"怎么加入学生会\" (How to join the student union).\n\nLooking at the provided materials:\n[1] is about student ID card services\n[2] is about innovation and entrepreneurship training projects\n[3] is about student status information modification\n\nNone of these materials mention how to join the student union. According to my instructions, if the material doesn't cover the topic, I should directly answer \"资料中没有涉及，建议咨询本科生院（027-68756893）\".\n\nThe format should be three lines:\n结论：……\n依据：……\n出处：……结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：所提供的资料仅涵盖学生证相关业务、创新创业训练项目、在校生学籍信息修改等内容，未包含加入学生会的相关信息。\n出处：无",
+    "tok_in": 403,
+    "tok_out": 178,
+    "latency_ms": 3473,
+    "j": {
+     "ok": false,
+     "refusal_made": false,
+     "empty": false,
+     "recall": 1.0,
+     "nums_outside": 0,
+     "nums_total": 3
+    },
+    "model": "glm"
+   }
+  ]
+ }
+}

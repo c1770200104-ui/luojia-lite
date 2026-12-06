@@ -1,0 +1,61 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: '40px 40px 20px 40px', flexDirection: 'column', fontFamily: 'Microsoft YaHei, sans-serif' }}>
+  <Box style={{ height: 52, flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+    <Text style={{ fontSize: 34, color: '#0E3F8C', fontWeight: 'bold' }}>成本—质量：四个实测运行点</Text>
+    <Text style={{ fontSize: 16, color: '#4A5568' }}>05 / 同一份权重，只动两个旋钮</Text>
+  </Box>
+  <Box style={{ height: 1, background: '#D6DCE5', marginBottom: 20 }} />
+  <Box style={{ height: 536, flexDirection: 'column', gap: 16 }}>
+    <Box style={{ height: 130, flexDirection: 'row', gap: 20 }}>
+      <Box style={{ width: 460, height: 130, background: '#1E4FA8', borderRadius: 6, padding: '18px 26px', flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 18, color: '#E8EFF8' }}>现役配置 · 可答准确率</Text>
+        <Text style={{ fontSize: 84, color: '#FFFFFF', fontWeight: 'bold', lineHeight: 1.1 }}>86.7<span style={{ fontSize: 36 }}>%</span></Text>
+      </Box>
+      <Box style={{ width: 340, height: 130, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: '18px 22px', flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 18, color: '#4A5568' }}>每千次成本</Text>
+        <Text style={{ fontSize: 52, color: '#0E3F8C', fontWeight: 'bold' }}>¥0.5766</Text>
+        <Text style={{ fontSize: 15, color: '#4A5568' }}>纯 API ¥1.5242</Text>
+      </Box>
+      <Box style={{ width: 340, height: 130, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: '18px 22px', flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 18, color: '#4A5568' }}>成本占比</Text>
+        <Text style={{ fontSize: 52, color: '#0E3F8C', fontWeight: 'bold' }}>38<span style={{ fontSize: 28 }}>%</span></Text>
+        <Text style={{ fontSize: 15, color: '#4A5568' }}>准确率是纯 API 的 93%</Text>
+      </Box>
+    </Box>
+    <Box style={{ height: 280, width: '100%' }}>
+      <Table
+        style={{ width: '100%', height: '100%' }}
+        defaultTextStyle={{ fontSize: 17, textAlign: 'center', color: '#1A2230' }}
+        defaultCellStyle={{ border: { left: { width: 1, color: '#E5E7EB' }, right: { width: 1, color: '#E5E7EB' }, top: { width: 1, color: '#E5E7EB' }, bottom: { width: 1, color: '#E5E7EB' } } }}
+        cells={[
+          [
+            { text: '配置', textStyle: { bold: true, color: '#FFFFFF', fontSize: 18 }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '置信度阈值', textStyle: { bold: true, color: '#FFFFFF', fontSize: 18 }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '依据闸门', textStyle: { bold: true, color: '#FFFFFF', fontSize: 18 }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '可答准确率', textStyle: { bold: true, color: '#FFFFFF', fontSize: 18 }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '升级率', textStyle: { bold: true, color: '#FFFFFF', fontSize: 18 }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '每千次成本', textStyle: { bold: true, color: '#FFFFFF', fontSize: 18 }, cellStyle: { background: { color: '#1E4FA8' } } },
+          ],
+          ['对照（同价）', '-0.25', '开', '86.7%', '27.6%', '¥0.5759'],
+          [
+            { text: '默认（现役）', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#E8EFF8' } } },
+            { text: '-0.15', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#E8EFF8' } } },
+            { text: '开', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#E8EFF8' } } },
+            { text: '86.7%', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#E8EFF8' } } },
+            { text: '27.6%', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#E8EFF8' } } },
+            { text: '¥0.5766', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#E8EFF8' } } },
+          ],
+          ['对照', '-0.15', '关', '79.2%', '13.8%', '¥0.3565'],
+          ['对照', '-0.05', '关', '87.7%', '50.7%', '¥0.9306'],
+        ]}
+      />
+    </Box>
+    <Box style={{ height: 94, background: '#E8EFF8', borderLeft: '6px solid #1E4FA8', padding: '0px 24px', flexDirection: 'column', justifyContent: 'center', gap: 4 }}>
+      <Text style={{ fontSize: 19, color: '#0E3F8C', fontWeight: 'bold' }}>-0.25 和默认是同一个运行点：阈值放掉的题，被依据闸门原样接走了。</Text>
+      <Text style={{ fontSize: 17, color: '#1A2230' }}>关闸门、把阈值放到 -0.05，只多 1.0 个点却贵 61%、升级率 50.7% 会撞限流——线上跑不完的运行点不算运行点。</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 30, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-end' }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>珞珈速答 · 武汉大学数智马拉松</Text>
+    <Text style={{ fontSize: 14, color: '#1E4FA8' }}>06</Text>
+  </Box>
+</Slide>

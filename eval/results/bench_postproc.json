@@ -1,0 +1,37 @@
+{
+ "adapter": "sft_v4",
+ "max_tokens": 96,
+ "repeat": 3,
+ "with_logprob": {
+  "walls": [
+   3952,
+   3938,
+   3965
+  ],
+  "tok_out_max": [
+   64,
+   64,
+   64
+  ],
+  "wall_med": 3952,
+  "tok_out": 64,
+  "ms_per_tok": 61.8
+ },
+ "no_logprob": {
+  "walls": [
+   3935,
+   3914,
+   3893
+  ],
+  "tok_out_max": [
+   64,
+   64,
+   64
+  ],
+  "wall_med": 3914,
+  "tok_out": 64,
+  "ms_per_tok": 61.2
+ },
+ "postproc_ms": 38,
+ "postproc_pct": 1.0
+}

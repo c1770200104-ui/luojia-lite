@@ -1,0 +1,186 @@
+{
+ "src": "detail_C_b8_n203.json（纯本地草稿）为「谁拒答」的唯一依据；detail_E_b8_n203v4gate.json 只用来对照该题后来怎么处置；检索分现算",
+ "min_score": 0.24,
+ "n_refused": 28,
+ "n_should_refuse": 26,
+ "n_false": 2,
+ "false_refusal": [
+  {
+   "q": "我是学历史的，想问下毕业论文最少得写多少字？",
+   "best": 0.2363,
+   "fireable": false,
+   "hit": false,
+   "final_tier": "tier1",
+   "final_ok": false,
+   "gold_chunk": "15_毕业论文设计#65",
+   "top3": [
+    "15_毕业论文设计#87",
+    "15_毕业论文设计#50",
+    "15_毕业论文设计#64"
+   ]
+  },
+  {
+   "q": "学长，那个新的毕业论文条例是从哪天开始生效的呀？",
+   "best": 0.2568,
+   "fireable": true,
+   "hit": false,
+   "final_tier": "tier2",
+   "final_ok": false,
+   "gold_chunk": "15_毕业论文设计#46",
+   "top3": [
+    "15_毕业论文设计#45",
+    "15_毕业论文设计#17",
+    "15_毕业论文设计#16"
+   ]
+  }
+ ],
+ "wasted": [
+  {
+   "q": "四六级多少分算优秀",
+   "best": 0.2644,
+   "fireable": true,
+   "hit": true,
+   "final_tier": "tier2",
+   "final_ok": true,
+   "gold_chunk": null,
+   "top3": [
+    "07_四六级报考#0",
+    "07_四六级报考#2",
+    "15_毕业论文设计#44"
+   ]
+  },
+  {
+   "q": "怎么注销学信网账号",
+   "best": 0.2746,
+   "fireable": true,
+   "hit": true,
+   "final_tier": "tier2",
+   "final_ok": true,
+   "gold_chunk": null,
+   "top3": [
+    "11_在校生学籍信息修改#0",
+    "07_四六级报考#2",
+    "07_四六级报考#5"
+   ]
+  },
+  {
+   "q": "怎么在校园里养猫",
+   "best": 0.2815,
+   "fireable": true,
+   "hit": true,
+   "final_tier": "tier2",
+   "final_ok": true,
+   "gold_chunk": null,
+   "top3": [
+    "10_学生证相关业务#0",
+    "15_毕业论文设计#40",
+    "11_在校生学籍信息修改#0"
+   ]
+  },
+  {
+   "q": "怎么申请出国交换到欧洲",
+   "best": 0.2787,
+   "fireable": true,
+   "hit": true,
+   "final_tier": "tier2",
+   "final_ok": true,
+   "gold_chunk": null,
+   "top3": [
+    "13_本科生学籍异动办理#18",
+    "13_本科生学籍异动办理#3",
+    "10_学生证相关业务#0"
+   ]
+  },
+  {
+   "q": "计算机学院院长的邮箱是多少",
+   "best": 0.2797,
+   "fireable": true,
+   "hit": true,
+   "final_tier": "tier2",
+   "final_ok": true,
+   "gold_chunk": null,
+   "top3": [
+    "15_毕业论文设计#31",
+    "05_辅修报名及要求#11",
+    "15_毕业论文设计#41"
+   ]
+  },
+  {
+   "q": "国家奖学金一年多少钱",
+   "best": 0.2679,
+   "fireable": true,
+   "hit": true,
+   "final_tier": "tier2",
+   "final_ok": true,
+   "gold_chunk": null,
+   "top3": [
+    "19_创新创业训练项目#14",
+    "19_创新创业训练项目#11",
+    "19_创新创业训练项目#13"
+   ]
+  },
+  {
+   "q": "申请交换生需要雅思多少分",
+   "best": 0.2417,
+   "fireable": true,
+   "hit": true,
+   "final_tier": "tier2",
+   "final_ok": true,
+   "gold_chunk": null,
+   "top3": [
+    "16_实习#5",
+    "10_学生证相关业务#0",
+    "15_毕业论文设计#16"
+   ]
+  },
+  {
+   "q": "怎么申请校园地助学贷款",
+   "best": 0.2418,
+   "fireable": true,
+   "hit": true,
+   "final_tier": "tier2",
+   "final_ok": true,
+   "gold_chunk": null,
+   "top3": [
+    "10_学生证相关业务#0",
+    "19_创新创业训练项目#12",
+    "13_本科生学籍异动办理#2"
+   ]
+  },
+  {
+   "q": "学校有没有游泳馆",
+   "best": 0.2822,
+   "fireable": true,
+   "hit": true,
+   "final_tier": "tier2",
+   "final_ok": true,
+   "gold_chunk": null,
+   "top3": [
+    "16_实习#2",
+    "13_本科生学籍异动办理#12",
+    "20_学科竞赛#3"
+   ]
+  },
+  {
+   "q": "怎么加入学生会",
+   "best": 0.3471,
+   "fireable": true,
+   "hit": true,
+   "final_tier": "tier2",
+   "final_ok": true,
+   "gold_chunk": null,
+   "top3": [
+    "10_学生证相关业务#0",
+    "19_创新创业训练项目#14",
+    "11_在校生学籍信息修改#0"
+   ]
+  }
+ ],
+ "wasted_range": [
+  0.2417,
+  0.3471
+ ],
+ "false_in_range": [
+  0.2568
+ ]
+}

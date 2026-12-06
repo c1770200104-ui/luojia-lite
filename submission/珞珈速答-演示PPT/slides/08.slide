@@ -1,0 +1,37 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: '40px 40px 20px 40px', flexDirection: 'column', fontFamily: 'Microsoft YaHei, sans-serif' }}>
+  <Box style={{ height: 52, flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+    <Text style={{ fontSize: 34, color: '#0E3F8C', fontWeight: 'bold' }}>自查：抓出自己的假数字</Text>
+    <Text style={{ fontSize: 16, color: '#4A5568' }}>07 / 九个代表性坑，报告里共十八条</Text>
+  </Box>
+  <Box style={{ height: 1, background: '#D6DCE5', marginBottom: 20 }} />
+  <Box style={{ height: 536, flexDirection: 'column', gap: 16 }}>
+    <Box style={{ height: 200, flexDirection: 'row', gap: 20 }}>
+      <Box style={{ width: 580, height: 200, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: 20, flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 24, color: '#1E4FA8', fontWeight: 'bold' }}>01　DPO 假出 0%</Text>
+        <Text style={{ fontSize: 18, color: '#1A2230', lineHeight: 1.5 }}>CUDA 崩溃后的报错文本被当成答案落盘。起疑点：0% 太整齐，翻原始答案才发现是 `[ERROR]`。改法：区分致命错误，中止且不写断点。</Text>
+      </Box>
+      <Box style={{ width: 580, height: 200, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: 20, flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 24, color: '#1E4FA8', fontWeight: 'bold' }}>02　成本字段写了没人读</Text>
+        <Text style={{ fontSize: 18, color: '#1A2230', lineHeight: 1.5 }}>`cost_override` 被忽略，升级题被重复收费。起疑点：曲线模拟 ¥0.75 对不上实测 ¥1.04。改法：`Meter.record()` 优先读该字段。</Text>
+      </Box>
+    </Box>
+    <Box style={{ height: 200, flexDirection: 'row', gap: 20 }}>
+      <Box style={{ width: 580, height: 200, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: 20, flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 24, color: '#1E4FA8', fontWeight: 'bold' }}>03　SFT 假出 100% 拒答</Text>
+        <Text style={{ fontSize: 18, color: '#1A2230', lineHeight: 1.5 }}>拒答子集把上下文置空，和主集 75% 自相矛盾。改法：走真实检索上下文，样本扩到 30 条——后来才有了「空资料训练」这个真坑。</Text>
+      </Box>
+      <Box style={{ width: 580, height: 200, background: '#FBF1F3', border: '2px solid #D9534F', borderRadius: 6, padding: 20, flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 24, color: '#A31F34', fontWeight: 'bold' }}>04　指标正常，答案是垃圾</Text>
+        <Text style={{ fontSize: 18, color: '#1A2230', lineHeight: 1.5 }}>模型吐 `&lt;|endoftext|&gt;` 但 generate 只认 `&lt;|im_end|&gt;`，原地复读；bf16 长上下文偶发 NaN，argmax(NaN)=0 变成乱码。两个都是翻答案长度才发现的。</Text>
+      </Box>
+    </Box>
+    <Box style={{ height: 100, background: '#E8EFF8', borderLeft: '6px solid #1E4FA8', padding: '0px 24px', flexDirection: 'column', justifyContent: 'center', gap: 4 }}>
+      <Text style={{ fontSize: 21, color: '#0E3F8C', fontWeight: 'bold' }}>共同点：它们给出的都是「符合预期」的坏结果。</Text>
+      <Text style={{ fontSize: 18, color: '#1A2230' }}>DPO 数据少所以训崩、级联本来就贵、SFT 应该学会拒答——先验越顺，越不容易怀疑测量。重点不是踩了坑，是抓出了自己的假数字。</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 30, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-end' }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>珞珈速答 · 武汉大学数智马拉松</Text>
+    <Text style={{ fontSize: 14, color: '#1E4FA8' }}>08</Text>
+  </Box>
+</Slide>

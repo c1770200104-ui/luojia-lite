@@ -1,0 +1,64 @@
+{
+ "src": "tier2_replay.json × detail_E_b8_n203g5off.json（回放 56 道升级行）",
+ "now": {
+  "acc_answerable": 86.7,
+  "n_answerable": 150,
+  "refusal": 100.0,
+  "n_refusal": 30,
+  "per_1k": 0.5766,
+  "vs_now_pct": 100
+ },
+ "esc_n": 56,
+ "esc_refusal_n": 4,
+ "esc_t2_cost": 0.08725,
+ "strategies": {
+  "deepseek 回放（对照）": {
+   "acc_answerable": 86.1,
+   "n_answerable": 149,
+   "refusal": 100.0,
+   "n_refusal": 30,
+   "per_1k": 0.5649,
+   "vs_now_pct": 98
+  },
+  "qwen-flash 全替": {
+   "acc_answerable": 82.7,
+   "n_answerable": 143,
+   "refusal": 86.7,
+   "n_refusal": 26,
+   "per_1k": 0.2325,
+   "vs_now_pct": 40
+  },
+  "按原因分派（依据→ds，其余→qf）": {
+   "acc_answerable": 86.1,
+   "n_answerable": 149,
+   "refusal": 86.7,
+   "n_refusal": 26,
+   "per_1k": 0.4513,
+   "vs_now_pct": 78
+  },
+  "置信度→ds，其余→qf": {
+   "acc_answerable": 82.7,
+   "n_answerable": 143,
+   "refusal": 100.0,
+   "n_refusal": 30,
+   "per_1k": 0.3462,
+   "vs_now_pct": 60
+  },
+  "三级（qf 引文合法→qf，否则 ds）": {
+   "acc_answerable": 86.1,
+   "n_answerable": 149,
+   "refusal": 100.0,
+   "n_refusal": 30,
+   "per_1k": 0.5184,
+   "vs_now_pct": 90
+  },
+  "【上界】谁对用谁（不可实现）": {
+   "acc_answerable": 87.3,
+   "n_answerable": 151,
+   "refusal": 100.0,
+   "n_refusal": 30,
+   "per_1k": 0.35,
+   "vs_now_pct": 61
+  }
+ }
+}

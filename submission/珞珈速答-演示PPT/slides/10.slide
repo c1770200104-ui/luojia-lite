@@ -1,0 +1,47 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: '0px', fontFamily: 'Microsoft YaHei, sans-serif' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 186, background: '#1E4FA8', padding: '40px 64px', flexDirection: 'column', justifyContent: 'center', gap: 8 }}>
+    <Text style={{ fontSize: 56, color: '#FFFFFF', fontWeight: 'bold' }}>珞珈速答</Text>
+    <Text style={{ fontSize: 26, color: '#E8EFF8' }}>一个会算账的校园问答助手 · 谢谢观看</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 214, left: 64, width: 1152, height: 260, flexDirection: 'column', gap: 12 }}>
+    <Text style={{ fontSize: 26, color: '#0E3F8C', fontWeight: 'bold' }}>个人贡献边界</Text>
+    <Box style={{ height: 214, width: '100%' }}>
+      <Table
+        style={{ width: '100%', height: '100%' }}
+        defaultTextStyle={{ fontSize: 17, textAlign: 'left', color: '#1A2230' }}
+        defaultCellStyle={{ border: { left: { width: 1, color: '#E5E7EB' }, right: { width: 1, color: '#E5E7EB' }, top: { width: 1, color: '#E5E7EB' }, bottom: { width: 1, color: '#E5E7EB' } } }}
+        cells={[
+          [
+            { text: '部分', textStyle: { bold: true, color: '#FFFFFF', fontSize: 18 }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '谁做的', textStyle: { bold: true, color: '#FFFFFF', fontSize: 18 }, cellStyle: { background: { color: '#1E4FA8' } } },
+          ],
+          ['场景选择、技术路线、指标设计', '本人（与 AI 讨论后确定）'],
+          ['语料抓取、数据合成、训练/评测脚本、前端', 'AI 生成代码，本人逐条审阅并修正'],
+          ['真实训练与实验（RTX 3060 6G）', '本人机器上实跑，AI 指导'],
+          ['踩坑记录与局限分析', '二者共同，问题由实测暴露'],
+        ]}
+      />
+    </Box>
+  </Box>
+  <Box style={{ position: 'absolute', top: 506, left: 64, width: 1152, height: 130, flexDirection: 'column', gap: 12 }}>
+    <Text style={{ fontSize: 26, color: '#0E3F8C', fontWeight: 'bold' }}>交付物</Text>
+    <Box style={{ flexDirection: 'row', gap: 16 }}>
+      <Box style={{ width: 276, height: 74, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: 12, justifyContent: 'center' }}>
+        <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.45 }}>可运行聊天页 + 成本仪表盘</Text>
+      </Box>
+      <Box style={{ width: 276, height: 74, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: 12, justifyContent: 'center' }}>
+        <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.45 }}>技术报告 + 55 条自查记录</Text>
+      </Box>
+      <Box style={{ width: 276, height: 74, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: 12, justifyContent: 'center' }}>
+        <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.45 }}>训练 / 评测脚本与全部原始结果</Text>
+      </Box>
+      <Box style={{ width: 276, height: 74, background: '#E8EFF8', border: '1px solid #1E4FA8', borderRadius: 6, padding: 12, justifyContent: 'center' }}>
+        <Text style={{ fontSize: 17, color: '#0E3F8C', fontWeight: 'bold', lineHeight: 1.45 }}>所有数字可复现<br />所有失败已记账</Text>
+      </Box>
+    </Box>
+  </Box>
+  <Box style={{ position: 'absolute', top: 660, left: 64, width: 1152, flexDirection: 'row', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 15, color: '#4A5568' }}>武汉大学数智马拉松 · 2026.12</Text>
+    <Text style={{ fontSize: 15, color: '#1E4FA8' }}>10</Text>
+  </Box>
+</Slide>

@@ -1,0 +1,57 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: '40px 40px 20px 40px', flexDirection: 'column', fontFamily: 'Microsoft YaHei, sans-serif' }}>
+  <Box style={{ height: 52, flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+    <Text style={{ fontSize: 34, color: '#0E3F8C', fontWeight: 'bold' }}>真实数据：203 题全量对照</Text>
+    <Text style={{ fontSize: 16, color: '#4A5568' }}>06 / batch=8，线上口径</Text>
+  </Box>
+  <Box style={{ height: 1, background: '#D6DCE5', marginBottom: 20 }} />
+  <Box style={{ height: 536, flexDirection: 'column', gap: 16 }}>
+    <Box style={{ height: 306, width: '100%' }}>
+      <Table
+        style={{ width: '100%', height: '100%' }}
+        defaultTextStyle={{ fontSize: 16, textAlign: 'center', color: '#1A2230' }}
+        defaultCellStyle={{ border: { left: { width: 1, color: '#E5E7EB' }, right: { width: 1, color: '#E5E7EB' }, top: { width: 1, color: '#E5E7EB' }, bottom: { width: 1, color: '#E5E7EB' } } }}
+        cells={[
+          [
+            { text: '组', textStyle: { bold: true, color: '#FFFFFF', fontSize: 17 }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '可答准确率', textStyle: { bold: true, color: '#FFFFFF', fontSize: 17 }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '要点召回', textStyle: { bold: true, color: '#FFFFFF', fontSize: 17 }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '拒答(30条)', textStyle: { bold: true, color: '#FFFFFF', fontSize: 17 }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '资料外数字率', textStyle: { bold: true, color: '#FFFFFF', fontSize: 17 }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: 'P50', textStyle: { bold: true, color: '#FFFFFF', fontSize: 17 }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '每千次成本', textStyle: { bold: true, color: '#FFFFFF', fontSize: 17 }, cellStyle: { background: { color: '#1E4FA8' } } },
+          ],
+          ['纯大模型', '93.6%', '94.5%', '30/30', '0.3%', '1856ms', '¥1.5242'],
+          ['本地基座 0.6B', '67.1%', '71.9%', '24/30', '3.4%', '6069ms', '¥0.176'],
+          ['+ LoRA SFT', '78.0%', '81.7%', '26/30', '0.0%', '5390ms', '¥0.1584'],
+          [
+            { text: '完整级联', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#E8EFF8' } } },
+            { text: '86.7%', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#E8EFF8' } } },
+            { text: '88.6%', cellStyle: { background: { color: '#E8EFF8' } } },
+            { text: '30/30', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#E8EFF8' } } },
+            { text: '0.0%', cellStyle: { background: { color: '#E8EFF8' } } },
+            { text: '5355ms', cellStyle: { background: { color: '#E8EFF8' } } },
+            { text: '¥0.5766', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#E8EFF8' } } },
+          ],
+        ]}
+      />
+    </Box>
+    <Box style={{ height: 214, flexDirection: 'column', gap: 10 }}>
+      <Box style={{ height: 46, background: '#F7F9FC', borderLeft: '4px solid #1E4FA8', padding: '0px 16px', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 18, color: '#1A2230' }}>① 后训练把可答准确率 67.1% → 78.0%，资料外数字 3.4% → 0.0%；第一版把拒答打坏，重训才修好。</Text>
+      </Box>
+      <Box style={{ height: 46, background: '#F7F9FC', borderLeft: '4px solid #1E4FA8', padding: '0px 16px', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 18, color: '#1A2230' }}>② 级联把两头补回来：可答 86.7%、拒答 30/30，花的钱是纯 API 的 38%。</Text>
+      </Box>
+      <Box style={{ height: 46, background: '#F7F9FC', borderLeft: '4px solid #1E4FA8', padding: '0px 16px', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 18, color: '#1A2230' }}>③ 升级不是银弹：升级的 67 题对 88%，留下的 136 题对 89%——二级并不更准，它接的全是难题。</Text>
+      </Box>
+      <Box style={{ height: 46, background: '#E8EFF8', borderLeft: '4px solid #D9534F', padding: '0px 16px', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 18, color: '#1A2230' }}>④ 换更大基座量过了、不走：0.6B→1.7B 单模型 +4.7 点，级联只 +1.2 点（噪声内），P50 反涨 39%。</Text>
+      </Box>
+    </Box>
+  </Box>
+  <Box style={{ height: 30, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-end' }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>珞珈速答 · 武汉大学数智马拉松</Text>
+    <Text style={{ fontSize: 14, color: '#1E4FA8' }}>07</Text>
+  </Box>
+</Slide>

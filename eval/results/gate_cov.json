@@ -1,0 +1,91 @@
+{
+ "n": 173,
+ "base_acc": 78.0,
+ "base_per_1k": 0.2662,
+ "med_norm": 4,
+ "med_miss": 4,
+ "base_rate": 0.22,
+ "signal": {
+  "1": {
+   "hit": 162,
+   "tp": 35,
+   "allbad": 38,
+   "precision": 0.216
+  },
+  "2": {
+   "hit": 143,
+   "tp": 33,
+   "allbad": 38,
+   "precision": 0.231
+  },
+  "3": {
+   "hit": 116,
+   "tp": 24,
+   "allbad": 38,
+   "precision": 0.207
+  },
+  "4": {
+   "hit": 88,
+   "tp": 17,
+   "allbad": 38,
+   "precision": 0.193
+  }
+ },
+ "curves": {
+  "omit": {
+   "1": {
+    "escalate_pct": 93.6,
+    "accuracy": 91.9,
+    "per_1k": 1.7334,
+    "fixed": 25,
+    "broke": 1
+   },
+   "2": {
+    "escalate_pct": 82.7,
+    "accuracy": 90.8,
+    "per_1k": 1.5851,
+    "fixed": 23,
+    "broke": 1
+   },
+   "3": {
+    "escalate_pct": 67.1,
+    "accuracy": 88.4,
+    "per_1k": 1.3471,
+    "fixed": 19,
+    "broke": 1
+   },
+   "4": {
+    "escalate_pct": 50.9,
+    "accuracy": 85.5,
+    "per_1k": 1.0851,
+    "fixed": 14,
+    "broke": 1
+   }
+  },
+  "conf": {
+   "-0.25": {
+    "escalate_pct": 4.6,
+    "accuracy": 79.2,
+    "per_1k": 0.3329,
+    "fixed": 2,
+    "broke": 0
+   },
+   "-0.15": {
+    "escalate_pct": 9.2,
+    "accuracy": 79.2,
+    "per_1k": 0.4167,
+    "fixed": 2,
+    "broke": 0
+   },
+   "-0.05": {
+    "escalate_pct": 52.6,
+    "accuracy": 87.9,
+    "per_1k": 1.1043,
+    "fixed": 18,
+    "broke": 1
+   }
+  }
+ },
+ "note": "阈值在同一批 203 题上挑选，存在过拟合；只能用于判断方向，不代表上线收益。",
+ "src": "tmp/gate_coverage.py"
+}

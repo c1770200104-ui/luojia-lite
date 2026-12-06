@@ -1,0 +1,33 @@
+[
+  {
+    "group": "+LoRA SFT",
+    "n": 60,
+    "acc_all": 85.0,
+    "acc_answerable": 83.9,
+    "refusal_acc": 100.0,
+    "num_outside_rate": 0.0,
+    "p50_ms": 948,
+    "p95_ms": 1360,
+    "per_1k_cost": 0.2187,
+    "tokens_per_req": 536,
+    "group_key": "C",
+    "batch": 1,
+    "elapsed_s": 69.7
+  },
+  {
+    "group": "完整级联（本地SFT + 大模型兜底）",
+    "n": 60,
+    "acc_all": 86.7,
+    "acc_answerable": 85.7,
+    "refusal_acc": 100.0,
+    "num_outside_rate": 0.0,
+    "p50_ms": 997,
+    "p95_ms": 1909,
+    "per_1k_cost": 0.3306,
+    "tokens_per_req": 536,
+    "escalate_rate": 6.7,
+    "group_key": "E",
+    "batch": 1,
+    "elapsed_s": 68.6
+  }
+]

@@ -1,0 +1,34 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: '0px', fontFamily: 'Microsoft YaHei, sans-serif' }}>
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 14, background: '#1E4FA8' }} />
+  <Box style={{ position: 'absolute', top: 14, left: 0, width: 1280, height: 318, background: '#F0F5FC' }} />
+  <Box style={{ position: 'absolute', top: 14, left: 64, width: 1152, height: 318, flexDirection: 'column', justifyContent: 'center', gap: 18 }}>
+    <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+      <Box style={{ width: 8, height: 34, background: '#1E4FA8' }} />
+      <Text style={{ fontSize: 24, color: '#1E4FA8', fontWeight: 'bold', letterSpacing: 2 }}>武汉大学数智马拉松 · 后训练与推理优化方向</Text>
+    </Box>
+    <Text style={{ fontSize: 88, color: '#0E3F8C', fontWeight: 'bold', lineHeight: 1.15 }}>珞珈速答</Text>
+    <Text style={{ fontSize: 36, color: '#1A2230', lineHeight: 1.3 }}>一个会算账的校园问答助手</Text>
+    <Text style={{ fontSize: 20, color: '#4A5568', lineHeight: 1.5 }}>A Cost-Aware Campus QA Assistant with a 0.6B Post-Trained Model and Cascade Routing</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 396, left: 64, width: 1152, height: 210, flexDirection: 'column', gap: 20 }}>
+    <Box style={{ flexDirection: 'row', gap: 20 }}>
+      <Box style={{ width: 362, height: 96, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: 16, flexDirection: 'column', justifyContent: 'center', gap: 4 }}>
+        <Text style={{ fontSize: 15, color: '#4A5568' }}>可答准确率</Text>
+        <Text style={{ fontSize: 40, color: '#1E4FA8', fontWeight: 'bold' }}>86.7<span style={{ fontSize: 20 }}>%</span></Text>
+      </Box>
+      <Box style={{ width: 362, height: 96, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: 16, flexDirection: 'column', justifyContent: 'center', gap: 4 }}>
+        <Text style={{ fontSize: 15, color: '#4A5568' }}>每千次成本</Text>
+        <Text style={{ fontSize: 40, color: '#1E4FA8', fontWeight: 'bold' }}>¥0.5766</Text>
+      </Box>
+      <Box style={{ width: 362, height: 96, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: 16, flexDirection: 'column', justifyContent: 'center', gap: 4 }}>
+        <Text style={{ fontSize: 15, color: '#4A5568' }}>相对纯 API 成本</Text>
+        <Text style={{ fontSize: 40, color: '#1E4FA8', fontWeight: 'bold' }}>38<span style={{ fontSize: 20 }}>%</span></Text>
+      </Box>
+    </Box>
+    <Text style={{ fontSize: 22, color: '#1A2230', lineHeight: 1.6 }}>能答的用自己后训练的 0.6B 小模型答，答不了的自动升级到大模型；<br />每条回答下面标注「谁答的、花了多久、花了多少钱」。</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 648, left: 64, width: 1152, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+    <Text style={{ fontSize: 16, color: '#4A5568' }}>203 题全量实测 · batch=8 · 数据来自训练时未见过的文档</Text>
+    <Text style={{ fontSize: 16, color: '#1E4FA8' }}>2026.12</Text>
+  </Box>
+</Slide>

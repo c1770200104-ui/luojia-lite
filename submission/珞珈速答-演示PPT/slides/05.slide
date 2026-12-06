@@ -1,0 +1,66 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: '40px 40px 20px 40px', flexDirection: 'column', fontFamily: 'Microsoft YaHei, sans-serif' }}>
+  <Box style={{ height: 52, flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+    <Text style={{ fontSize: 34, color: '#0E3F8C', fontWeight: 'bold' }}>推理优化：七个开关</Text>
+    <Text style={{ fontSize: 16, color: '#4A5568' }}>04 / 全部已上线</Text>
+  </Box>
+  <Box style={{ height: 1, background: '#D6DCE5', marginBottom: 20 }} />
+  <Box style={{ height: 536, flexDirection: 'column', gap: 18 }}>
+    <Box style={{ height: 420, width: '100%' }}>
+      <Table
+        style={{ width: '100%', height: '100%' }}
+        defaultTextStyle={{ fontSize: 17, textAlign: 'left', color: '#1A2230' }}
+        defaultCellStyle={{ border: { left: { width: 1, color: '#E5E7EB' }, right: { width: 1, color: '#E5E7EB' }, top: { width: 1, color: '#E5E7EB' }, bottom: { width: 1, color: '#E5E7EB' } } }}
+        cells={[
+          [
+            { text: '手段', textStyle: { bold: true, color: '#FFFFFF', fontSize: 18 }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '做法', textStyle: { bold: true, color: '#FFFFFF', fontSize: 18 }, cellStyle: { background: { color: '#1E4FA8' } } },
+            { text: '实测效果', textStyle: { bold: true, color: '#FFFFFF', fontSize: 18 }, cellStyle: { background: { color: '#1E4FA8' } } },
+          ],
+          [
+            { text: '语义缓存', textStyle: { bold: true, color: '#0E3F8C' } },
+            '0.95 阈值 + 实体校验 + TTL + 原子写',
+            '近似重复问题成本归零',
+          ],
+          [
+            { text: '域外前置判断', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#F7F9FC' } } },
+            { text: '余弦 × 覆盖率双阈值，中间留灰区', cellStyle: { background: { color: '#F7F9FC' } } },
+            { text: '只挡真无关问题，不误杀可答题', cellStyle: { background: { color: '#F7F9FC' } } },
+          ],
+          [
+            { text: '置信度路由', textStyle: { bold: true, color: '#0E3F8C' } },
+            'avg_logprob < -0.15 才升级',
+            '只把真难题送大模型',
+          ],
+          [
+            { text: '依据闸门', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#E8EFF8' } } },
+            { text: '答案里的「依据」不是资料原文就升级；纯字符串比对', cellStyle: { background: { color: '#E8EFF8' } } },
+            { text: '可答 79.2% → 86.7%，升级预算只增约一倍', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#E8EFF8' } } },
+          ],
+          [
+            { text: '关闭思考模式', textStyle: { bold: true, color: '#0E3F8C' } },
+            'chat_template 关掉 enable_thinking',
+            'reasoning token 45–65 → 0',
+          ],
+          [
+            { text: '单条 CUDA graph', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#F7F9FC' } } },
+            { text: '一个解码步整段捕获，200 次内核启动 → 1 次', cellStyle: { background: { color: '#F7F9FC' } } },
+            { text: '单步 55.1 → 9ms；单人独问 1.2s', textStyle: { bold: true, color: '#0E3F8C' }, cellStyle: { background: { color: '#F7F9FC' } } },
+          ],
+          [
+            { text: '批处理', textStyle: { bold: true, color: '#0E3F8C' } },
+            '左填充 + 逐序列取 logprob；≥5 人才凑批',
+            '纯本地省 28%，代价是每人多等约 5 倍',
+          ],
+        ]}
+      />
+    </Box>
+    <Box style={{ height: 98, background: '#E8EFF8', borderLeft: '6px solid #1E4FA8', padding: '0px 24px', flexDirection: 'column', justifyContent: 'center', gap: 6 }}>
+      <Text style={{ fontSize: 22, color: '#0E3F8C', fontWeight: 'bold' }}>准确率靠依据闸门，单人等待靠 CUDA graph；批处理只省成本，不省时间。</Text>
+      <Text style={{ fontSize: 17, color: '#1A2230' }}>批量把本地千次成本从 ¥0.2187 降到 ¥0.1584，但 8 人同时到达时每个人都要等整批跑完。</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 30, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-end' }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>珞珈速答 · 武汉大学数智马拉松</Text>
+    <Text style={{ fontSize: 14, color: '#1E4FA8' }}>05</Text>
+  </Box>
+</Slide>

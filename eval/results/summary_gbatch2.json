@@ -1,0 +1,20 @@
+[
+  {
+    "group": "完整级联（本地SFT + 大模型兜底）",
+    "n": 203,
+    "n_failed": 0,
+    "n_valid": 203,
+    "acc_all": 88.7,
+    "acc_answerable": 86.7,
+    "refusal_acc": 100.0,
+    "num_outside_rate": 0.0,
+    "p50_ms": 4119,
+    "p95_ms": 6314,
+    "per_1k_cost": 0.5433,
+    "tokens_per_req": 525,
+    "escalate_rate": 28.1,
+    "group_key": "E",
+    "batch": 8,
+    "elapsed_s": 163.0
+  }
+]

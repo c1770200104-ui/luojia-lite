@@ -1,0 +1,698 @@
+{
+ "n": 60,
+ "curve": [
+  {
+   "threshold": -1.2,
+   "escalate_pct": 0.0,
+   "accuracy": 85.0,
+   "per_1k_cost": 0.3303,
+   "avg_latency_ms": 11175
+  },
+  {
+   "threshold": -1.0,
+   "escalate_pct": 0.0,
+   "accuracy": 85.0,
+   "per_1k_cost": 0.3303,
+   "avg_latency_ms": 11175
+  },
+  {
+   "threshold": -0.8,
+   "escalate_pct": 0.0,
+   "accuracy": 85.0,
+   "per_1k_cost": 0.3303,
+   "avg_latency_ms": 11175
+  },
+  {
+   "threshold": -0.65,
+   "escalate_pct": 0.0,
+   "accuracy": 85.0,
+   "per_1k_cost": 0.3303,
+   "avg_latency_ms": 11175
+  },
+  {
+   "threshold": -0.55,
+   "escalate_pct": 0.0,
+   "accuracy": 85.0,
+   "per_1k_cost": 0.3303,
+   "avg_latency_ms": 11175
+  },
+  {
+   "threshold": -0.45,
+   "escalate_pct": 1.7,
+   "accuracy": 86.7,
+   "per_1k_cost": 0.3469,
+   "avg_latency_ms": 11206
+  },
+  {
+   "threshold": -0.35,
+   "escalate_pct": 1.7,
+   "accuracy": 86.7,
+   "per_1k_cost": 0.3469,
+   "avg_latency_ms": 11206
+  },
+  {
+   "threshold": -0.25,
+   "escalate_pct": 5.0,
+   "accuracy": 86.7,
+   "per_1k_cost": 0.3908,
+   "avg_latency_ms": 11391
+  },
+  {
+   "threshold": -0.15,
+   "escalate_pct": 28.3,
+   "accuracy": 90.0,
+   "per_1k_cost": 0.7563,
+   "avg_latency_ms": 12618
+  },
+  {
+   "threshold": -0.05,
+   "escalate_pct": 86.7,
+   "accuracy": 93.3,
+   "per_1k_cost": 1.6704,
+   "avg_latency_ms": 15407
+  },
+  {
+   "threshold": 0.0,
+   "escalate_pct": 100.0,
+   "accuracy": 93.3,
+   "per_1k_cost": 1.8565,
+   "avg_latency_ms": 15972
+  }
+ ],
+ "all_small": {
+  "threshold": null,
+  "escalate_pct": 0.0,
+  "accuracy": 85.0,
+  "per_1k_cost": 0.3303,
+  "avg_latency_ms": 11175
+ },
+ "all_big": {
+  "threshold": null,
+  "escalate_pct": 100.0,
+  "accuracy": 93.3,
+  "per_1k_cost": 1.5261,
+  "avg_latency_ms": 4797
+ },
+ "points": [
+  {
+   "q": "学长，我在写毕业论文，想问下如果图里有分图（比如a、b那种），分图号和图标题具体该怎么排版？",
+   "logp": -0.0728,
+   "ok_small": false,
+   "cost_small": 0.00024322222222222223,
+   "lat_ms_small": 8756,
+   "ok_big": true,
+   "cost_big": 0.0019560000000000003,
+   "lat_ms_big": 6638
+  },
+  {
+   "q": "学校有没有健身房年卡",
+   "logp": -0.5489,
+   "ok_small": false,
+   "cost_small": 0.00024322222222222223,
+   "lat_ms_small": 8756,
+   "ok_big": true,
+   "cost_big": 0.0009939999999999999,
+   "lat_ms_big": 1914
+  },
+  {
+   "q": "学长，请教一下，那个缩写DB/MT在咱们图书馆分类里具体是指啥介质上的数据库呀？",
+   "logp": -0.3235,
+   "ok_small": true,
+   "cost_small": 0.00024322222222222223,
+   "lat_ms_small": 8756,
+   "ok_big": true,
+   "cost_big": 0.001204,
+   "lat_ms_big": 7889
+  },
+  {
+   "q": "老师，论文里的物理量符号和计量单位符号，在字体格式上有什么具体区别吗？",
+   "logp": -0.2334,
+   "ok_small": true,
+   "cost_small": 0.00024322222222222223,
+   "lat_ms_small": 8756,
+   "ok_big": true,
+   "cost_big": 0.001612,
+   "lat_ms_big": 9757
+  },
+  {
+   "q": "引用专利的时候，除了专利名称和国别，还必须写上什么号码？",
+   "logp": -0.0805,
+   "ok_small": true,
+   "cost_small": 0.00024322222222222223,
+   "lat_ms_small": 8756,
+   "ok_big": true,
+   "cost_big": 0.001634,
+   "lat_ms_big": 7492
+  },
+  {
+   "q": "我想参加学科竞赛，具体该怎么操作？",
+   "logp": -0.1699,
+   "ok_small": false,
+   "cost_small": 0.00024322222222222223,
+   "lat_ms_small": 8756,
+   "ok_big": true,
+   "cost_big": 0.0016,
+   "lat_ms_big": 10896
+  },
+  {
+   "q": "那个学术声明里的“郑重声明”这四个字，排版要求是什么字体和字号？",
+   "logp": -0.0836,
+   "ok_small": true,
+   "cost_small": 0.00024322222222222223,
+   "lat_ms_small": 8756,
+   "ok_big": true,
+   "cost_big": 0.001746,
+   "lat_ms_big": 4842
+  },
+  {
+   "q": "师兄，我开题报告没通过，接来咋办？",
+   "logp": -0.0303,
+   "ok_small": true,
+   "cost_small": 0.00024322222222222223,
+   "lat_ms_small": 8756,
+   "ok_big": true,
+   "cost_big": 0.00119,
+   "lat_ms_big": 2165
+  },
+  {
+   "q": "我想问问，论文题目在实践性方面具体要体现什么？",
+   "logp": -0.0554,
+   "ok_small": true,
+   "cost_small": 0.0003115288888888889,
+   "lat_ms_small": 11215,
+   "ok_big": true,
+   "cost_big": 0.00156,
+   "lat_ms_big": 4209
+  },
+  {
+   "q": "学长，我在写论文时遇到一个相关系数是0.26，按照学校教务考试的要求，这个数的小数点前面那个0到底要不要写啊？",
+   "logp": -0.0824,
+   "ok_small": true,
+   "cost_small": 0.0003115288888888889,
+   "lat_ms_small": 11215,
+   "ok_big": true,
+   "cost_big": 0.0019320000000000001,
+   "lat_ms_big": 5086
+  },
+  {
+   "q": "现在用的这个本科生毕业论文工作管理办法，是最新修订过的版本吗？",
+   "logp": -0.2337,
+   "ok_small": true,
+   "cost_small": 0.0003115288888888889,
+   "lat_ms_small": 11215,
+   "ok_big": true,
+   "cost_big": 0.001304,
+   "lat_ms_big": 3863
+  },
+  {
+   "q": "学长，写毕业论文时参考文献的著录格式得按哪个国家标准来？",
+   "logp": -0.0615,
+   "ok_small": true,
+   "cost_small": 0.0003115288888888889,
+   "lat_ms_small": 11215,
+   "ok_big": true,
+   "cost_big": 0.001906,
+   "lat_ms_big": 6433
+  },
+  {
+   "q": "老师，写论文时如果算出来的相关系数是0.26，小数点前面的0到底要不要写？",
+   "logp": -0.0975,
+   "ok_small": true,
+   "cost_small": 0.0003115288888888889,
+   "lat_ms_small": 11215,
+   "ok_big": true,
+   "cost_big": 0.00129,
+   "lat_ms_big": 2525
+  },
+  {
+   "q": "论文主体在写作结构上要注意哪些点？",
+   "logp": -0.0583,
+   "ok_small": true,
+   "cost_small": 0.0003115288888888889,
+   "lat_ms_small": 11215,
+   "ok_big": true,
+   "cost_big": 0.001424,
+   "lat_ms_big": 4576
+  },
+  {
+   "q": "引言部分在写作风格上有什么特别要求？能不能直接抄摘要？",
+   "logp": -0.1116,
+   "ok_small": true,
+   "cost_small": 0.0003115288888888889,
+   "lat_ms_small": 11215,
+   "ok_big": true,
+   "cost_big": 0.001634,
+   "lat_ms_big": 3558
+  },
+  {
+   "q": "我在写参考文献，如果引用的是学位论文，格式里那个文献类型标识符应该用哪个字母？",
+   "logp": -0.1509,
+   "ok_small": true,
+   "cost_small": 0.0003115288888888889,
+   "lat_ms_small": 11215,
+   "ok_big": false,
+   "cost_big": 0.001594,
+   "lat_ms_big": 3087
+  },
+  {
+   "q": "请问成果目录里具体要列哪些东西？",
+   "logp": -0.2414,
+   "ok_small": true,
+   "cost_small": 0.00042666666666666667,
+   "lat_ms_small": 15360,
+   "ok_big": true,
+   "cost_big": 0.001616,
+   "lat_ms_big": 2559
+  },
+  {
+   "q": "校外导师那边没人管吗？学院会派人盯着吗？",
+   "logp": -0.1026,
+   "ok_small": true,
+   "cost_small": 0.00042666666666666667,
+   "lat_ms_small": 15360,
+   "ok_big": true,
+   "cost_big": 0.001366,
+   "lat_ms_big": 3186
+  },
+  {
+   "q": "校外毕业论文的答辩资格审定和具体程序，是参照哪几条规定执行的？",
+   "logp": -0.0427,
+   "ok_small": true,
+   "cost_small": 0.00042666666666666667,
+   "lat_ms_small": 15360,
+   "ok_big": true,
+   "cost_big": 0.00174,
+   "lat_ms_big": 8759
+  },
+  {
+   "q": "我是大四学生，想问问我们学院在毕业论文这块具体要负责哪些事？",
+   "logp": -0.2468,
+   "ok_small": false,
+   "cost_small": 0.00042666666666666667,
+   "lat_ms_small": 15360,
+   "ok_big": false,
+   "cost_big": 0.002308,
+   "lat_ms_big": 7909
+  },
+  {
+   "q": "答辩结束后，答辩小组要把哪两份具体的表格或票据报给学院（系）存档？",
+   "logp": -0.0454,
+   "ok_small": true,
+   "cost_small": 0.00042666666666666667,
+   "lat_ms_small": 15360,
+   "ok_big": true,
+   "cost_big": 0.001338,
+   "lat_ms_big": 2769
+  },
+  {
+   "q": "写中文摘要的时候，字数大概控制在多少比较合适？",
+   "logp": -0.0872,
+   "ok_small": true,
+   "cost_small": 0.00042666666666666667,
+   "lat_ms_small": 15360,
+   "ok_big": true,
+   "cost_big": 0.001662,
+   "lat_ms_big": 2538
+  },
+  {
+   "q": "师兄，我开题报告没通过，接下来咋办？",
+   "logp": -0.0306,
+   "ok_small": true,
+   "cost_small": 0.00042666666666666667,
+   "lat_ms_small": 15360,
+   "ok_big": true,
+   "cost_big": 0.001188,
+   "lat_ms_big": 2367
+  },
+  {
+   "q": "四六级多少分算优秀",
+   "logp": -0.2371,
+   "ok_small": true,
+   "cost_small": 0.00042666666666666667,
+   "lat_ms_small": 15360,
+   "ok_big": true,
+   "cost_big": 0.001096,
+   "lat_ms_big": 1617
+  },
+  {
+   "q": "学长，我在写论文正文时，如果同时引用了第1、2、6到9篇文献，这个引文编号具体该怎么排版？",
+   "logp": -0.0691,
+   "ok_small": true,
+   "cost_small": 0.0003701111111111111,
+   "lat_ms_small": 13324,
+   "ok_big": true,
+   "cost_big": 0.00202,
+   "lat_ms_big": 8465
+  },
+  {
+   "q": "学长，我想问下，如果我的毕业论文评阅没通过，接下来该咋办？",
+   "logp": -0.179,
+   "ok_small": false,
+   "cost_small": 0.0003701111111111111,
+   "lat_ms_small": 13324,
+   "ok_big": false,
+   "cost_big": 0.001166,
+   "lat_ms_big": 7261
+  },
+  {
+   "q": "我是大四学生，毕业论文是在校外单位完成的，请问答辩前我需要走什么流程？",
+   "logp": -0.1547,
+   "ok_small": true,
+   "cost_small": 0.0003701111111111111,
+   "lat_ms_small": 13324,
+   "ok_big": true,
+   "cost_big": 0.0018160000000000001,
+   "lat_ms_big": 5870
+  },
+  {
+   "q": "老师，咱们毕业论文题目除了自己定，还能跟外面的单位一起搞吗？",
+   "logp": -0.1428,
+   "ok_small": false,
+   "cost_small": 0.0003701111111111111,
+   "lat_ms_small": 13324,
+   "ok_big": true,
+   "cost_big": 0.001948,
+   "lat_ms_big": 4267
+  },
+  {
+   "q": "这个毕业论文条例要是有人问具体条款怎么解释，应该找哪个部门？",
+   "logp": -0.048,
+   "ok_small": true,
+   "cost_small": 0.0003701111111111111,
+   "lat_ms_small": 13324,
+   "ok_big": true,
+   "cost_big": 0.00125,
+   "lat_ms_big": 3624
+  },
+  {
+   "q": "学长，我想问下，如果我在毕业当年申请了延长学习时间，还能参加毕业论文答辩吗？",
+   "logp": -0.0589,
+   "ok_small": true,
+   "cost_small": 0.0003701111111111111,
+   "lat_ms_small": 13324,
+   "ok_big": true,
+   "cost_big": 0.00126,
+   "lat_ms_big": 1326
+  },
+  {
+   "q": "学长，我写毕业论文的时候，正文里的章节标题和层级编号具体该怎么弄？",
+   "logp": -0.1054,
+   "ok_small": true,
+   "cost_small": 0.0003701111111111111,
+   "lat_ms_small": 13324,
+   "ok_big": true,
+   "cost_big": 0.001912,
+   "lat_ms_big": 4915
+  },
+  {
+   "q": "我在写综述的时候，如果正文里要同时引用好几篇文献，序号之间怎么分隔？",
+   "logp": -0.0969,
+   "ok_small": true,
+   "cost_small": 0.0003701111111111111,
+   "lat_ms_small": 13324,
+   "ok_big": true,
+   "cost_big": 0.001762,
+   "lat_ms_big": 5450
+  },
+  {
+   "q": "我是涉外专业的，答辩的时候能不能全程用英语跟老师交流？",
+   "logp": -0.0567,
+   "ok_small": true,
+   "cost_small": 0.00028858222222222224,
+   "lat_ms_small": 10389,
+   "ok_big": true,
+   "cost_big": 0.0015500000000000002,
+   "lat_ms_big": 6197
+  },
+  {
+   "q": "咱们学校本科生毕业论文答辩一般安排几月份呀？",
+   "logp": -0.0604,
+   "ok_small": true,
+   "cost_small": 0.00028858222222222224,
+   "lat_ms_small": 10389,
+   "ok_big": true,
+   "cost_big": 0.00104,
+   "lat_ms_big": 5108
+  },
+  {
+   "q": "请问一下，老师，写电子文献参考文献的时候，那联机网上数据库的标识代码是啥来着？",
+   "logp": -0.0824,
+   "ok_small": true,
+   "cost_small": 0.00028858222222222224,
+   "lat_ms_small": 10389,
+   "ok_big": true,
+   "cost_big": 0.001656,
+   "lat_ms_big": 4228
+  },
+  {
+   "q": "学长，写论文的时候，本科期间发的跟学位论文相关的论文或者专利，是必须列在成果目录里吗？",
+   "logp": -0.0369,
+   "ok_small": true,
+   "cost_small": 0.00028858222222222224,
+   "lat_ms_small": 10389,
+   "ok_big": true,
+   "cost_big": 0.001692,
+   "lat_ms_big": 7263
+  },
+  {
+   "q": "写毕业论文引言的时候，除了背景目的意义，还得包含哪些具体内容？",
+   "logp": -0.1235,
+   "ok_small": true,
+   "cost_small": 0.00028858222222222224,
+   "lat_ms_small": 10389,
+   "ok_big": true,
+   "cost_big": 0.001918,
+   "lat_ms_big": 5310
+  },
+  {
+   "q": "请问一下，写毕业论文引言时候，除了背景目的意义，还得包含哪些具体内容？",
+   "logp": -0.1277,
+   "ok_small": true,
+   "cost_small": 0.00028858222222222224,
+   "lat_ms_small": 10389,
+   "ok_big": true,
+   "cost_big": 0.00158,
+   "lat_ms_big": 2718
+  },
+  {
+   "q": "我想查一下今年有哪些学科竞赛立项了，或者看看比赛成绩公示，该去哪个网站的哪个栏目找？",
+   "logp": -0.1243,
+   "ok_small": true,
+   "cost_small": 0.00028858222222222224,
+   "lat_ms_small": 10389,
+   "ok_big": true,
+   "cost_big": 0.001382,
+   "lat_ms_big": 4008
+  },
+  {
+   "q": "学长，请问毕业论文的单项成绩和总成绩最后是按什么标准来记分的呀？",
+   "logp": -0.052,
+   "ok_small": true,
+   "cost_small": 0.00028858222222222224,
+   "lat_ms_small": 10389,
+   "ok_big": true,
+   "cost_big": 0.001392,
+   "lat_ms_big": 1731
+  },
+  {
+   "q": "老师，我在附录里列公式的时候，序号格式跟正文不一样吗？具体是啥格式？",
+   "logp": -0.2381,
+   "ok_small": false,
+   "cost_small": 0.00027497333333333335,
+   "lat_ms_small": 9899,
+   "ok_big": true,
+   "cost_big": 0.00189,
+   "lat_ms_big": 6042
+  },
+  {
+   "q": "我是学历史的，想问下毕业论文最少得写多少字？",
+   "logp": -0.1799,
+   "ok_small": false,
+   "cost_small": 0.00027497333333333335,
+   "lat_ms_small": 9899,
+   "ok_big": false,
+   "cost_big": 0.001538,
+   "lat_ms_big": 3168
+  },
+  {
+   "q": "我是大三学生，想自己定个毕业论文题目，具体要走什么流程才能通过？",
+   "logp": -0.1603,
+   "ok_small": true,
+   "cost_small": 0.00027497333333333335,
+   "lat_ms_small": 9899,
+   "ok_big": true,
+   "cost_big": 0.001464,
+   "lat_ms_big": 3105
+  },
+  {
+   "q": "请问毕业论文工作结束后，是谁负责把这些文档归类整理存档的？",
+   "logp": -0.0518,
+   "ok_small": true,
+   "cost_small": 0.00027497333333333335,
+   "lat_ms_small": 9899,
+   "ok_big": true,
+   "cost_big": 0.001406,
+   "lat_ms_big": 3174
+  },
+  {
+   "q": "请问一下，如果答辩委员会要分成几个小组，每个小最少得几个人？还要设几个组长？",
+   "logp": -0.0524,
+   "ok_small": true,
+   "cost_small": 0.00027497333333333335,
+   "lat_ms_small": 9899,
+   "ok_big": true,
+   "cost_big": 0.001398,
+   "lat_ms_big": 2437
+  },
+  {
+   "q": "请问一下，师兄，写论文的时候，如果我想表达‘下午3点0分’这个时刻，能不能直接写成‘3h10min’呀？",
+   "logp": -0.1301,
+   "ok_small": true,
+   "cost_small": 0.00027497333333333335,
+   "lat_ms_small": 9899,
+   "ok_big": true,
+   "cost_big": 0.0015119999999999999,
+   "lat_ms_big": 11137
+  },
+  {
+   "q": "武大附近有什么好吃的",
+   "logp": -0.0661,
+   "ok_small": true,
+   "cost_small": 0.00027497333333333335,
+   "lat_ms_small": 9899,
+   "ok_big": true,
+   "cost_big": 0.00122,
+   "lat_ms_big": 2178
+  },
+  {
+   "q": "老师，如果我的毕业论文指导老师不履行职责或者有违规行为，学院会怎么处理他？",
+   "logp": -0.0912,
+   "ok_small": true,
+   "cost_small": 0.00027497333333333335,
+   "lat_ms_small": 9899,
+   "ok_big": true,
+   "cost_big": 0.0017599999999999998,
+   "lat_ms_big": 10993
+  },
+  {
+   "q": "统计表在格式上有什么统一要求吗？",
+   "logp": -0.0451,
+   "ok_small": true,
+   "cost_small": 0.00026352888888888894,
+   "lat_ms_small": 9487,
+   "ok_big": true,
+   "cost_big": 0.001068,
+   "lat_ms_big": 1495
+  },
+  {
+   "q": "如果我在图里用了分图，比如(a)和(b)，这些分图号应该放在哪里？",
+   "logp": -0.0668,
+   "ok_small": true,
+   "cost_small": 0.00026352888888888894,
+   "lat_ms_small": 9487,
+   "ok_big": true,
+   "cost_big": 0.001408,
+   "lat_ms_big": 9616
+  },
+  {
+   "q": "校外做毕设的同学，默认情况下答辩地点是在学校还是校外？",
+   "logp": -0.1384,
+   "ok_small": true,
+   "cost_small": 0.00026352888888888894,
+   "lat_ms_small": 9487,
+   "ok_big": true,
+   "cost_big": 0.001248,
+   "lat_ms_big": 2987
+  },
+  {
+   "q": "老师，如果某个科技名词没有国家标准，我们在写论文时该用啥术语？",
+   "logp": -0.0434,
+   "ok_small": true,
+   "cost_small": 0.00026352888888888894,
+   "lat_ms_small": 9487,
+   "ok_big": true,
+   "cost_big": 0.001696,
+   "lat_ms_big": 5428
+  },
+  {
+   "q": "学长，我毕业答辩完了，那些实验原始数据和设计手稿能自己留着做纪念吗？",
+   "logp": -0.3049,
+   "ok_small": true,
+   "cost_small": 0.00026352888888888894,
+   "lat_ms_small": 9487,
+   "ok_big": true,
+   "cost_big": 0.0014320000000000001,
+   "lat_ms_big": 3187
+  },
+  {
+   "q": "我查了一下，电子文献的引用里，日期部分是不是必须得把发表和引用日期都写上？",
+   "logp": -0.2073,
+   "ok_small": true,
+   "cost_small": 0.00026352888888888894,
+   "lat_ms_small": 9487,
+   "ok_big": true,
+   "cost_big": 0.0016099999999999999,
+   "lat_ms_big": 5290
+  },
+  {
+   "q": "老师，我在理文献格式，那个磁盘软件对应的文献类型标识符是啥来着？",
+   "logp": -0.1454,
+   "ok_small": true,
+   "cost_small": 0.00026352888888888894,
+   "lat_ms_small": 9487,
+   "ok_big": true,
+   "cost_big": 0.001306,
+   "lat_ms_big": 2740
+  },
+  {
+   "q": "如果公式太长了需要换行，等号或者加减乘除这些符号应该放在新行的什么位置？",
+   "logp": -0.0561,
+   "ok_small": true,
+   "cost_small": 0.00026352888888888894,
+   "lat_ms_small": 9487,
+   "ok_big": true,
+   "cost_big": 0.00147,
+   "lat_ms_big": 3363
+  },
+  {
+   "q": "咱们本科生写毕业论文，主要是为了考核啥能力呀？",
+   "logp": -0.062,
+   "ok_small": true,
+   "cost_small": 0.0005977222222222223,
+   "lat_ms_small": 10759,
+   "ok_big": true,
+   "cost_big": 0.001454,
+   "lat_ms_big": 8740
+  },
+  {
+   "q": "确定要参加某个竞赛后，我具体需要做哪几件事？",
+   "logp": -0.1529,
+   "ok_small": false,
+   "cost_small": 0.0005977222222222223,
+   "lat_ms_small": 10759,
+   "ok_big": true,
+   "cost_big": 0.001316,
+   "lat_ms_big": 3197
+  },
+  {
+   "q": "如果第一轮自由选题没抢到题目，学院会怎么处理？",
+   "logp": -0.0508,
+   "ok_small": true,
+   "cost_small": 0.0005977222222222223,
+   "lat_ms_small": 10759,
+   "ok_big": true,
+   "cost_big": 0.001748,
+   "lat_ms_big": 2775
+  },
+  {
+   "q": "明天会下雨吗",
+   "logp": -0.0516,
+   "ok_small": true,
+   "cost_small": 0.0005977222222222223,
+   "lat_ms_small": 10759,
+   "ok_big": true,
+   "cost_big": 0.001386,
+   "lat_ms_big": 2402
+  }
+ ]
+}

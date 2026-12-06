@@ -1,0 +1,99 @@
+{
+ "prompt": {
+  "src": "detail_C_b8_fullenum.json（LUOJIA_SYSTEM_EXTRA 指向 tmp/prompt_enumerate.txt）",
+  "base_acc": 78.0,
+  "new_acc": 75.7,
+  "fixed": 5,
+  "broke": 10,
+  "net": -5,
+  "half_n": 16,
+  "half_fixed": 3
+ },
+ "sentence": {
+  "src": "本文件（179 块 → 455 句）",
+  "blocks": 179,
+  "sents": 455,
+  "block_full": 161,
+  "block_rate": 93.3,
+  "sent_full": 134,
+  "sent_rate": 78.7,
+  "net": -27
+ },
+ "gate7": {
+  "fire": 50,
+  "tp": 7,
+  "fp": 43,
+  "th": 1,
+  "fp_pct": 86.0
+ },
+ "weights": {
+  "src": "本文件（同一份 179 块语料，同一批 173 题）",
+  "grid": [
+   {
+    "name": "0.35/0.65（现役）",
+    "top3": 160
+   },
+   {
+    "name": "0.50/0.50",
+    "top3": 160
+   },
+   {
+    "name": "0.65/0.35",
+    "top3": 159
+   },
+   {
+    "name": "0.20/0.80",
+    "top3": 158
+   },
+   {
+    "name": "0.80/0.20",
+    "top3": 162
+   },
+   {
+    "name": "纯 cover",
+    "top3": 158
+   },
+   {
+    "name": "纯 cos",
+    "top3": 157
+   }
+  ],
+  "n": 173
+ },
+ "signals": {
+  "src": "本文件（未升级可答题 120 道，其中错 15 道）",
+  "base_rate": 12.5,
+  "detail": {
+   "q→答": {
+    "precision": 20.0,
+    "th": 0.1,
+    "fire": 10,
+    "tp": 2
+   },
+   "q→依据": {
+    "precision": 18.8,
+    "th": 0.15,
+    "fire": 48,
+    "tp": 9
+   },
+   "q→上下文": {
+    "precision": 12.9,
+    "th": 0.55,
+    "fire": 116,
+    "tp": 15
+   }
+  }
+ },
+ "taxonomy": {
+  "R": 10,
+  "W": 6,
+  "P": 7,
+  "F": 0
+ },
+ "escalation_fixes_half": {
+  "src": "detail_C_b8_n203.json × detail_E_b8_n203v4gate.json",
+  "half_in_local": 16,
+  "half_fixed_by_escalation": 8,
+  "half_left_in_E": 8
+ }
+}

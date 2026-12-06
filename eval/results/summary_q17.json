@@ -1,0 +1,19 @@
+[
+  {
+    "group": "本地基座 Qwen3-0.6B",
+    "n": 203,
+    "n_failed": 0,
+    "n_valid": 203,
+    "acc_all": 71.4,
+    "acc_answerable": 68.2,
+    "refusal_acc": 90.0,
+    "num_outside_rate": 3.1,
+    "p50_ms": 7206,
+    "p95_ms": 10823,
+    "per_1k_cost": 0.215,
+    "tokens_per_req": 539,
+    "group_key": "B",
+    "batch": 8,
+    "elapsed_s": 211.2
+  }
+]

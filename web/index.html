@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>珞珈速答 · 会算账的校园问答</title>
+<style>
+  :root{
+    --bg:#f4f6f5; --card:#ffffff; --ink:#16211c; --sub:#6b7a72;
+    --line:#e3e8e5; --accent:#0d6b4f; --accent-soft:#e8f3ee;
+    --warn:#b4761f; --warn-soft:#fdf3e2;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:0 16px 120px}
+  header{position:sticky;top:0;z-index:9;background:rgba(244,246,245,.92);
+    backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+  .bar{max-width:760px;margin:0 auto;padding:14px 16px;display:flex;align-items:center;gap:10px}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);flex:0 0 auto;
+    box-shadow:0 0 0 4px var(--accent-soft)}
+  h1{font-size:16px;margin:0;font-weight:650;letter-spacing:.2px}
+  .sub{font-size:12px;color:var(--sub);margin-top:2px}
+  .nav{margin-left:auto;display:flex;gap:8px}
+  .nav a{font-size:12px;color:var(--sub);text-decoration:none;border:1px solid var(--line);
+    padding:6px 10px;border-radius:999px;background:var(--card)}
+  .nav a:hover{color:var(--accent);border-color:#c9dcd4}
+  .hero{padding:22px 2px 6px}
+  .hero h2{font-size:20px;margin:0 0 6px;line-height:1.35;font-weight:680}
+  .hero p{margin:0;font-size:13px;color:var(--sub);line-height:1.7}
+  .chips{display:flex;gap:8px;overflow-x:auto;padding:14px 0 4px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;font-size:13px;padding:9px 14px;border-radius:999px;background:var(--card);
+    border:1px solid var(--line);color:#33443c;cursor:pointer;white-space:nowrap}
+  .chip:hover{border-color:#bcd6cb;color:var(--accent)}
+  .msg{display:flex;margin:14px 0}
+  .msg .b{max-width:100%;border-radius:14px;padding:12px 14px;font-size:14px;line-height:1.72;
+    white-space:pre-wrap;word-break:break-word}
+  .msg.user{justify-content:flex-end}
+  .msg.user .b{background:var(--accent);color:#fff;border-bottom-right-radius:5px;max-width:86%}
+  .msg.bot .b{background:var(--card);border:1px solid var(--line);border-bottom-left-radius:5px}
+  .strip{margin-top:10px;padding-top:9px;border-top:1px dashed var(--line);
+    font-size:11.5px;color:var(--sub);display:flex;flex-wrap:wrap;gap:6px 12px;cursor:pointer}
+  .strip b{font-weight:600;color:#3e534a}
+  .tag{display:inline-flex;align-items:center;gap:4px;padding:2px 7px;border-radius:6px;
+    background:var(--accent-soft);color:var(--accent);font-size:11px;font-weight:600}
+  .tag.up{background:var(--warn-soft);color:var(--warn)}
+  .refs{margin-top:9px;padding-top:9px;border-top:1px solid var(--line);display:none}
+  .refs.open{display:block}
+  .ref{font-size:12px;color:#516a5f;line-height:1.6;margin-bottom:7px}
+  .ref i{display:block;font-style:normal;color:var(--sub);font-size:11px;margin-top:2px}
+  .composer{position:fixed;left:0;right:0;bottom:0;background:rgba(244,246,245,.96);
+    backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+  .inner{max-width:760px;margin:0 auto;display:flex;gap:8px;align-items:flex-end}
+  textarea{flex:1;resize:none;border:1px solid var(--line);border-radius:12px;padding:11px 13px;
+    font-size:16px;line-height:1.5;font-family:inherit;background:var(--card);color:var(--ink);
+    max-height:120px;outline:none}
+  textarea:focus{border-color:#b6d2c6;box-shadow:0 0 0 3px var(--accent-soft)}
+  button.send{border:0;background:var(--accent);color:#fff;font-size:14px;font-weight:600;
+    padding:12px 18px;border-radius:12px;cursor:pointer}
+  button.send:disabled{opacity:.5;cursor:not-allowed}
+  .err{background:#fdeceb;border:1px solid #f6cdc9;color:#a1342a}
+  .typing{color:var(--sub);font-size:13px}
+  footer{max-width:760px;margin:18px auto 0;padding:0 16px;font-size:11.5px;color:#93a29a;line-height:1.8}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <span class="dot"></span>
+    <div>
+      <h1>珞珈速答</h1>
+      <div class="sub">Qwen3-0.6B LoRA · 级联兜底</div>
+    </div>
+    <div class="nav"><a href="/dashboard">仪表盘</a></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <h2>能答的用自己训的小模型答，答不了的自动升级。<br/>每条回答下面写着它花了多少钱。</h2>
+    <p>资料范围：武汉大学本科生院公开规章（选课、退课、重修、缓考、辅修、学籍、实习、大创等）。资料外的提问会明确拒答，不会编。</p>
+    <div class="chips" id="chips"></div>
+  </div>
+  <div id="list"></div>
+</div>
+
+<div class="composer">
+  <div class="inner">
+    <textarea id="q" rows="1" placeholder="问点什么，比如：考试不及格怎么办？"></textarea>
+    <button class="send" id="send">发送</button>
+  </div>
+</div>
+
+<footer>回答仅依据校内公开规章，涉及个人学籍的最终解释权在本科生院。快捷键：Enter 发送 / Shift+Enter 换行。</footer>
+
+<script>
+const CHIPS = ["考试不及格怎么办", "中期退课什么时候能办", "想辅修需要什么条件", "分散实习要走什么流程", "大创项目结题要求", "保研需要满足什么条件"];
+const list = document.getElementById('list');
+const qEl = document.getElementById('q');
+const sendBtn = document.getElementById('send');
+
+CHIPS.forEach(t=>{
+  const b = document.createElement('button');
+  b.className='chip'; b.textContent=t;
+  b.onclick=()=>{ qEl.value=t; ask(); };
+  document.getElementById('chips').appendChild(b);
+});
+
+function el(tag, cls, text){ const e=document.createElement(tag); if(cls) e.className=cls; if(text!=null) e.textContent=text; return e; }
+
+function addUser(text){
+  const m = el('div','msg user'); const b = el('div','b',text); m.appendChild(b); list.appendChild(m);
+  m.scrollIntoView({behavior:'smooth', block:'end'});
+}
+
+function addBot(pending){
+  const m = el('div','msg bot'); const b = el('div','b');
+  b.textContent = pending ? '检索校内规章中…' : '';
+  if(pending) b.classList.add('typing');
+  m.appendChild(b); list.appendChild(m);
+  m.scrollIntoView({behavior:'smooth', block:'end'});
+  return {m,b};
+}
+
+function fmtCost(c){ return '¥' + (c<0.0001 ? c.toExponential(1) : c.toFixed(5)); }
+
+function render(t,b,r){
+  b.classList.remove('typing');
+  b.textContent = r.answer || r.error || '（无内容）';
+  if(r.error){ b.classList.add('err'); return; }
+
+  const strip = el('div','strip');
+  const tier = r.tier==='tier1' ? '一级作答' : r.tier==='tier2' ? '升级作答' : '缓存命中';
+  const tag = el('span','tag'+(r.escalated?' up':''), tier);
+  strip.appendChild(tag);
+  strip.appendChild(el('span',null,'模型 '));
+  strip.lastChild.innerHTML = '模型 <b>'+(r.model||'-')+'</b>';
+  strip.appendChild(el('span',null,'耗时 '));
+  strip.lastChild.innerHTML = '耗时 <b>'+r.latency_ms+'ms</b>';
+  strip.appendChild(el('span',null,'成本 '));
+  strip.lastChild.innerHTML = '成本 <b>'+fmtCost(r.cost||0)+'</b>';
+  if(r.avg_logprob!=null){
+    strip.appendChild(el('span',null,'置信 '));
+    strip.lastChild.innerHTML = '置信 <b>'+Number(r.avg_logprob).toFixed(2)+'</b>';
+  }
+  b.appendChild(strip);
+
+  const refsBox = el('div','refs');
+  const refs = r.refs || [];
+  if(refs.length){
+    const h = el('div','ref','命中资料（点击展开）');
+    h.style.cursor='pointer'; h.style.fontWeight='600';
+    h.onclick=()=>refsBox.classList.toggle('open');
+    strip.after(refsBox);
+    refsBox.before(h);
+    refs.forEach(x=>{
+      const d = el('div','ref', x.text ? x.text.slice(0,120)+(x.text.length>120?'…':'') : '');
+      const s = el('i',null,(x.title||'') + ' · ' + (x.source||''));
+      d.appendChild(s); refsBox.appendChild(d);
+    });
+  }
+  strip.onclick = ()=>refsBox.classList.toggle('open');
+}
+
+async function ask(){
+  const q = qEl.value.trim();
+  if(!q) return;
+  qEl.value=''; qEl.style.height='auto';
+  addUser(q);
+  const {m,b} = addBot(true);
+  sendBtn.disabled = true;
+  try{
+    const res = await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q})});
+    const data = await res.json();
+    render(null,b,data);
+  }catch(e){
+    b.classList.remove('typing');
+    b.textContent = '网络异常：'+e.message; b.classList.add('err');
+  }finally{
+    sendBtn.disabled=false;
+    m.scrollIntoView({behavior:'smooth', block:'end'});
+  }
+}
+
+sendBtn.onclick = ask;
+qEl.addEventListener('keydown', e=>{
+  if(e.key==='Enter' && !e.shiftKey){ e.preventDefault(); ask(); }
+});
+qEl.addEventListener('input', ()=>{ qEl.style.height='auto'; qEl.style.height=Math.min(120,qEl.scrollHeight)+'px'; });
+</script>
+</body>
+</html>

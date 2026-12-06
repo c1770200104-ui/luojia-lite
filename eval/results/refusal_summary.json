@@ -1,0 +1,14 @@
+[
+ {
+  "group": "C",
+  "n": 30,
+  "ok": 26,
+  "refusal_acc": 86.7
+ },
+ {
+  "group": "E",
+  "n": 30,
+  "ok": 30,
+  "refusal_acc": 100.0
+ }
+]

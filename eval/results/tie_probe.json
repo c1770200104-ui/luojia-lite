@@ -1,0 +1,89 @@
+{
+ "q": "请问一下，老师，写电子文献参考文献的时候，那联机网上数据库的标识代码是啥来着？",
+ "runs": [
+  {
+   "tag": "graph",
+   "i": 1,
+   "tok": 60,
+   "text": "结论：电子参考文献建议标识为［DB/OL］——联机网上数据库。\n依据：电子参考文献建议标识：［DB/OL］——联机网上数据库\n出处：毕业论文设计（https://uc.whu.edu.cn/xs/）"
+  },
+  {
+   "tag": "graph",
+   "i": 2,
+   "tok": 60,
+   "text": "结论：电子参考文献建议标识为［DB/OL］——联机网上数据库。\n依据：电子参考文献建议标识：［DB/OL］——联机网上数据库\n出处：毕业论文设计（https://uc.whu.edu.cn/xs/）"
+  },
+  {
+   "tag": "graph",
+   "i": 3,
+   "tok": 60,
+   "text": "结论：电子参考文献建议标识为［DB/OL］——联机网上数据库。\n依据：电子参考文献建议标识：［DB/OL］——联机网上数据库\n出处：毕业论文设计（https://uc.whu.edu.cn/xs/）"
+  },
+  {
+   "tag": "graph",
+   "i": 4,
+   "tok": 60,
+   "text": "结论：电子参考文献建议标识为［DB/OL］——联机网上数据库。\n依据：电子参考文献建议标识：［DB/OL］——联机网上数据库\n出处：毕业论文设计（https://uc.whu.edu.cn/xs/）"
+  },
+  {
+   "tag": "graph",
+   "i": 5,
+   "tok": 60,
+   "text": "结论：电子参考文献建议标识为［DB/OL］——联机网上数据库。\n依据：电子参考文献建议标识：［DB/OL］——联机网上数据库\n出处：毕业论文设计（https://uc.whu.edu.cn/xs/）"
+  },
+  {
+   "tag": "graph",
+   "i": 6,
+   "tok": 60,
+   "text": "结论：电子参考文献建议标识为［DB/OL］——联机网上数据库。\n依据：电子参考文献建议标识：［DB/OL］——联机网上数据库\n出处：毕业论文设计（https://uc.whu.edu.cn/xs/）"
+  },
+  {
+   "tag": "generate",
+   "i": 1,
+   "tok": 61,
+   "min_margin": 0.11574,
+   "step": 27,
+   "text": "结论：电子参考文献建议标识为［DB/OL］——联机网上数据库。\n依据：电子参考文献建议标识：［DB/OL］——联机网上数据库\n出处：毕业论文设计（https://uc.whu.edu.cn/xs/bylw_sj_.htm）"
+  },
+  {
+   "tag": "generate",
+   "i": 2,
+   "tok": 61,
+   "min_margin": 0.11574,
+   "step": 27,
+   "text": "结论：电子参考文献建议标识为［DB/OL］——联机网上数据库。\n依据：电子参考文献建议标识：［DB/OL］——联机网上数据库\n出处：毕业论文设计（https://uc.whu.edu.cn/xs/bylw_sj_.htm）"
+  },
+  {
+   "tag": "generate",
+   "i": 3,
+   "tok": 61,
+   "min_margin": 0.11574,
+   "step": 27,
+   "text": "结论：电子参考文献建议标识为［DB/OL］——联机网上数据库。\n依据：电子参考文献建议标识：［DB/OL］——联机网上数据库\n出处：毕业论文设计（https://uc.whu.edu.cn/xs/bylw_sj_.htm）"
+  },
+  {
+   "tag": "generate",
+   "i": 4,
+   "tok": 61,
+   "min_margin": 0.11574,
+   "step": 27,
+   "text": "结论：电子参考文献建议标识为［DB/OL］——联机网上数据库。\n依据：电子参考文献建议标识：［DB/OL］——联机网上数据库\n出处：毕业论文设计（https://uc.whu.edu.cn/xs/bylw_sj_.htm）"
+  },
+  {
+   "tag": "generate",
+   "i": 5,
+   "tok": 61,
+   "min_margin": 0.11574,
+   "step": 27,
+   "text": "结论：电子参考文献建议标识为［DB/OL］——联机网上数据库。\n依据：电子参考文献建议标识：［DB/OL］——联机网上数据库\n出处：毕业论文设计（https://uc.whu.edu.cn/xs/bylw_sj_.htm）"
+  },
+  {
+   "tag": "generate",
+   "i": 6,
+   "tok": 61,
+   "min_margin": 0.11574,
+   "step": 27,
+   "text": "结论：电子参考文献建议标识为［DB/OL］——联机网上数据库。\n依据：电子参考文献建议标识：［DB/OL］——联机网上数据库\n出处：毕业论文设计（https://uc.whu.edu.cn/xs/bylw_sj_.htm）"
+  }
+ ]
+}

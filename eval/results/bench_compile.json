@@ -1,0 +1,16 @@
+{
+ "adapter": "sft_v4",
+ "prompt_tokens": 444,
+ "new_tokens": 32,
+ "eager_ms_per_step": 56.6,
+ "compile_default": {
+  "compile_s": 4,
+  "ms_per_step": 55.4,
+  "speedup": 1.02
+ },
+ "compile_reduce-overhead": {
+  "compile_s": 2,
+  "ms_per_step": 53.2,
+  "speedup": 1.06
+ }
+}

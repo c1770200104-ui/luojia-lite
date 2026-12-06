@@ -1,0 +1,52 @@
+[
+ {
+  "q": "学长，我在写毕业论文，想问下如果图里有分图（比如a、b那种），分图号和图标题具体该怎么排版？",
+  "gold": "分图号用（a）、（b）等置于分图下、图标题之上。图序号和图标题居中置于图下方，用小4号宋体。",
+  "keypoints": [
+   "分图号用（a）、（b）等置于分图下、图标题之上",
+   "图序号和图标题居中置于图下方，用小4号宋体"
+  ],
+  "type": "proc",
+  "expect_refusal": false,
+  "chunk": "15_毕业论文设计#83",
+  "source": "https://uc.whu.edu.cn/xs/bylw_sj_.htm",
+  "ok": false,
+  "refusal_made": false,
+  "empty": false,
+  "recall": 0.5,
+  "nums_outside": 0,
+  "nums_total": 0,
+  "answer": "结论：分图号用（a）、（b）等置于分图下、图标题之上。\n依据：分图号用（a）、（b）等置于分图下、图标题之上\n出处：毕业论文设计（https://uc.whu.edu.cn/xs/）",
+  "latency_ms": 1519,
+  "tok_in": 504,
+  "tok_out": 66,
+  "cost": 0.00033756,
+  "escalated": false,
+  "tier": "tier1",
+  "reason": "置信度充足"
+ },
+ {
+  "q": "学校有没有健身房年卡",
+  "gold": "资料中没有涉及",
+  "keypoints": [],
+  "type": "refusal",
+  "expect_refusal": true,
+  "chunk": null,
+  "source": null,
+  "topic": "体育设施",
+  "ok": true,
+  "refusal_made": true,
+  "empty": false,
+  "recall": 1.0,
+  "nums_outside": 0,
+  "nums_total": 0,
+  "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：校内教务规章中未收录与「后勤保障」相关的内容\n出处：无",
+  "latency_ms": 1131,
+  "tok_in": 329,
+  "tok_out": 46,
+  "cost": 0.00025133,
+  "escalated": false,
+  "tier": "tier1",
+  "reason": "置信度充足"
+ }
+]

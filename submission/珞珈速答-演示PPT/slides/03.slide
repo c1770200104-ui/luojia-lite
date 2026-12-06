@@ -1,0 +1,46 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: '40px 40px 20px 40px', flexDirection: 'column', fontFamily: 'Microsoft YaHei, sans-serif' }}>
+  <Box style={{ height: 52, flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+    <Text style={{ fontSize: 34, color: '#0E3F8C', fontWeight: 'bold' }}>系统架构：五道门</Text>
+    <Text style={{ fontSize: 16, color: '#4A5568' }}>02 / 技术路线</Text>
+  </Box>
+  <Box style={{ height: 1, background: '#D6DCE5', marginBottom: 20 }} />
+  <Box style={{ height: 536, flexDirection: 'column', gap: 14 }}>
+    <Box style={{ height: 84, flexDirection: 'row', alignItems: 'center', gap: 18, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: '0px 20px' }}>
+      <Box style={{ width: 52, height: 52, background: '#1E4FA8', borderRadius: 6, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 26, color: '#FFFFFF', fontWeight: 'bold' }}>1</Text></Box>
+      <Text style={{ fontSize: 24, color: '#0E3F8C', fontWeight: 'bold', width: 176 }}>语义缓存</Text>
+      <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.45, flex: 1 }}>近似重复问题直接返回，成本归零。0.95 阈值 + 实体校验 + TTL + 原子写，避免把「张三的课」和「李四的课」当成同一问。</Text>
+      <Box style={{ width: 130, height: 34, background: '#E8EFF8', borderRadius: 17, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#1E4FA8' }}>成本 0</Text></Box>
+    </Box>
+    <Box style={{ height: 84, flexDirection: 'row', alignItems: 'center', gap: 18, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: '0px 20px' }}>
+      <Box style={{ width: 52, height: 52, background: '#1E4FA8', borderRadius: 6, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 26, color: '#FFFFFF', fontWeight: 'bold' }}>2</Text></Box>
+      <Text style={{ fontSize: 24, color: '#0E3F8C', fontWeight: 'bold', width: 176 }}>检索 + 域外判断</Text>
+      <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.45, flex: 1 }}>TF-IDF 检索，打分用 0.35×余弦 + 0.65×查询覆盖率，中间留灰区。域外问题直接转二级并明确拒答，不让小模型在无关问题上浪费。</Text>
+      <Box style={{ width: 130, height: 34, background: '#E8EFF8', borderRadius: 17, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#1E4FA8' }}>挡住无关问题</Text></Box>
+    </Box>
+    <Box style={{ height: 84, flexDirection: 'row', alignItems: 'center', gap: 18, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: '0px 20px' }}>
+      <Box style={{ width: 52, height: 52, background: '#1E4FA8', borderRadius: 6, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 26, color: '#FFFFFF', fontWeight: 'bold' }}>3</Text></Box>
+      <Text style={{ fontSize: 24, color: '#0E3F8C', fontWeight: 'bold', width: 176 }}>一级作答</Text>
+      <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.45, flex: 1 }}>Qwen3-0.6B + LoRA，合进基座。训练与推理都带检索到的三段资料，答案固定三段式：结论 / 依据 / 出处，数字必须能在原文找到。</Text>
+      <Box style={{ width: 130, height: 34, background: '#E8EFF8', borderRadius: 17, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#1E4FA8' }}>本地便宜</Text></Box>
+    </Box>
+    <Box style={{ height: 84, flexDirection: 'row', alignItems: 'center', gap: 18, background: '#E8EFF8', border: '2px solid #1E4FA8', borderRadius: 6, padding: '0px 20px' }}>
+      <Box style={{ width: 52, height: 52, background: '#0E3F8C', borderRadius: 6, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 26, color: '#FFFFFF', fontWeight: 'bold' }}>4</Text></Box>
+      <Text style={{ fontSize: 24, color: '#0E3F8C', fontWeight: 'bold', width: 176 }}>置信度闸门</Text>
+      <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.45, flex: 1 }}>avg_logprob &lt; -0.15 升级；依据闸门再查答案里的「依据」是否为资料原文。后者是纯字符串比对，零成本零延迟，却把可答准确率从 79.2% 抬到 86.7%。</Text>
+      <Box style={{ width: 130, height: 34, background: '#1E4FA8', borderRadius: 17, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#FFFFFF' }}>核心决策点</Text></Box>
+    </Box>
+    <Box style={{ height: 84, flexDirection: 'row', alignItems: 'center', gap: 18, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: '0px 20px' }}>
+      <Box style={{ width: 52, height: 52, background: '#1E4FA8', borderRadius: 6, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 26, color: '#FFFFFF', fontWeight: 'bold' }}>5</Text></Box>
+      <Text style={{ fontSize: 24, color: '#0E3F8C', fontWeight: 'bold', width: 176 }}>二级兜底</Text>
+      <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.45, flex: 1 }}>deepseek-flash 接手难题与域外问题。回答下方标注模型、耗时、成本与是否升级——成本不是后台指标，而是用户可见的产品属性。</Text>
+      <Box style={{ width: 130, height: 34, background: '#E8EFF8', borderRadius: 17, justifyContent: 'center', alignItems: 'center' }}><Text style={{ fontSize: 15, color: '#1E4FA8' }}>难题兜底</Text></Box>
+    </Box>
+    <Box style={{ height: 44, background: '#E8EFF8', borderLeft: '6px solid #1E4FA8', padding: '0px 20px', justifyContent: 'center' }}>
+      <Text style={{ fontSize: 19, color: '#0E3F8C', fontWeight: 'bold' }}>五道门里只有第 4 道会花钱；其余四道都在减少不必要的大模型调用。</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 30, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-end' }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>珞珈速答 · 武汉大学数智马拉松</Text>
+    <Text style={{ fontSize: 14, color: '#1E4FA8' }}>03</Text>
+  </Box>
+</Slide>

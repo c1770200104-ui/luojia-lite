@@ -1,0 +1,34 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: '40px 40px 20px 40px', flexDirection: 'column', fontFamily: 'Microsoft YaHei, sans-serif' }}>
+  <Box style={{ height: 52, flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+    <Text style={{ fontSize: 34, color: '#0E3F8C', fontWeight: 'bold' }}>场景与痛点</Text>
+    <Text style={{ fontSize: 16, color: '#4A5568' }}>01 / 为什么做</Text>
+  </Box>
+  <Box style={{ height: 1, background: '#D6DCE5', marginBottom: 20 }} />
+  <Box style={{ height: 536, flexDirection: 'column', gap: 18 }}>
+    <Box style={{ flexDirection: 'row', gap: 20, height: 300 }}>
+      <Box style={{ width: 372, height: 300, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: 20, flexDirection: 'column', gap: 12 }}>
+        <Text style={{ fontSize: 26, color: '#1E4FA8', fontWeight: 'bold' }}>重复</Text>
+        <Text style={{ fontSize: 18, color: '#1A2230', lineHeight: 1.5 }}>选课、退课、重修、缓考的规定年年一样，却被反复问。项目把 16 篇公开规章切成 184 个检索块，让同类问题始终依据同一份原文；语义缓存让近似重复的问题直接命中，成本归零。</Text>
+        <Text style={{ fontSize: 15, color: '#4A5568' }}>证据：184 检索块 · 缓存命中成本 0</Text>
+      </Box>
+      <Box style={{ width: 372, height: 300, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: 20, flexDirection: 'column', gap: 12 }}>
+        <Text style={{ fontSize: 26, color: '#1E4FA8', fontWeight: 'bold' }}>昂贵</Text>
+        <Text style={{ fontSize: 18, color: '#1A2230', lineHeight: 1.5 }}>一天两千次问答都调大模型，开销真实存在。203 题实测：纯大模型每千次 ¥1.5242，级联把多数问题交给本地 0.6B 模型，降到 ¥0.5766；按每天 1000 次，一年约 ¥210 对 ¥556。</Text>
+        <Text style={{ fontSize: 15, color: '#4A5568' }}>证据：¥0.5766 / 千次，为纯 API 的 38%</Text>
+      </Box>
+      <Box style={{ width: 372, height: 300, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: 20, flexDirection: 'column', gap: 12 }}>
+        <Text style={{ fontSize: 26, color: '#1E4FA8', fontWeight: 'bold' }}>不可控</Text>
+        <Text style={{ fontSize: 18, color: '#1A2230', lineHeight: 1.5 }}>大模型会补充「常识」，在规章场景里就是幻觉。本地基座 3.4% 的答案含资料外数字，SFT 后为 0.0%；依据闸门再挡一道，30 条资料外问题全部正确拒答。</Text>
+        <Text style={{ fontSize: 15, color: '#4A5568' }}>证据：资料外数字率 3.4% → 0.0%；拒答 30/30</Text>
+      </Box>
+    </Box>
+    <Box style={{ height: 218, background: '#E8EFF8', borderLeft: '6px solid #1E4FA8', padding: '24px 28px', flexDirection: 'column', justifyContent: 'center', gap: 16 }}>
+      <Text style={{ fontSize: 30, color: '#0E3F8C', fontWeight: 'bold', lineHeight: 1.4 }}>不是所有问题都值得用最贵的模型回答，<br />也不能靠猜决定用哪个。</Text>
+      <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.5 }}>本项目的做法：先训一个只依据校内规章作答的小模型，再用可测的信号决定什么时候升级；把「谁答的、花了多久、花了多少钱」写在每条回答下面，让用户也能核对这笔账。</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 30, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-end' }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>珞珈速答 · 武汉大学数智马拉松</Text>
+    <Text style={{ fontSize: 14, color: '#1E4FA8' }}>02</Text>
+  </Box>
+</Slide>

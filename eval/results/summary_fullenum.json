@@ -1,0 +1,19 @@
+[
+  {
+    "group": "+LoRA SFT",
+    "n": 203,
+    "n_failed": 0,
+    "n_valid": 203,
+    "acc_all": 76.8,
+    "acc_answerable": 75.7,
+    "refusal_acc": 83.3,
+    "num_outside_rate": 0.0,
+    "p50_ms": 4901,
+    "p95_ms": 6854,
+    "per_1k_cost": 0.1439,
+    "tokens_per_req": 574,
+    "group_key": "C",
+    "batch": 8,
+    "elapsed_s": 175.8
+  }
+]

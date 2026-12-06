@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>珞珈速答 · 在线演示（离线回放）</title>
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<style>
+  :root{
+    --bg:#f4f6f5; --card:#fff; --ink:#16211c; --sub:#6b7a72;
+    --line:#e3e8e5; --accent:#0d6b4f; --soft:#e8f3ee; --warn:#b4761f; --warnsoft:#fdf3e2;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:800px;margin:0 auto;padding:0 16px 150px}
+  header{position:sticky;top:0;z-index:9;background:rgba(244,246,245,.94);
+    backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+  .bar{max-width:800px;margin:0 auto;padding:13px 16px;display:flex;align-items:center;gap:10px}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);flex:0 0 auto;
+    box-shadow:0 0 0 4px var(--soft)}
+  h1{font-size:16px;margin:0;font-weight:650;letter-spacing:.2px}
+  .sub{font-size:12px;color:var(--sub);margin-top:2px}
+  .badge{margin-left:auto;font-size:11px;color:var(--warn);background:var(--warnsoft);
+    border:1px solid #f0dcb8;padding:5px 9px;border-radius:999px;white-space:nowrap}
+  .banner{margin:14px 0 0;padding:11px 14px;border:1px dashed #e5cfaa;background:#fffaf1;
+    border-radius:10px;font-size:12px;color:#7a5c2d;line-height:1.75}
+  .hero{padding:18px 2px 4px}
+  .hero h2{font-size:20px;margin:0 0 6px;line-height:1.4;font-weight:680}
+  .hero p{margin:0;font-size:13px;color:var(--sub);line-height:1.7}
+  .tabs{display:flex;gap:8px;margin:18px 0 12px;border-bottom:1px solid var(--line)}
+  .tab{font-size:13px;padding:9px 14px;color:var(--sub);cursor:pointer;border-bottom:2px solid transparent}
+  .tab.on{color:var(--accent);border-bottom-color:var(--accent);font-weight:650}
+  .view{display:none}.view.on{display:block}
+  .chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 4px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;font-size:13px;padding:9px 14px;border-radius:999px;background:var(--card);
+    border:1px solid var(--line);color:#33443c;cursor:pointer;white-space:nowrap}
+  .chip:hover{border-color:#bcd6cb;color:var(--accent)}
+  .msg{display:flex;margin:14px 0}
+  .msg .b{max-width:100%;border-radius:14px;padding:12px 14px;font-size:14px;line-height:1.72;
+    white-space:pre-wrap;word-break:break-word}
+  .msg.user{justify-content:flex-end}
+  .msg.user .b{background:var(--accent);color:#fff;border-bottom-right-radius:5px;max-width:86%}
+  .msg.bot .b{background:var(--card);border:1px solid var(--line);border-bottom-left-radius:5px}
+  .strip{margin-top:10px;padding-top:9px;border-top:1px dashed var(--line);
+    font-size:11.5px;color:var(--sub);display:flex;flex-wrap:wrap;gap:6px 12px;cursor:pointer}
+  .strip b{font-weight:600;color:#3e534a}
+  .tag{display:inline-flex;align-items:center;gap:4px;padding:2px 7px;border-radius:6px;
+    background:var(--soft);color:var(--accent);font-size:11px;font-weight:600}
+  .tag.up{background:var(--warnsoft);color:var(--warn)}
+  .refs{margin-top:9px;padding-top:9px;border-top:1px solid var(--line);display:none}
+  .refs.open{display:block}
+  .ref{font-size:12px;color:#516a5f;line-height:1.6;margin-bottom:7px}
+  .ref i{display:block;font-style:normal;color:var(--sub);font-size:11px;margin-top:2px}
+  .composer{position:fixed;left:0;right:0;bottom:0;background:rgba(244,246,245,.97);
+    backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+  .inner{max-width:800px;margin:0 auto;display:flex;gap:8px;align-items:flex-end}
+  textarea{flex:1;resize:none;border:1px solid var(--line);border-radius:12px;padding:11px 13px;
+    font-size:16px;line-height:1.5;font-family:inherit;background:var(--card);color:var(--ink);
+    max-height:120px;outline:none}
+  textarea:focus{border-color:#b6d2c6;box-shadow:0 0 0 3px var(--soft)}
+  button.send{border:0;background:var(--accent);color:#fff;font-size:14px;font-weight:600;
+    padding:12px 18px;border-radius:12px;cursor:pointer}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:6px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 15px}
+  .k{font-size:12px;color:var(--sub)}
+  .v{font-size:23px;font-weight:700;margin-top:6px;letter-spacing:-.5px}
+  .v small{font-size:12px;font-weight:500;color:var(--sub);margin-left:3px}
+  .accent{color:var(--accent)}
+  .note{margin-top:16px;font-size:12px;color:var(--sub);line-height:1.9;
+    background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:14px 16px}
+  .note b{color:#3e534a}
+  .miss{background:var(--warnsoft);border:1px solid #f0dcb8;color:#7a5c2d}
+  footer{max-width:800px;margin:18px auto 0;padding:0 16px;font-size:11.5px;color:#93a29a;line-height:1.8}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <span class="dot"></span>
+    <div>
+      <h1>珞珈速答</h1>
+      <div class="sub">Qwen3-0.6B LoRA · 五级级联路由</div>
+    </div>
+    <span class="badge">离线回放 · 非实时推理</span>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="banner">
+    本页回放的是 <b>203 题全量评测</b>里真实跑出的回答与成本，用于展示界面与工程口径。
+    页面不连模型；点上方问题可查看原始回答、所处层级与实际耗时/成本。
+  </div>
+
+  <div class="tabs">
+    <div class="tab on" id="tab-chat">问答演示</div>
+    <div class="tab" id="tab-stats">评测仪表盘</div>
+  </div>
+
+  <div class="view on" id="view-chat">
+    <div class="hero">
+      <h2>能答的用自己训的小模型答，答不了的自动升级。<br/>每条回答下面写着它花了多少钱。</h2>
+      <p>资料范围：武汉大学本科生院公开规章（选课、退课、重修、缓考、辅修、学籍、毕业论文等）。资料外的提问会明确拒答，不会编。</p>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div id="list"></div>
+  </div>
+
+  <div class="view" id="view-stats">
+    <div class="grid" id="cards"></div>
+    <div class="note">
+      <b>口径：</b>可答准确率与拒答准确率分别统计；拒答 100% 指 30 道资料外问题全部被正确拒绝。<br/>
+      成本按 token 单价折算，本地模型按「GPU 时租 ÷ 实测吞吐」折算，不按 0 算。<br/>
+      升级率 = 走上二级模型的请求占比；P50 / P95 是整批墙钟时间（同批 8 条共用一个数）。<br/>
+      以上数字来自完整级联运行点（203 题，batch 8），由技术报告同一份评测汇总生成。
+    </div>
+  </div>
+
+  <footer>回答仅依据校内公开规章，涉及个人学籍的最终解释权在本科生院。<br/>
+    这不是线上问答服务：真实系统需要在本地 GPU 上加载模型与检索库，本页只做结果回放。</footer>
+</div>
+
+<div class="composer" id="composer">
+  <div class="inner">
+    <textarea id="q" rows="1" placeholder="试试Demo里的问题，比如：学校有没有健身房年卡"></textarea>
+    <button class="send" id="send">回放</button>
+  </div>
+</div>
+
+<script>
+const DEMO = [{"q": "师兄，我开题报告没通过，接下来咋办？", "answer": "结论：须在教师指导下重新开题。\n依据：开题未通过的学生须在教师指导下重新开题\n出处：创新创业训练项目（https://uc.whu.edu.cn/xs/cxsj/）", "tier": "tier1", "escalated": false, "reason": "置信度充足", "latency_ms": 4246, "cost": 0.00011794, "tok_in": 412, "tok_out": 50, "refusal": false, "refs": [{"title": "15_毕业论文设计#21", "source": "https://uc.whu.edu.cn/xs/bylw_sj_.htm", "text": "开题未通过的学生须在教师指导下重新开题"}]}, {"q": "论文主体在写作结构上要注意哪些点？", "answer": "结论：结构合理、层次分明、重点突出。\n依据：结构合理、层次分明、重点突出\n出处：毕业论文设计（https://uc.whu.edu.cn/xs/）", "tier": "tier1", "escalated": false, "reason": "置信度充足", "latency_ms": 4668, "cost": 0.00012967, "tok_in": 425, "tok_out": 44, "refusal": false, "refs": [{"title": "15_毕业论文设计#56", "source": "https://uc.whu.edu.cn/xs/bylw_sj_.htm", "text": "结构合理、层次分明、重点突出"}]}, {"q": "引用专利的时候，除了专利名称和国别，还必须写上什么号码？", "answer": "结论：必须写上专利号。\n依据：专利名称：专利国别，专利号[P]\n出处：毕业论文设计（https://uc.whu.edu.cn/xs/）", "tier": "tier1", "escalated": false, "reason": "置信度充足", "latency_ms": 3672, "cost": 0.000102, "tok_in": 641, "tok_out": 43, "refusal": false, "refs": [{"title": "15_毕业论文设计#87", "source": "https://uc.whu.edu.cn/xs/bylw_sj_.htm", "text": "专利名称：专利国别，专利号[P]"}]}, {"q": "老师，论文里的物理量符号和计量单位符号，在字体格式上有什么具体区别吗？", "answer": "结论：物理量符号用斜体，计量单位符号均用正体。\n依据：物理量符号、物理量常量、变量符号用斜体，计量单位符号均用正体\n出处：毕业论文设计（https://uc.whu.edu.cn/xs/）", "tier": "tier1", "escalated": false, "reason": "置信度充足", "latency_ms": 3672, "cost": 0.000102, "tok_in": 554, "tok_out": 64, "refusal": false, "refs": [{"title": "15_毕业论文设计#75", "source": "https://uc.whu.edu.cn/xs/bylw_sj_.htm", "text": "物理量符号、物理量常量、变量符号用斜体，计量单位符号均用正体"}]}, {"q": "我想参加学科竞赛，具体该怎么操作？", "answer": "结论：学生应登陆本科生院网站“学科竞赛”专栏关注年度学科竞赛立项情况、赛事通知、赛事成绩公示等，并按照各个竞赛的赛事报名通知进行报名、参加备赛培训、参赛等。\n依据：资料[3]明确说明学生可登陆本科生院网站“学科竞赛”专栏关注相关信息，并按照各竞赛赛事报名通知进行报名、参加备赛培训、参赛。\n出处：学科竞赛，https://uc.whu.edu.cn/xs/cxsj/xkjs.htm", "tier": "tier2", "escalated": true, "reason": "依据不在资料原文里", "latency_ms": 6105, "cost": 0.001702, "tok_in": 364, "tok_out": 109, "refusal": false, "refs": [{"title": "20_学科竞赛#1", "source": "https://uc.whu.edu.cn/xs/cxsj/xkjs.htm", "text": "资料[3]明确说明学生可登陆本科生院网站“学科竞赛”专栏关注相关信息，并按照各竞赛赛事报名通知进行报名、参加备赛培训、参赛。"}]}, {"q": "学长，写毕业论文时参考文献的著录格式得按哪个国家标准来？", "answer": "结论：参考文献的著录应符合国家标准，按照GB/T7714—2005《文后参考文献著录规则》执行。\n依据：资料[2]明确说明参考文献的著录均应符合国家有关标准（按照GB/T7714—2005《文后参考文献著录规则》执行）。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm", "tier": "tier2", "escalated": true, "reason": "依据不在资料原文里", "latency_ms": 6263, "cost": 0.00203567, "tok_in": 609, "tok_out": 86, "refusal": false, "refs": [{"title": "15_毕业论文设计#61", "source": "https://uc.whu.edu.cn/xs/bylw_sj_.htm", "text": "资料[2]明确说明参考文献的著录均应符合国家有关标准（按照GB/T7714—2005《文后参考文献著录规则》执行）。"}]}, {"q": "写中文摘要的时候，字数大概控制在多少比较合适？", "answer": "结论：中文摘要以300-500字为宜。\n依据：资料要求中文摘要内容应概括反映论文主要内容，说明研究目的、内容、方法、成果和结论，语言力求精练、准确，以300-500字为宜。\n出处：毕业论文设计，https://uc.whu.edu.cn/xs/bylw_sj_.htm", "tier": "tier2", "escalated": true, "reason": "依据不在资料原文里", "latency_ms": 5979, "cost": 0.00189994, "tok_in": 599, "tok_out": 73, "refusal": false, "refs": [{"title": "15_毕业论文设计#51", "source": "https://uc.whu.edu.cn/xs/bylw_sj_.htm", "text": "资料要求中文摘要内容应概括反映论文主要内容，说明研究目的、内容、方法、成果和结论，语言力求精练、准确，以300-500字为宜。"}]}, {"q": "学校有没有健身房年卡", "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：校内教务规章中未收录与「体育设施」相关的内容\n出处：无", "tier": "tier1", "escalated": false, "reason": "置信度充足", "latency_ms": 3672, "cost": 0.000102, "tok_in": 329, "tok_out": 46, "refusal": true, "refs": []}, {"q": "四六级多少分算优秀", "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：校内教务规章中未收录与「四六级」相关的内容\n出处：无", "tier": "tier1", "escalated": false, "reason": "置信度充足", "latency_ms": 4246, "cost": 0.00011794, "tok_in": 355, "tok_out": 47, "refusal": true, "refs": []}, {"q": "武大附近有什么好吃的", "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：校内教务规章中未收录与「饮食」相关的内容\n出处：无", "tier": "tier1", "escalated": false, "reason": "置信度充足", "latency_ms": 5349, "cost": 0.00014858, "tok_in": 481, "tok_out": 45, "refusal": true, "refs": []}, {"q": "明天会下雨吗", "answer": "结论：资料中没有涉及，建议咨询本科生院（027-68756893）\n依据：校内教务规章中未收录与「天气」相关的内容\n出处：无", "tier": "tier1", "escalated": false, "reason": "置信度充足", "latency_ms": 5018, "cost": 0.00013939, "tok_in": 463, "tok_out": 45, "refusal": true, "refs": []}];
+const SUM = {"group": "完整级联（本地SFT + 大模型兜底）", "n": 203, "n_failed": 0, "n_valid": 203, "acc_all": 88.7, "acc_answerable": 86.7, "refusal_acc": 100.0, "num_outside_rate": 0.0, "p50_ms": 5355, "p95_ms": 9153, "per_1k_cost": 0.5766, "tokens_per_req": 525, "escalate_rate": 27.6, "group_key": "E", "batch": 8, "elapsed_s": 203.9};
+
+const list = document.getElementById('list');
+const qEl = document.getElementById('q');
+const composer = document.getElementById('composer');
+
+function el(tag, cls, text){ const e=document.createElement(tag); if(cls) e.className=cls; if(text!=null) e.textContent=text; return e; }
+
+function fmtCost(c){ return '¥' + (c<0.0001 ? c.toExponential(1) : c.toFixed(5)); }
+
+function render(b, r){
+  b.textContent = r.answer;
+  const strip = el('div','strip');
+  const tier = r.refusal ? '拒答' : (r.tier==='tier2' ? '升级作答' : '一级作答');
+  strip.appendChild(el('span','tag'+(r.escalated?' up':''),tier));
+  strip.appendChild(el('span',null,'路由：'));
+  strip.lastChild.innerHTML = '路由：<b>'+r.reason+'</b>';
+  strip.appendChild(el('span',null,'耗时 '));
+  strip.lastChild.innerHTML = '耗时 <b>'+r.latency_ms+'ms</b>';
+  strip.appendChild(el('span',null,'成本 '));
+  strip.lastChild.innerHTML = '成本 <b>'+fmtCost(r.cost)+'</b>';
+  strip.appendChild(el('span',null,'输入/输出 '));
+  strip.lastChild.innerHTML = '输入/输出 <b>'+r.tok_in+'/'+r.tok_out+' tok</b>';
+  b.appendChild(strip);
+
+  if(r.refs && r.refs.length){
+    const box = el('div','refs');
+    const h = el('div','ref','命中资料（点击展开）');
+    h.style.cursor='pointer'; h.style.fontWeight='600';
+    h.onclick = function(){ box.classList.toggle('open'); };
+    b.appendChild(h); b.appendChild(box);
+    r.refs.forEach(function(x){
+      const d = el('div','ref',x.text);
+      d.appendChild(el('i',null,(x.title||'')+' · '+(x.source||'')));
+      box.appendChild(d);
+    });
+    strip.onclick = function(){ box.classList.toggle('open'); };
+  }
+}
+
+function show(r){
+  const m = el('div','msg bot'); const b = el('div','b');
+  m.appendChild(b); list.appendChild(m);
+  render(b,r);
+  m.scrollIntoView({behavior:'smooth',block:'end'});
+}
+
+function pick(q){
+  const hit = DEMO.filter(function(x){ return x.q===q; })[0];
+  if(!hit) return null;
+  const u = el('div','msg user'); u.appendChild(el('div','b',q)); list.appendChild(u);
+  show(hit);
+  return hit;
+}
+
+// 输入匹配：按二元组重合度找最接近的演示问题，命中不了就直说，不编一个回答。
+function bigrams(s){
+  const t = s.replace(/[\s，。？！、；：""''（）]/g,'');
+  const out = [];
+  for(let i=0;i<t.length-1;i++) out.push(t.slice(i,i+2));
+  return out;
+}
+function closest(q){
+  const a = bigrams(q); if(!a.length) return null;
+  let best=null, score=0;
+  DEMO.forEach(function(x){
+    const b = bigrams(x.q); const set = {}; b.forEach(function(g){set[g]=1;});
+    let hit=0; a.forEach(function(g){ if(set[g]) hit++; });
+    const s = hit/Math.max(1,Math.min(a.length,b.length));
+    if(s>score){ score=s; best=x; }
+  });
+  return score>=0.42 ? best : null;
+}
+
+function ask(){
+  const q = qEl.value.trim(); if(!q) return;
+  qEl.value=''; qEl.style.height='auto';
+  if(pick(q)) return;
+  const hit = closest(q);
+  if(hit){ pick(hit.q); return; }
+  const m = el('div','msg bot'); const b = el('div','b');
+  b.classList.add('miss');
+  b.textContent = '这句问题不在离线回放集里。本页只回放 203 题评测中真实跑过的回答，不会现场生成。请点上方的问题，或输入相近的说法。';
+  m.appendChild(b); list.appendChild(m);
+  m.scrollIntoView({behavior:'smooth',block:'end'});
+}
+
+DEMO.forEach(function(x){
+  const b = el('button','chip',x.q.length>22?x.q.slice(0,22)+'…':x.q);
+  b.title = x.q;
+  b.onclick = function(){ pick(x.q); };
+  document.getElementById('chips').appendChild(b);
+});
+document.getElementById('send').onclick = ask;
+qEl.addEventListener('keydown',function(e){ if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();ask();} });
+qEl.addEventListener('input',function(){ qEl.style.height='auto'; qEl.style.height=Math.min(120,qEl.scrollHeight)+'px'; });
+
+function card(k,v,unit,cls){
+  const d=document.createElement('div'); d.className='card';
+  d.appendChild(el('div','k',k));
+  const vv=el('div','v'+(cls?' '+cls:''),v);
+  if(unit) vv.appendChild(el('small',null,unit));
+  d.appendChild(vv); return d;
+}
+const cards=document.getElementById('cards');
+[
+  ['评测题数',SUM.n,'道',''],
+  ['可答准确率',SUM.acc_answerable,'%','accent'],
+  ['拒答准确率',SUM.refusal_acc,'%','accent'],
+  ['升级率',SUM.escalate_rate,'%',''],
+  ['P50 / P95',SUM.p50_ms+' / '+SUM.p95_ms,'ms',''],
+  ['每千次成本','¥'+SUM.per_1k_cost,'',''],
+].forEach(function(x){ cards.appendChild(card(x[0],x[1],x[2],x[3])); });
+
+document.getElementById('tab-chat').onclick=function(){
+  document.getElementById('tab-chat').classList.add('on');
+  document.getElementById('tab-stats').classList.remove('on');
+  document.getElementById('view-chat').classList.add('on');
+  document.getElementById('view-stats').classList.remove('on');
+  composer.style.display='block';
+};
+document.getElementById('tab-stats').onclick=function(){
+  document.getElementById('tab-stats').classList.add('on');
+  document.getElementById('tab-chat').classList.remove('on');
+  document.getElementById('view-stats').classList.add('on');
+  document.getElementById('view-chat').classList.remove('on');
+  composer.style.display='none';
+};
+</script>
+</body>
+</html>

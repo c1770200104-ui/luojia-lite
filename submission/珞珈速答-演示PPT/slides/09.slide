@@ -1,0 +1,47 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: '40px 40px 20px 40px', flexDirection: 'column', fontFamily: 'Microsoft YaHei, sans-serif' }}>
+  <Box style={{ height: 52, flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+    <Text style={{ fontSize: 34, color: '#0E3F8C', fontWeight: 'bold' }}>边界与下一步</Text>
+    <Text style={{ fontSize: 16, color: '#4A5568' }}>08 / 量过的路，和还没走的路</Text>
+  </Box>
+  <Box style={{ height: 1, background: '#D6DCE5', marginBottom: 20 }} />
+  <Box style={{ height: 536, flexDirection: 'column', gap: 16 }}>
+    <Box style={{ height: 320, flexDirection: 'row', gap: 20 }}>
+      <Box style={{ width: 580, height: 320, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: 20, flexDirection: 'column', gap: 12 }}>
+        <Text style={{ fontSize: 25, color: '#A31F34', fontWeight: 'bold' }}>已排除：量过，不走</Text>
+        <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.45 }}>① 换 1.7B 基座：单模型 +4.7 点，级联只 +1.2 点（噪声内），P50 反涨 39%。</Text>
+        <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.45 }}>② 五个廉价改法全负：并列条款误伤 86%、完整枚举 78.0→75.7%、事后信号精确率 20%、检索权重 +2 道、按句检索 −27 道。</Text>
+        <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.45 }}>③ 批量图解码：P50 −23%，但答案漂移 15.8%（eager 0.7%），不设默认。</Text>
+        <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.45 }}>④ 生成后 logprob 占 1.0%；每步 GPU 同步占 0.6%（改过又回退）。</Text>
+      </Box>
+      <Box style={{ width: 580, height: 320, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: 20, flexDirection: 'column', gap: 12 }}>
+        <Text style={{ fontSize: 25, color: '#1E4FA8', fontWeight: 'bold' }}>下一步：按收益排序</Text>
+        <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.45 }}>① 检索侧先动：23 道错题中 10 道的金标块连 top-10 都没进。top_k 从 3 扩到 5 只多 6 道题可见，值不值要实测。</Text>
+        <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.45 }}>② 语义判据：剩下的错看字符串、看分值都分不开；升级能修，但认不出哪些该升，需要 verifier 或大模型裁判。</Text>
+        <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.45 }}>③ 换推理引擎：vLLM / 连续批处理压延迟，静态批到此为止。</Text>
+        <Text style={{ fontSize: 17, color: '#1A2230', lineHeight: 1.45 }}>④ 评测扩到 400+、SFT 扩到 800+；阈值改在留出集上选，DPO 数据重造。</Text>
+      </Box>
+    </Box>
+    <Box style={{ height: 184, background: '#E8EFF8', borderLeft: '6px solid #1E4FA8', padding: '18px 24px', flexDirection: 'column', gap: 12 }}>
+      <Text style={{ fontSize: 23, color: '#0E3F8C', fontWeight: 'bold' }}>23 道错题按「金标块有没有进上下文」拆开</Text>
+      <Box style={{ flexDirection: 'row', gap: 20 }}>
+        <Box style={{ width: 350, height: 62, background: '#FFFFFF', border: '1px solid #D6DCE5', borderRadius: 6, flexDirection: 'column', justifyContent: 'center', padding: '0px 16px' }}>
+          <Text style={{ fontSize: 30, color: '#1E4FA8', fontWeight: 'bold' }}>13 道 · 在 top-3</Text>
+          <Text style={{ fontSize: 15, color: '#4A5568' }}>模型看过正确段落，属生成问题</Text>
+        </Box>
+        <Box style={{ width: 350, height: 62, background: '#FFFFFF', border: '1px solid #D6DCE5', borderRadius: 6, flexDirection: 'column', justifyContent: 'center', padding: '0px 16px' }}>
+          <Text style={{ fontSize: 30, color: '#1E4FA8', fontWeight: 'bold' }}>7 道 · rank 4–9</Text>
+          <Text style={{ fontSize: 15, color: '#4A5568' }}>差一点进 top-3，调检索可能救回</Text>
+        </Box>
+        <Box style={{ width: 350, height: 62, background: '#FFFFFF', border: '1px solid #D9534F', borderRadius: 6, flexDirection: 'column', justifyContent: 'center', padding: '0px 16px' }}>
+          <Text style={{ fontSize: 30, color: '#A31F34', fontWeight: 'bold' }}>3 道 · top-10 外</Text>
+          <Text style={{ fontSize: 15, color: '#4A5568' }}>正确答案根本没送进上下文</Text>
+        </Box>
+      </Box>
+      <Text style={{ fontSize: 17, color: '#1A2230' }}>所以不能把残错全归成「语义错」：至少 10 道是检索侧还有活可干。</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 30, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-end' }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>珞珈速答 · 武汉大学数智马拉松</Text>
+    <Text style={{ fontSize: 14, color: '#1E4FA8' }}>09</Text>
+  </Box>
+</Slide>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>珞珈速答 · 成本仪表盘</title>
+<style>
+  :root{--bg:#f4f6f5;--card:#fff;--ink:#16211c;--sub:#6b7a72;--line:#e3e8e5;
+    --accent:#0d6b4f;--soft:#e8f3ee;--warn:#b4761f}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+  .wrap{max-width:900px;margin:0 auto;padding:20px 16px 60px}
+  header{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--soft)}
+  h1{font-size:17px;margin:0;font-weight:680}
+  .sub{font-size:12px;color:var(--sub);margin:2px 0 18px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 15px}
+  .k{font-size:12px;color:var(--sub)}
+  .v{font-size:24px;font-weight:700;margin-top:6px;letter-spacing:-.5px}
+  .v small{font-size:12px;font-weight:500;color:var(--sub);margin-left:3px}
+  .accent{color:var(--accent)}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:12.5px}
+  th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--sub);font-weight:600;font-size:11.5px}
+  td.q{max-width:260px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .tag{display:inline-block;padding:2px 6px;border-radius:5px;background:var(--soft);
+    color:var(--accent);font-size:11px;font-weight:600}
+  .tag.up{background:#fdf3e2;color:var(--warn)}
+  .note{margin-top:18px;font-size:12px;color:var(--sub);line-height:1.9;
+    background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:14px 16px}
+  a{color:var(--accent)}
+  .empty{color:var(--sub);font-size:13px;padding:16px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><span class="dot"></span><h1>成本仪表盘</h1>
+    <span style="margin-left:auto"><a href="/">← 回到对话</a></span></header>
+  <div class="sub" id="sub">加载中…</div>
+
+  <div class="grid" id="cards"></div>
+
+  <div class="card" style="margin-top:14px;padding:6px 10px 10px">
+    <div style="padding:10px 6px 0;font-size:13px;font-weight:650">最近请求</div>
+    <div id="recent"><div class="empty">还没有请求</div></div>
+  </div>
+
+  <div class="note">
+    成本口径：API 按 token 单价折算；本地模型按「GPU 时租 ÷ 实测吞吐」折算，不按 0 算。<br/>
+    升级率 = 走上二级大模型的请求占比。缓存命中率为近似重复问题命中比例（阈值 0.95 + 实体校验）。
+  </div>
+</div>
+
+<script>
+const fmt = n => n==null ? '-' : (n<0.0001 && n>0 ? n.toExponential(1) : n.toFixed(4));
+
+function card(k, v, unit, cls){
+  return `<div class="card"><div class="k">${k}</div>
+    <div class="v ${cls||''}">${v}<small>${unit||''}</small></div></div>`;
+}
+
+async function load(){
+  const res = await fetch('/api/stats');
+  const d = await res.json();
+  const s = d.stats || {};
+  document.getElementById('sub').textContent = s.n ? `累计 ${s.n} 次请求` : '还没有数据，先去问两个问题';
+  if(!s.n){
+    document.getElementById('cards').innerHTML = card('请求数', 0, '次');
+    return;
+  }
+  document.getElementById('cards').innerHTML =
+    card('请求数', s.n, '次') +
+    card('缓存命中率', s.cache_hit_rate, '%', 'accent') +
+    card('升级率', s.escalate_rate, '%') +
+    card('累计成本', '¥'+fmt(s.cost), '') +
+    card('相比不级联省下', s.saved_pct, '%', 'accent') +
+    card('P50 / P95', s.p50_ms+' / '+s.p95_ms, 'ms');
+
+  const rows = (d.recent||[]).slice().reverse();
+  document.getElementById('recent').innerHTML = rows.length ? `
+    <table><thead><tr><th>问题</th><th>层级</th><th>模型</th><th>耗时</th><th>成本</th><th>原因</th></tr></thead>
+    <tbody>${rows.map(r=>`<tr>
+      <td class="q" title="${(r.q||'').replace(/"/g,'&quot;')}">${r.q||''}</td>
+      <td><span class="tag ${r.escalated?'up':''}">${r.tier==='tier2'?'升级':r.tier==='cache'?'缓存':'一级'}</span></td>
+      <td>${r.model||''}</td>
+      <td>${r.latency_ms}ms</td>
+      <td>¥${fmt(r.cost)}</td>
+      <td style="color:#6b7a72">${r.reason||''}</td>
+    </tr>`).join('')}</tbody></table>` : '<div class="empty">还没有请求</div>';
+}
+load();
+setInterval(load, 8000);
+</script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+{
+ "src": "tier2_replay.json × detail_E_b8_n203v4gate.json（回放 67 道升级行）",
+ "now": {
+  "acc_answerable": 86.7,
+  "n_answerable": 150,
+  "refusal": 100.0,
+  "n_refusal": 30,
+  "per_1k": 0.6432,
+  "vs_now_pct": 100
+ },
+ "esc_n": 67,
+ "esc_t2_cost": 0.101072,
+ "strategies": {
+  "deepseek 回放（对照）": {
+   "acc_answerable": 86.1,
+   "n_answerable": 149,
+   "refusal": 100.0,
+   "n_refusal": 30,
+   "per_1k": 0.6323,
+   "vs_now_pct": 98
+  },
+  "qwen-flash 全替": {
+   "acc_answerable": 82.7,
+   "n_answerable": 143,
+   "refusal": 83.3,
+   "n_refusal": 25,
+   "per_1k": 0.248,
+   "vs_now_pct": 39
+  },
+  "按原因分派（依据→ds，其余→qf）": {
+   "acc_answerable": 86.1,
+   "n_answerable": 149,
+   "refusal": 83.3,
+   "n_refusal": 25,
+   "per_1k": 0.4726,
+   "vs_now_pct": 73
+  },
+  "三级（qf 引文合法→qf，否则 ds）": {
+   "acc_answerable": 86.1,
+   "n_answerable": 149,
+   "refusal": 100.0,
+   "n_refusal": 30,
+   "per_1k": 0.5858,
+   "vs_now_pct": 91
+  },
+  "【上界】谁对用谁（不可实现）": {
+   "acc_answerable": 87.3,
+   "n_answerable": 151,
+   "refusal": 100.0,
+   "n_refusal": 30,
+   "per_1k": 0.3712,
+   "vs_now_pct": 58
+  }
+ }
+}

@@ -1,0 +1,47 @@
+<Slide style={{ width: 1280, height: 720, background: '#FFFFFF', padding: '40px 40px 20px 40px', flexDirection: 'column', fontFamily: 'Microsoft YaHei, sans-serif' }}>
+  <Box style={{ height: 52, flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+    <Text style={{ fontSize: 34, color: '#0E3F8C', fontWeight: 'bold' }}>后训练：数据与坑</Text>
+    <Text style={{ fontSize: 16, color: '#4A5568' }}>03 / 自己训小模型</Text>
+  </Box>
+  <Box style={{ height: 1, background: '#D6DCE5', marginBottom: 20 }} />
+  <Box style={{ height: 536, flexDirection: 'column', gap: 18 }}>
+    <Box style={{ height: 110, flexDirection: 'row', gap: 20 }}>
+      <Box style={{ width: 282, height: 110, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: 16, flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 15, color: '#4A5568' }}>公开规章</Text>
+        <Text style={{ fontSize: 40, color: '#1E4FA8', fontWeight: 'bold' }}>16 篇</Text>
+      </Box>
+      <Box style={{ width: 282, height: 110, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: 16, flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 15, color: '#4A5568' }}>检索块</Text>
+        <Text style={{ fontSize: 40, color: '#1E4FA8', fontWeight: 'bold' }}>184 块</Text>
+      </Box>
+      <Box style={{ width: 282, height: 110, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: 16, flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 15, color: '#4A5568' }}>按文档留出（只做评测）</Text>
+        <Text style={{ fontSize: 40, color: '#1E4FA8', fontWeight: 'bold' }}>97 块</Text>
+      </Box>
+      <Box style={{ width: 282, height: 110, background: '#E8EFF8', border: '2px solid #1E4FA8', borderRadius: 6, padding: 16, flexDirection: 'column', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 15, color: '#4A5568' }}>SFT 数据</Text>
+        <Text style={{ fontSize: 40, color: '#0E3F8C', fontWeight: 'bold' }}>561 条</Text>
+      </Box>
+    </Box>
+    <Box style={{ height: 300, flexDirection: 'row', gap: 20 }}>
+      <Box style={{ width: 580, height: 300, background: '#F7F9FC', border: '1px solid #D6DCE5', borderRadius: 6, padding: 22, flexDirection: 'column', gap: 14 }}>
+        <Text style={{ fontSize: 26, color: '#1E4FA8', fontWeight: 'bold' }}>怎么训的</Text>
+        <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.55 }}>Qwen3-0.6B，LoRA r16 α32，4 epoch，单张 RTX 3060 6G 上跑 16.5 分钟，峰值显存 4.6G，随后把 LoRA 合进基座。488 条问答 + 73 条拒答，答案固定「结论 / 依据 / 出处」三段式；数字闸门丢掉 44 条编数字样本。训练 prompt 与推理 prompt 一致：都带检索到的三段资料。</Text>
+        <Text style={{ fontSize: 16, color: '#4A5568' }}>DPO 也试了：14 对偏好对，实测未带来提升，记为负结果。</Text>
+      </Box>
+      <Box style={{ width: 580, height: 300, background: '#FBF1F3', border: '2px solid #D9534F', borderRadius: 6, padding: 22, flexDirection: 'column', gap: 14 }}>
+        <Text style={{ fontSize: 26, color: '#A31F34', fontWeight: 'bold' }}>第一版做错了什么</Text>
+        <Text style={{ fontSize: 19, color: '#1A2230', lineHeight: 1.55 }}>拒答训练样本配的是空资料，而线上永远有非空资料——训练与推理分布不一致。结果拒答准确率从基座的 80% 掉到 56.7%。改用真实检索上下文重训后回到 26/30，同时可答准确率 67.1% → 78.0%，资料外数字率 3.4% → 0.0%。换回 4 道拒答，换来多答对约 19 道可答题。</Text>
+        <Text style={{ fontSize: 16, color: '#A31F34', fontWeight: 'bold' }}>这是最容易被追问的一条，所以自己先讲。</Text>
+      </Box>
+    </Box>
+    <Box style={{ height: 90, background: '#E8EFF8', borderLeft: '6px solid #1E4FA8', padding: '0px 24px', justifyContent: 'center' }}>
+      <Text style={{ fontSize: 26, color: '#0E3F8C', fontWeight: 'bold', lineHeight: 1.4 }}>先看数据形态对不对，再看模型。</Text>
+      <Text style={{ fontSize: 18, color: '#1A2230' }}>所有题目来自留出文档，切分可复核；指标同时看可答准确率、拒答和「有没有编数字」。</Text>
+    </Box>
+  </Box>
+  <Box style={{ height: 30, flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-end' }}>
+    <Text style={{ fontSize: 14, color: '#4A5568' }}>珞珈速答 · 武汉大学数智马拉松</Text>
+    <Text style={{ fontSize: 14, color: '#1E4FA8' }}>04</Text>
+  </Box>
+</Slide>
