@@ -1,0 +1,13 @@
+.venv/
+models/
+.wheels/
+data/secrets.json
+data/cache/
+data/requests.jsonl
+train/out/
+__pycache__/
+tmp/
+.slidep/
+*.log
+dataset.jsonl.bak
+__pycache__/
